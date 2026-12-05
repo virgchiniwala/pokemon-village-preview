@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "repository": "https://github.com/pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "archives": [
+    {
+      "path": "files/fielddata/build_model/bm_field.narc",
+      "sha256": "c750b0cd588c9dd42dfcae5a334f2eb504c5bdc943a9f529c4479020863bee9a",
+      "url": "https://github.com/pret/pokeheartgold/blob/6988158691eb6178cff697cda0428045ddcba5fb/files/fielddata/build_model/bm_field.narc"
+    },
+    {
+      "path": "files/a/0/4/4",
+      "sha256": "6385837c11139c543884434a54768e7279b485214b7ca309cf8a670d8f98d647",
+      "url": "https://github.com/pret/pokeheartgold/blob/6988158691eb6178cff697cda0428045ddcba5fb/files/a/0/4/4"
+    }
+  ],
+  "assets": [
+    {
+      "key": "sapling",
+      "file": "sapling.png",
+      "width": 32,
+      "height": 38,
+      "sha256": "32ced063762ffbcf8020448df7fa1d6dd73e4b701bb92c9305a8099e6ea8ccc1",
+      "archive": "files/fielddata/build_model/bm_field.narc",
+      "member": 192,
+      "memberSha256": "0e0c2e50115711098a37b0b1389b2d2c080be6cef1d782ad2731eae45bd81db2",
+      "model": "saf_to01",
+      "camera": {
+        "width": 32,
+        "height": 38,
+        "bounds": [
+          [
+            -16.0,
+            -23.2330152861537
+          ],
+          [
+            16.0,
+            14.14213562373095
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      },
+      "nativeCounts": {
+        "vertices": 8,
+        "polygons": 2,
+        "triangles": 0,
+        "quads": 2
+      }
+    },
+    {
+      "key": "stump",
+      "file": "stump.png",
+      "width": 28,
+      "height": 27,
+      "sha256": "320a11b81fb12555177c0f612f4ec3dfaea63dace6eec773ae3238b0da3094aa",
+      "archive": "files/fielddata/build_model/bm_field.narc",
+      "member": 193,
+      "memberSha256": "70ce942a7dfca7f6276d96329dc8af9722eeb3f0a937bae7ea6bb3b2be13e08f",
+      "model": "saf_to02",
+      "camera": {
+        "width": 28,
+        "height": 27,
+        "bounds": [
+          [
+            -13.0,
+            -17.29787584836232
+          ],
+          [
+            15.0,
+            9.286991308767458
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      },
+      "nativeCounts": {
+        "vertices": 76,
+        "polygons": 28,
+        "triangles": 12,
+        "quads": 16
+      }
+    },
+    {
+      "key": "branches",
+      "file": "branches.png",
+      "width": 31,
+      "height": 19,
+      "sha256": "70df7070d85525098405d8a3dfa9c1910872ba064eaf908a63b9e6bfce70f977",
+      "archive": "files/fielddata/build_model/bm_field.narc",
+      "member": 194,
+      "memberSha256": "6df0c34c340ed0dc8b8e1bb7b72fd90405d6d8a29c1597f730e96cf9ee950aab",
+      "model": "saf_to03",
+      "camera": {
+        "width": 31,
+        "height": 19,
+        "bounds": [
+          [
+            -15.0,
+            -10.689465793718512
+          ],
+          [
+            16.0,
+            7.923877259878546
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      },
+      "nativeCounts": {
+        "vertices": 101,
+        "polygons": 30,
+        "triangles": 1,
+        "quads": 29
+      }
+    },
+    {
+      "key": "undergrowth",
+      "file": "undergrowth.png",
+      "width": 16,
+      "height": 16,
+      "sha256": "d5d94c9726a0a287e4deb0c1a4b8a2e72107ed32460e7ac250837e6f1864c2a6",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "egrass",
+      "palette": "egrass_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "trail",
+      "file": "trail.png",
+      "width": 16,
+      "height": 16,
+      "sha256": "cb243acd8b7e79775998e8fa7dd9e6947f4e963e1a63a7088cb436f1c75f7c2f",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "grass02",
+      "palette": "grass02_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "grass-edge",
+      "file": "grass-edge.png",
+      "width": 16,
+      "height": 16,
+      "sha256": "43ddc3740bd6e741347d6e13bc793c7b647ae1b965d8cb76f68481ba22b87025",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "egrass_u",
+      "palette": "egrass_u_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "ridge",
+      "file": "ridge.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "99ad26d850948d3b92b739cc6db5025cd46381c8a3882859d2c5ee8b623f2c39",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "wall01_d",
+      "palette": "wall01_d",
+      "transform": "unchanged native texture RGBA decode"
+    }
+  ],
+  "semantics": "Passive woodland terrain only. No item, resident, reward or special encounter authority."
+}

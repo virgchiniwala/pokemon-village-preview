@@ -1,0 +1,249 @@
+{
+  "repository": "https://github.com/pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "frame": {
+    "width": 32,
+    "height": 32,
+    "columns": 3,
+    "rows": [
+      "down",
+      "up",
+      "left",
+      "right"
+    ],
+    "foot": [
+      16,
+      30
+    ]
+  },
+  "sprites": [
+    {
+      "id": 2,
+      "slug": "boy1",
+      "prefix": "boy1",
+      "file": "boy1.png"
+    },
+    {
+      "id": 3,
+      "slug": "boy2",
+      "prefix": "boy2",
+      "file": "boy2.png"
+    },
+    {
+      "id": 4,
+      "slug": "boy3",
+      "prefix": "boy3",
+      "file": "boy3.png"
+    },
+    {
+      "id": 5,
+      "slug": "girl1",
+      "prefix": "girl1",
+      "file": "girl1.png"
+    },
+    {
+      "id": 6,
+      "slug": "girl2",
+      "prefix": "girl2",
+      "file": "girl2.png"
+    },
+    {
+      "id": 7,
+      "slug": "girl3",
+      "prefix": "girl3",
+      "file": "girl3.png"
+    },
+    {
+      "id": 8,
+      "slug": "man1",
+      "prefix": "man1",
+      "file": "man1.png"
+    },
+    {
+      "id": 9,
+      "slug": "man2",
+      "prefix": "man2",
+      "file": "man2.png"
+    },
+    {
+      "id": 10,
+      "slug": "man3",
+      "prefix": "man3",
+      "file": "man3.png"
+    },
+    {
+      "id": 11,
+      "slug": "man5",
+      "prefix": "man5",
+      "file": "man5.png"
+    },
+    {
+      "id": 12,
+      "slug": "woman1",
+      "prefix": "woman1",
+      "file": "woman1.png"
+    },
+    {
+      "id": 13,
+      "slug": "woman2",
+      "prefix": "woman2",
+      "file": "woman2.png"
+    },
+    {
+      "id": 14,
+      "slug": "woman3",
+      "prefix": "woman3",
+      "file": "woman3.png"
+    },
+    {
+      "id": 15,
+      "slug": "woman5",
+      "prefix": "woman5",
+      "file": "woman5.png"
+    },
+    {
+      "id": 16,
+      "slug": "middleman1",
+      "prefix": "middleman1",
+      "file": "middleman1.png"
+    },
+    {
+      "id": 17,
+      "slug": "middlewoman1",
+      "prefix": "middlewoman1",
+      "file": "middlewoman1.png"
+    },
+    {
+      "id": 18,
+      "slug": "oldman1",
+      "prefix": "oldman1",
+      "file": "oldman1.png"
+    },
+    {
+      "id": 19,
+      "slug": "oldwoman1",
+      "prefix": "oldwoman1",
+      "file": "oldwoman1.png"
+    },
+    {
+      "id": 23,
+      "slug": "shopm1",
+      "prefix": "shopm1",
+      "file": "shopm1.png"
+    },
+    {
+      "id": 24,
+      "slug": "shopw1",
+      "prefix": "shopw1",
+      "file": "shopw1.png"
+    },
+    {
+      "id": 29,
+      "slug": "waiter",
+      "prefix": "waiter",
+      "file": "waiter.png"
+    },
+    {
+      "id": 30,
+      "slug": "waitress",
+      "prefix": "waitress",
+      "file": "waitress.png"
+    },
+    {
+      "id": 35,
+      "slug": "mount",
+      "prefix": "mount",
+      "file": "mount.png"
+    },
+    {
+      "id": 39,
+      "slug": "gentleman",
+      "prefix": "gentleman",
+      "file": "gentleman.png"
+    },
+    {
+      "id": 40,
+      "slug": "lady",
+      "prefix": "lady",
+      "file": "lady.png"
+    },
+    {
+      "id": 41,
+      "slug": "workman",
+      "prefix": "workman",
+      "file": "workman.png"
+    },
+    {
+      "id": 42,
+      "slug": "farmer",
+      "prefix": "farmer",
+      "file": "farmer.png"
+    },
+    {
+      "id": 43,
+      "slug": "cowgirl",
+      "prefix": "cowgirl",
+      "file": "cowgirl.png"
+    },
+    {
+      "id": 45,
+      "slug": "artist",
+      "prefix": "artist",
+      "file": "artist.png"
+    },
+    {
+      "id": 46,
+      "slug": "sportsman",
+      "prefix": "sportsman",
+      "file": "sportsman.png"
+    },
+    {
+      "id": 48,
+      "slug": "fighter",
+      "prefix": "fighter",
+      "file": "fighter.png"
+    },
+    {
+      "id": 49,
+      "slug": "campboy",
+      "prefix": "campboy",
+      "file": "campboy.png"
+    },
+    {
+      "id": 50,
+      "slug": "picnicgirl",
+      "prefix": "picnicgirl",
+      "file": "picnicgirl.png"
+    },
+    {
+      "id": 51,
+      "slug": "fishing",
+      "prefix": "fishing",
+      "file": "fishing.png"
+    },
+    {
+      "id": 52,
+      "slug": "ambrella",
+      "prefix": "ambrella",
+      "file": "ambrella.png"
+    },
+    {
+      "id": 53,
+      "slug": "seaman",
+      "prefix": "seaman",
+      "file": "seaman.png"
+    },
+    {
+      "id": 56,
+      "slug": "delivery",
+      "prefix": "delivery",
+      "file": "delivery.png"
+    },
+    {
+      "id": 57,
+      "slug": "sunglasses",
+      "prefix": "sunglasses",
+      "file": "sunglasses.png"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "importCommit": "a9b19ae927f23dee4c319fe0fc8120ceca31f0e8",
+  "sourceDirectory": "public/pokemon/opening-preview/font/",
+  "productionDirectory": "public/pokemon/game/font/",
+  "prototypeCodeImported": false,
+  "files": ["hgss-dialogue-atlas.png", "hgss-dialogue-metrics.json", "hgss-dialogue.ttf", "hgss-dialogue.woff", "source.json", "README.md"],
+  "importPolicy": "The six validated files are byte-identical. source.json and README.md retain historical source wording. No prototype route, reducer, scene text, names, state or history is imported.",
+  "productionDecoder": "scripts/extract-game-font.py",
+  "decoderChanges": "Only the output destination and historical script/documentation names are updated. Native extraction, mapping, glyph advances and bitmap conversion are unchanged.",
+  "readiness": "Both the browser FontFace and native atlas decode must succeed before the game presentation is ready. Failed decode exposes an explicit retry.",
+  "renderingCaveat": "The atlas preserves literal bitmap pixels and shadow. Derived outline WOFF/TTF preserves native advances but browser rasterization may vary. No substitute font is accepted as ready."
+}

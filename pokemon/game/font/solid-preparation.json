@@ -1,0 +1,2449 @@
+{
+  "canvasPalette": {
+    "foreground": [
+      82,
+      82,
+      90,
+      255
+    ],
+    "shadow": [
+      165,
+      165,
+      173,
+      255
+    ],
+    "backgroundIndex3": "transparent for adapted panels"
+  },
+  "source": "Existing HGSS FONT_MESSAGE atlas foreground index 1 only; native shadow and white box excluded",
+  "sourceCommit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "nativeEm": 16,
+  "nativeAdvancesUnchanged": true,
+  "change": "Shared pixel edges cancelled into contiguous contours; native foreground pixel shape unchanged",
+  "glyphs": [
+    {
+      "char": "?",
+      "foregroundPixels": 13,
+      "contours": 6
+    },
+    {
+      "char": " ",
+      "foregroundPixels": 0,
+      "contours": 0
+    },
+    {
+      "char": "!",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "#",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "$",
+      "foregroundPixels": 23,
+      "contours": 1
+    },
+    {
+      "char": "%",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "&",
+      "foregroundPixels": 18,
+      "contours": 9
+    },
+    {
+      "char": "(",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": ")",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "*",
+      "foregroundPixels": 11,
+      "contours": 3
+    },
+    {
+      "char": "+",
+      "foregroundPixels": 11,
+      "contours": 1
+    },
+    {
+      "char": ",",
+      "foregroundPixels": 6,
+      "contours": 2
+    },
+    {
+      "char": "-",
+      "foregroundPixels": 5,
+      "contours": 1
+    },
+    {
+      "char": ".",
+      "foregroundPixels": 4,
+      "contours": 1
+    },
+    {
+      "char": "/",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "0",
+      "foregroundPixels": 16,
+      "contours": 8
+    },
+    {
+      "char": "1",
+      "foregroundPixels": 11,
+      "contours": 1
+    },
+    {
+      "char": "2",
+      "foregroundPixels": 17,
+      "contours": 7
+    },
+    {
+      "char": "3",
+      "foregroundPixels": 18,
+      "contours": 7
+    },
+    {
+      "char": "4",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "5",
+      "foregroundPixels": 19,
+      "contours": 4
+    },
+    {
+      "char": "6",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "7",
+      "foregroundPixels": 13,
+      "contours": 4
+    },
+    {
+      "char": "8",
+      "foregroundPixels": 21,
+      "contours": 7
+    },
+    {
+      "char": "9",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": ":",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": ";",
+      "foregroundPixels": 10,
+      "contours": 3
+    },
+    {
+      "char": "=",
+      "foregroundPixels": 10,
+      "contours": 2
+    },
+    {
+      "char": "?",
+      "foregroundPixels": 13,
+      "contours": 6
+    },
+    {
+      "char": "@",
+      "foregroundPixels": 25,
+      "contours": 7
+    },
+    {
+      "char": "A",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "B",
+      "foregroundPixels": 24,
+      "contours": 3
+    },
+    {
+      "char": "C",
+      "foregroundPixels": 17,
+      "contours": 5
+    },
+    {
+      "char": "D",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "E",
+      "foregroundPixels": 21,
+      "contours": 1
+    },
+    {
+      "char": "F",
+      "foregroundPixels": 16,
+      "contours": 1
+    },
+    {
+      "char": "G",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "H",
+      "foregroundPixels": 21,
+      "contours": 1
+    },
+    {
+      "char": "I",
+      "foregroundPixels": 13,
+      "contours": 1
+    },
+    {
+      "char": "J",
+      "foregroundPixels": 13,
+      "contours": 3
+    },
+    {
+      "char": "K",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "L",
+      "foregroundPixels": 13,
+      "contours": 1
+    },
+    {
+      "char": "M",
+      "foregroundPixels": 24,
+      "contours": 3
+    },
+    {
+      "char": "N",
+      "foregroundPixels": 23,
+      "contours": 3
+    },
+    {
+      "char": "O",
+      "foregroundPixels": 20,
+      "contours": 4
+    },
+    {
+      "char": "P",
+      "foregroundPixels": 18,
+      "contours": 2
+    },
+    {
+      "char": "Q",
+      "foregroundPixels": 22,
+      "contours": 5
+    },
+    {
+      "char": "R",
+      "foregroundPixels": 22,
+      "contours": 3
+    },
+    {
+      "char": "S",
+      "foregroundPixels": 17,
+      "contours": 7
+    },
+    {
+      "char": "T",
+      "foregroundPixels": 13,
+      "contours": 1
+    },
+    {
+      "char": "U",
+      "foregroundPixels": 19,
+      "contours": 3
+    },
+    {
+      "char": "V",
+      "foregroundPixels": 16,
+      "contours": 5
+    },
+    {
+      "char": "W",
+      "foregroundPixels": 21,
+      "contours": 3
+    },
+    {
+      "char": "X",
+      "foregroundPixels": 17,
+      "contours": 9
+    },
+    {
+      "char": "Y",
+      "foregroundPixels": 14,
+      "contours": 5
+    },
+    {
+      "char": "Z",
+      "foregroundPixels": 17,
+      "contours": 5
+    },
+    {
+      "char": "_",
+      "foregroundPixels": 5,
+      "contours": 1
+    },
+    {
+      "char": "a",
+      "foregroundPixels": 16,
+      "contours": 3
+    },
+    {
+      "char": "b",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "c",
+      "foregroundPixels": 12,
+      "contours": 5
+    },
+    {
+      "char": "d",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "e",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "f",
+      "foregroundPixels": 13,
+      "contours": 2
+    },
+    {
+      "char": "g",
+      "foregroundPixels": 19,
+      "contours": 3
+    },
+    {
+      "char": "h",
+      "foregroundPixels": 17,
+      "contours": 2
+    },
+    {
+      "char": "i",
+      "foregroundPixels": 7,
+      "contours": 2
+    },
+    {
+      "char": "j",
+      "foregroundPixels": 10,
+      "contours": 3
+    },
+    {
+      "char": "k",
+      "foregroundPixels": 16,
+      "contours": 5
+    },
+    {
+      "char": "l",
+      "foregroundPixels": 10,
+      "contours": 1
+    },
+    {
+      "char": "m",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "n",
+      "foregroundPixels": 14,
+      "contours": 3
+    },
+    {
+      "char": "o",
+      "foregroundPixels": 14,
+      "contours": 4
+    },
+    {
+      "char": "p",
+      "foregroundPixels": 17,
+      "contours": 2
+    },
+    {
+      "char": "q",
+      "foregroundPixels": 17,
+      "contours": 2
+    },
+    {
+      "char": "r",
+      "foregroundPixels": 10,
+      "contours": 3
+    },
+    {
+      "char": "s",
+      "foregroundPixels": 14,
+      "contours": 6
+    },
+    {
+      "char": "t",
+      "foregroundPixels": 11,
+      "contours": 2
+    },
+    {
+      "char": "u",
+      "foregroundPixels": 14,
+      "contours": 2
+    },
+    {
+      "char": "v",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "w",
+      "foregroundPixels": 15,
+      "contours": 5
+    },
+    {
+      "char": "x",
+      "foregroundPixels": 10,
+      "contours": 9
+    },
+    {
+      "char": "y",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "z",
+      "foregroundPixels": 14,
+      "contours": 4
+    },
+    {
+      "char": "~",
+      "foregroundPixels": 6,
+      "contours": 4
+    },
+    {
+      "char": "\u00a1",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "\u00a5",
+      "foregroundPixels": 28,
+      "contours": 4
+    },
+    {
+      "char": "\u00aa",
+      "foregroundPixels": 16,
+      "contours": 3
+    },
+    {
+      "char": "\u00b0",
+      "foregroundPixels": 8,
+      "contours": 4
+    },
+    {
+      "char": "\u00b2",
+      "foregroundPixels": 21,
+      "contours": 5
+    },
+    {
+      "char": "\u00b3",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "\u00b7",
+      "foregroundPixels": 1,
+      "contours": 1
+    },
+    {
+      "char": "\u00b9",
+      "foregroundPixels": 21,
+      "contours": 4
+    },
+    {
+      "char": "\u00ba",
+      "foregroundPixels": 14,
+      "contours": 4
+    },
+    {
+      "char": "\u00bf",
+      "foregroundPixels": 15,
+      "contours": 5
+    },
+    {
+      "char": "\u00c0",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\u00c1",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\u00c2",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\u00c3",
+      "foregroundPixels": 26,
+      "contours": 6
+    },
+    {
+      "char": "\u00c4",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\u00c5",
+      "foregroundPixels": 26,
+      "contours": 5
+    },
+    {
+      "char": "\u00c6",
+      "foregroundPixels": 35,
+      "contours": 1
+    },
+    {
+      "char": "\u00c7",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\u00c8",
+      "foregroundPixels": 23,
+      "contours": 3
+    },
+    {
+      "char": "\u00c9",
+      "foregroundPixels": 23,
+      "contours": 3
+    },
+    {
+      "char": "\u00ca",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\u00cb",
+      "foregroundPixels": 23,
+      "contours": 3
+    },
+    {
+      "char": "\u00cc",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\u00cd",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\u00ce",
+      "foregroundPixels": 16,
+      "contours": 4
+    },
+    {
+      "char": "\u00cf",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\u00d0",
+      "foregroundPixels": 24,
+      "contours": 2
+    },
+    {
+      "char": "\u00d1",
+      "foregroundPixels": 27,
+      "contours": 7
+    },
+    {
+      "char": "\u00d2",
+      "foregroundPixels": 22,
+      "contours": 6
+    },
+    {
+      "char": "\u00d3",
+      "foregroundPixels": 22,
+      "contours": 6
+    },
+    {
+      "char": "\u00d4",
+      "foregroundPixels": 23,
+      "contours": 7
+    },
+    {
+      "char": "\u00d5",
+      "foregroundPixels": 24,
+      "contours": 8
+    },
+    {
+      "char": "\u00d6",
+      "foregroundPixels": 22,
+      "contours": 6
+    },
+    {
+      "char": "\u00d7",
+      "foregroundPixels": 9,
+      "contours": 9
+    },
+    {
+      "char": "\u00d8",
+      "foregroundPixels": 26,
+      "contours": 5
+    },
+    {
+      "char": "\u00d9",
+      "foregroundPixels": 21,
+      "contours": 5
+    },
+    {
+      "char": "\u00da",
+      "foregroundPixels": 21,
+      "contours": 5
+    },
+    {
+      "char": "\u00db",
+      "foregroundPixels": 22,
+      "contours": 6
+    },
+    {
+      "char": "\u00dc",
+      "foregroundPixels": 21,
+      "contours": 5
+    },
+    {
+      "char": "\u00dd",
+      "foregroundPixels": 16,
+      "contours": 7
+    },
+    {
+      "char": "\u00de",
+      "foregroundPixels": 18,
+      "contours": 2
+    },
+    {
+      "char": "\u00df",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u00e0",
+      "foregroundPixels": 18,
+      "contours": 5
+    },
+    {
+      "char": "\u00e1",
+      "foregroundPixels": 18,
+      "contours": 5
+    },
+    {
+      "char": "\u00e2",
+      "foregroundPixels": 19,
+      "contours": 6
+    },
+    {
+      "char": "\u00e3",
+      "foregroundPixels": 20,
+      "contours": 7
+    },
+    {
+      "char": "\u00e4",
+      "foregroundPixels": 18,
+      "contours": 5
+    },
+    {
+      "char": "\u00e5",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u00e6",
+      "foregroundPixels": 29,
+      "contours": 4
+    },
+    {
+      "char": "\u00e7",
+      "foregroundPixels": 15,
+      "contours": 5
+    },
+    {
+      "char": "\u00e8",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u00e9",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u00ea",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u00eb",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u00ec",
+      "foregroundPixels": 8,
+      "contours": 3
+    },
+    {
+      "char": "\u00ed",
+      "foregroundPixels": 8,
+      "contours": 3
+    },
+    {
+      "char": "\u00ee",
+      "foregroundPixels": 9,
+      "contours": 4
+    },
+    {
+      "char": "\u00ef",
+      "foregroundPixels": 8,
+      "contours": 3
+    },
+    {
+      "char": "\u00f0",
+      "foregroundPixels": 20,
+      "contours": 7
+    },
+    {
+      "char": "\u00f1",
+      "foregroundPixels": 18,
+      "contours": 7
+    },
+    {
+      "char": "\u00f2",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\u00f3",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\u00f4",
+      "foregroundPixels": 17,
+      "contours": 7
+    },
+    {
+      "char": "\u00f5",
+      "foregroundPixels": 18,
+      "contours": 8
+    },
+    {
+      "char": "\u00f6",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\u00f7",
+      "foregroundPixels": 7,
+      "contours": 3
+    },
+    {
+      "char": "\u00f8",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\u00f9",
+      "foregroundPixels": 16,
+      "contours": 4
+    },
+    {
+      "char": "\u00fa",
+      "foregroundPixels": 16,
+      "contours": 4
+    },
+    {
+      "char": "\u00fb",
+      "foregroundPixels": 17,
+      "contours": 5
+    },
+    {
+      "char": "\u00fc",
+      "foregroundPixels": 16,
+      "contours": 4
+    },
+    {
+      "char": "\u00fd",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u00fe",
+      "foregroundPixels": 20,
+      "contours": 2
+    },
+    {
+      "char": "\u00ff",
+      "foregroundPixels": 19,
+      "contours": 5
+    },
+    {
+      "char": "\u0152",
+      "foregroundPixels": 34,
+      "contours": 2
+    },
+    {
+      "char": "\u0153",
+      "foregroundPixels": 27,
+      "contours": 6
+    },
+    {
+      "char": "\u015e",
+      "foregroundPixels": 20,
+      "contours": 7
+    },
+    {
+      "char": "\u015f",
+      "foregroundPixels": 17,
+      "contours": 6
+    },
+    {
+      "char": "\u2009",
+      "foregroundPixels": 0,
+      "contours": 0
+    },
+    {
+      "char": "\u2018",
+      "foregroundPixels": 6,
+      "contours": 2
+    },
+    {
+      "char": "\u2019",
+      "foregroundPixels": 6,
+      "contours": 2
+    },
+    {
+      "char": "\u201c",
+      "foregroundPixels": 12,
+      "contours": 4
+    },
+    {
+      "char": "\u201d",
+      "foregroundPixels": 12,
+      "contours": 4
+    },
+    {
+      "char": "\u201e",
+      "foregroundPixels": 12,
+      "contours": 4
+    },
+    {
+      "char": "\u2023",
+      "foregroundPixels": 25,
+      "contours": 1
+    },
+    {
+      "char": "\u2026",
+      "foregroundPixels": 3,
+      "contours": 3
+    },
+    {
+      "char": "\u2074",
+      "foregroundPixels": 13,
+      "contours": 3
+    },
+    {
+      "char": "\u20a6",
+      "foregroundPixels": 44,
+      "contours": 6
+    },
+    {
+      "char": "\u20a7",
+      "foregroundPixels": 33,
+      "contours": 9
+    },
+    {
+      "char": "\u2190",
+      "foregroundPixels": 12,
+      "contours": 1
+    },
+    {
+      "char": "\u2191",
+      "foregroundPixels": 12,
+      "contours": 1
+    },
+    {
+      "char": "\u2192",
+      "foregroundPixels": 12,
+      "contours": 1
+    },
+    {
+      "char": "\u2193",
+      "foregroundPixels": 12,
+      "contours": 1
+    },
+    {
+      "char": "\u2197",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\u2198",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\u21d7",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "\u21d8",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "\u2297",
+      "foregroundPixels": 13,
+      "contours": 13
+    },
+    {
+      "char": "\u2298",
+      "foregroundPixels": 9,
+      "contours": 3
+    },
+    {
+      "char": "\u22ef",
+      "foregroundPixels": 3,
+      "contours": 3
+    },
+    {
+      "char": "\u25a0",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "\u25a1",
+      "foregroundPixels": 26,
+      "contours": 2
+    },
+    {
+      "char": "\u25b2",
+      "foregroundPixels": 18,
+      "contours": 4
+    },
+    {
+      "char": "\u25b3",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u25c6",
+      "foregroundPixels": 14,
+      "contours": 8
+    },
+    {
+      "char": "\u25c7",
+      "foregroundPixels": 14,
+      "contours": 12
+    },
+    {
+      "char": "\u25c9",
+      "foregroundPixels": 23,
+      "contours": 5
+    },
+    {
+      "char": "\u25cb",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\u25ce",
+      "foregroundPixels": 28,
+      "contours": 12
+    },
+    {
+      "char": "\u25cf",
+      "foregroundPixels": 20,
+      "contours": 4
+    },
+    {
+      "char": "\u2600",
+      "foregroundPixels": 12,
+      "contours": 7
+    },
+    {
+      "char": "\u2601",
+      "foregroundPixels": 34,
+      "contours": 1
+    },
+    {
+      "char": "\u2602",
+      "foregroundPixels": 24,
+      "contours": 3
+    },
+    {
+      "char": "\u2603",
+      "foregroundPixels": 39,
+      "contours": 1
+    },
+    {
+      "char": "\u2605",
+      "foregroundPixels": 19,
+      "contours": 1
+    },
+    {
+      "char": "\u2606",
+      "foregroundPixels": 26,
+      "contours": 1
+    },
+    {
+      "char": "\u260a",
+      "foregroundPixels": 9,
+      "contours": 7
+    },
+    {
+      "char": "\u260b",
+      "foregroundPixels": 13,
+      "contours": 5
+    },
+    {
+      "char": "\u2614",
+      "foregroundPixels": 38,
+      "contours": 1
+    },
+    {
+      "char": "\u2630",
+      "foregroundPixels": 32,
+      "contours": 3
+    },
+    {
+      "char": "\u2639",
+      "foregroundPixels": 7,
+      "contours": 7
+    },
+    {
+      "char": "\u263a",
+      "foregroundPixels": 11,
+      "contours": 5
+    },
+    {
+      "char": "\u263c",
+      "foregroundPixels": 19,
+      "contours": 9
+    },
+    {
+      "char": "\u263d",
+      "foregroundPixels": 20,
+      "contours": 4
+    },
+    {
+      "char": "\u263e",
+      "foregroundPixels": 20,
+      "contours": 4
+    },
+    {
+      "char": "\u2640",
+      "foregroundPixels": 20,
+      "contours": 4
+    },
+    {
+      "char": "\u2642",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u2648",
+      "foregroundPixels": 52,
+      "contours": 2
+    },
+    {
+      "char": "\u2649",
+      "foregroundPixels": 43,
+      "contours": 2
+    },
+    {
+      "char": "\u264a",
+      "foregroundPixels": 44,
+      "contours": 2
+    },
+    {
+      "char": "\u264b",
+      "foregroundPixels": 39,
+      "contours": 5
+    },
+    {
+      "char": "\u264c",
+      "foregroundPixels": 38,
+      "contours": 3
+    },
+    {
+      "char": "\u264d",
+      "foregroundPixels": 31,
+      "contours": 3
+    },
+    {
+      "char": "\u264e",
+      "foregroundPixels": 48,
+      "contours": 2
+    },
+    {
+      "char": "\u264f",
+      "foregroundPixels": 42,
+      "contours": 2
+    },
+    {
+      "char": "\u2654",
+      "foregroundPixels": 22,
+      "contours": 7
+    },
+    {
+      "char": "\u2655",
+      "foregroundPixels": 24,
+      "contours": 7
+    },
+    {
+      "char": "\u265a",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u265b",
+      "foregroundPixels": 16,
+      "contours": 7
+    },
+    {
+      "char": "\u2660",
+      "foregroundPixels": 25,
+      "contours": 2
+    },
+    {
+      "char": "\u2661",
+      "foregroundPixels": 34,
+      "contours": 1
+    },
+    {
+      "char": "\u2662",
+      "foregroundPixels": 32,
+      "contours": 1
+    },
+    {
+      "char": "\u2663",
+      "foregroundPixels": 27,
+      "contours": 2
+    },
+    {
+      "char": "\u2664",
+      "foregroundPixels": 34,
+      "contours": 1
+    },
+    {
+      "char": "\u2665",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "\u2666",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "\u2667",
+      "foregroundPixels": 34,
+      "contours": 1
+    },
+    {
+      "char": "\u266a",
+      "foregroundPixels": 19,
+      "contours": 1
+    },
+    {
+      "char": "\u266b",
+      "foregroundPixels": 22,
+      "contours": 1
+    },
+    {
+      "char": "\u2744",
+      "foregroundPixels": 45,
+      "contours": 1
+    },
+    {
+      "char": "\u3000",
+      "foregroundPixels": 0,
+      "contours": 0
+    },
+    {
+      "char": "\u3001",
+      "foregroundPixels": 2,
+      "contours": 2
+    },
+    {
+      "char": "\u3002",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "\u300a",
+      "foregroundPixels": 20,
+      "contours": 10
+    },
+    {
+      "char": "\u300b",
+      "foregroundPixels": 20,
+      "contours": 10
+    },
+    {
+      "char": "\u300c",
+      "foregroundPixels": 10,
+      "contours": 1
+    },
+    {
+      "char": "\u300d",
+      "foregroundPixels": 10,
+      "contours": 1
+    },
+    {
+      "char": "\u300e",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "\u300f",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "\u3041",
+      "foregroundPixels": 24,
+      "contours": 5
+    },
+    {
+      "char": "\u3042",
+      "foregroundPixels": 34,
+      "contours": 9
+    },
+    {
+      "char": "\u3043",
+      "foregroundPixels": 12,
+      "contours": 5
+    },
+    {
+      "char": "\u3044",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\u3045",
+      "foregroundPixels": 15,
+      "contours": 4
+    },
+    {
+      "char": "\u3046",
+      "foregroundPixels": 21,
+      "contours": 7
+    },
+    {
+      "char": "\u3047",
+      "foregroundPixels": 17,
+      "contours": 7
+    },
+    {
+      "char": "\u3048",
+      "foregroundPixels": 24,
+      "contours": 7
+    },
+    {
+      "char": "\u3049",
+      "foregroundPixels": 24,
+      "contours": 6
+    },
+    {
+      "char": "\u304a",
+      "foregroundPixels": 32,
+      "contours": 9
+    },
+    {
+      "char": "\u304b",
+      "foregroundPixels": 26,
+      "contours": 6
+    },
+    {
+      "char": "\u304c",
+      "foregroundPixels": 30,
+      "contours": 8
+    },
+    {
+      "char": "\u304d",
+      "foregroundPixels": 29,
+      "contours": 3
+    },
+    {
+      "char": "\u304e",
+      "foregroundPixels": 33,
+      "contours": 5
+    },
+    {
+      "char": "\u304f",
+      "foregroundPixels": 16,
+      "contours": 7
+    },
+    {
+      "char": "\u3050",
+      "foregroundPixels": 19,
+      "contours": 8
+    },
+    {
+      "char": "\u3051",
+      "foregroundPixels": 25,
+      "contours": 4
+    },
+    {
+      "char": "\u3052",
+      "foregroundPixels": 27,
+      "contours": 5
+    },
+    {
+      "char": "\u3053",
+      "foregroundPixels": 16,
+      "contours": 5
+    },
+    {
+      "char": "\u3054",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\u3055",
+      "foregroundPixels": 22,
+      "contours": 4
+    },
+    {
+      "char": "\u3056",
+      "foregroundPixels": 26,
+      "contours": 5
+    },
+    {
+      "char": "\u3057",
+      "foregroundPixels": 15,
+      "contours": 5
+    },
+    {
+      "char": "\u3058",
+      "foregroundPixels": 19,
+      "contours": 7
+    },
+    {
+      "char": "\u3059",
+      "foregroundPixels": 31,
+      "contours": 3
+    },
+    {
+      "char": "\u305a",
+      "foregroundPixels": 32,
+      "contours": 4
+    },
+    {
+      "char": "\u305b",
+      "foregroundPixels": 27,
+      "contours": 3
+    },
+    {
+      "char": "\u305c",
+      "foregroundPixels": 29,
+      "contours": 4
+    },
+    {
+      "char": "\u305d",
+      "foregroundPixels": 26,
+      "contours": 4
+    },
+    {
+      "char": "\u305e",
+      "foregroundPixels": 29,
+      "contours": 5
+    },
+    {
+      "char": "\u305f",
+      "foregroundPixels": 26,
+      "contours": 6
+    },
+    {
+      "char": "\u3060",
+      "foregroundPixels": 30,
+      "contours": 8
+    },
+    {
+      "char": "\u3061",
+      "foregroundPixels": 28,
+      "contours": 4
+    },
+    {
+      "char": "\u3062",
+      "foregroundPixels": 32,
+      "contours": 5
+    },
+    {
+      "char": "\u3063",
+      "foregroundPixels": 13,
+      "contours": 5
+    },
+    {
+      "char": "\u3064",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\u3065",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\u3066",
+      "foregroundPixels": 20,
+      "contours": 7
+    },
+    {
+      "char": "\u3067",
+      "foregroundPixels": 22,
+      "contours": 8
+    },
+    {
+      "char": "\u3068",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\u3069",
+      "foregroundPixels": 24,
+      "contours": 9
+    },
+    {
+      "char": "\u306a",
+      "foregroundPixels": 30,
+      "contours": 8
+    },
+    {
+      "char": "\u306b",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\u306c",
+      "foregroundPixels": 39,
+      "contours": 10
+    },
+    {
+      "char": "\u306d",
+      "foregroundPixels": 33,
+      "contours": 8
+    },
+    {
+      "char": "\u306e",
+      "foregroundPixels": 27,
+      "contours": 9
+    },
+    {
+      "char": "\u306f",
+      "foregroundPixels": 32,
+      "contours": 5
+    },
+    {
+      "char": "\u3070",
+      "foregroundPixels": 34,
+      "contours": 6
+    },
+    {
+      "char": "\u3071",
+      "foregroundPixels": 36,
+      "contours": 6
+    },
+    {
+      "char": "\u3072",
+      "foregroundPixels": 22,
+      "contours": 9
+    },
+    {
+      "char": "\u3073",
+      "foregroundPixels": 26,
+      "contours": 11
+    },
+    {
+      "char": "\u3074",
+      "foregroundPixels": 29,
+      "contours": 9
+    },
+    {
+      "char": "\u3075",
+      "foregroundPixels": 22,
+      "contours": 10
+    },
+    {
+      "char": "\u3076",
+      "foregroundPixels": 26,
+      "contours": 12
+    },
+    {
+      "char": "\u3077",
+      "foregroundPixels": 30,
+      "contours": 12
+    },
+    {
+      "char": "\u3078",
+      "foregroundPixels": 15,
+      "contours": 9
+    },
+    {
+      "char": "\u3079",
+      "foregroundPixels": 19,
+      "contours": 11
+    },
+    {
+      "char": "\u307a",
+      "foregroundPixels": 23,
+      "contours": 11
+    },
+    {
+      "char": "\u307b",
+      "foregroundPixels": 37,
+      "contours": 5
+    },
+    {
+      "char": "\u307c",
+      "foregroundPixels": 38,
+      "contours": 6
+    },
+    {
+      "char": "\u307d",
+      "foregroundPixels": 40,
+      "contours": 6
+    },
+    {
+      "char": "\u307e",
+      "foregroundPixels": 35,
+      "contours": 5
+    },
+    {
+      "char": "\u307f",
+      "foregroundPixels": 29,
+      "contours": 7
+    },
+    {
+      "char": "\u3080",
+      "foregroundPixels": 28,
+      "contours": 7
+    },
+    {
+      "char": "\u3081",
+      "foregroundPixels": 36,
+      "contours": 8
+    },
+    {
+      "char": "\u3082",
+      "foregroundPixels": 28,
+      "contours": 4
+    },
+    {
+      "char": "\u3083",
+      "foregroundPixels": 17,
+      "contours": 4
+    },
+    {
+      "char": "\u3084",
+      "foregroundPixels": 24,
+      "contours": 6
+    },
+    {
+      "char": "\u3085",
+      "foregroundPixels": 21,
+      "contours": 3
+    },
+    {
+      "char": "\u3086",
+      "foregroundPixels": 28,
+      "contours": 6
+    },
+    {
+      "char": "\u3087",
+      "foregroundPixels": 18,
+      "contours": 4
+    },
+    {
+      "char": "\u3088",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\u3089",
+      "foregroundPixels": 22,
+      "contours": 8
+    },
+    {
+      "char": "\u308a",
+      "foregroundPixels": 18,
+      "contours": 7
+    },
+    {
+      "char": "\u308b",
+      "foregroundPixels": 33,
+      "contours": 10
+    },
+    {
+      "char": "\u308c",
+      "foregroundPixels": 27,
+      "contours": 7
+    },
+    {
+      "char": "\u308d",
+      "foregroundPixels": 26,
+      "contours": 9
+    },
+    {
+      "char": "\u308f",
+      "foregroundPixels": 27,
+      "contours": 7
+    },
+    {
+      "char": "\u3092",
+      "foregroundPixels": 30,
+      "contours": 8
+    },
+    {
+      "char": "\u3093",
+      "foregroundPixels": 19,
+      "contours": 9
+    },
+    {
+      "char": "\u30a1",
+      "foregroundPixels": 15,
+      "contours": 4
+    },
+    {
+      "char": "\u30a2",
+      "foregroundPixels": 21,
+      "contours": 5
+    },
+    {
+      "char": "\u30a3",
+      "foregroundPixels": 11,
+      "contours": 4
+    },
+    {
+      "char": "\u30a4",
+      "foregroundPixels": 15,
+      "contours": 5
+    },
+    {
+      "char": "\u30a5",
+      "foregroundPixels": 19,
+      "contours": 3
+    },
+    {
+      "char": "\u30a6",
+      "foregroundPixels": 23,
+      "contours": 4
+    },
+    {
+      "char": "\u30a7",
+      "foregroundPixels": 16,
+      "contours": 1
+    },
+    {
+      "char": "\u30a8",
+      "foregroundPixels": 23,
+      "contours": 1
+    },
+    {
+      "char": "\u30a9",
+      "foregroundPixels": 18,
+      "contours": 3
+    },
+    {
+      "char": "\u30aa",
+      "foregroundPixels": 25,
+      "contours": 6
+    },
+    {
+      "char": "\u30ab",
+      "foregroundPixels": 27,
+      "contours": 4
+    },
+    {
+      "char": "\u30ac",
+      "foregroundPixels": 31,
+      "contours": 5
+    },
+    {
+      "char": "\u30ad",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "\u30ae",
+      "foregroundPixels": 28,
+      "contours": 2
+    },
+    {
+      "char": "\u30af",
+      "foregroundPixels": 18,
+      "contours": 6
+    },
+    {
+      "char": "\u30b0",
+      "foregroundPixels": 21,
+      "contours": 7
+    },
+    {
+      "char": "\u30b1",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\u30b2",
+      "foregroundPixels": 24,
+      "contours": 6
+    },
+    {
+      "char": "\u30b3",
+      "foregroundPixels": 21,
+      "contours": 1
+    },
+    {
+      "char": "\u30b4",
+      "foregroundPixels": 24,
+      "contours": 2
+    },
+    {
+      "char": "\u30b5",
+      "foregroundPixels": 25,
+      "contours": 3
+    },
+    {
+      "char": "\u30b6",
+      "foregroundPixels": 27,
+      "contours": 4
+    },
+    {
+      "char": "\u30b7",
+      "foregroundPixels": 18,
+      "contours": 6
+    },
+    {
+      "char": "\u30b8",
+      "foregroundPixels": 22,
+      "contours": 8
+    },
+    {
+      "char": "\u30b9",
+      "foregroundPixels": 21,
+      "contours": 10
+    },
+    {
+      "char": "\u30ba",
+      "foregroundPixels": 24,
+      "contours": 11
+    },
+    {
+      "char": "\u30bb",
+      "foregroundPixels": 24,
+      "contours": 3
+    },
+    {
+      "char": "\u30bc",
+      "foregroundPixels": 28,
+      "contours": 4
+    },
+    {
+      "char": "\u30bd",
+      "foregroundPixels": 15,
+      "contours": 6
+    },
+    {
+      "char": "\u30be",
+      "foregroundPixels": 17,
+      "contours": 8
+    },
+    {
+      "char": "\u30bf",
+      "foregroundPixels": 24,
+      "contours": 6
+    },
+    {
+      "char": "\u30c0",
+      "foregroundPixels": 27,
+      "contours": 7
+    },
+    {
+      "char": "\u30c1",
+      "foregroundPixels": 24,
+      "contours": 3
+    },
+    {
+      "char": "\u30c2",
+      "foregroundPixels": 27,
+      "contours": 3
+    },
+    {
+      "char": "\u30c3",
+      "foregroundPixels": 14,
+      "contours": 5
+    },
+    {
+      "char": "\u30c4",
+      "foregroundPixels": 19,
+      "contours": 6
+    },
+    {
+      "char": "\u30c5",
+      "foregroundPixels": 22,
+      "contours": 8
+    },
+    {
+      "char": "\u30c6",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\u30c7",
+      "foregroundPixels": 26,
+      "contours": 6
+    },
+    {
+      "char": "\u30c8",
+      "foregroundPixels": 17,
+      "contours": 2
+    },
+    {
+      "char": "\u30c9",
+      "foregroundPixels": 21,
+      "contours": 4
+    },
+    {
+      "char": "\u30ca",
+      "foregroundPixels": 20,
+      "contours": 3
+    },
+    {
+      "char": "\u30cb",
+      "foregroundPixels": 16,
+      "contours": 2
+    },
+    {
+      "char": "\u30cc",
+      "foregroundPixels": 25,
+      "contours": 8
+    },
+    {
+      "char": "\u30cd",
+      "foregroundPixels": 24,
+      "contours": 6
+    },
+    {
+      "char": "\u30ce",
+      "foregroundPixels": 12,
+      "contours": 6
+    },
+    {
+      "char": "\u30cf",
+      "foregroundPixels": 19,
+      "contours": 6
+    },
+    {
+      "char": "\u30d0",
+      "foregroundPixels": 23,
+      "contours": 7
+    },
+    {
+      "char": "\u30d1",
+      "foregroundPixels": 25,
+      "contours": 6
+    },
+    {
+      "char": "\u30d2",
+      "foregroundPixels": 23,
+      "contours": 3
+    },
+    {
+      "char": "\u30d3",
+      "foregroundPixels": 27,
+      "contours": 4
+    },
+    {
+      "char": "\u30d4",
+      "foregroundPixels": 29,
+      "contours": 4
+    },
+    {
+      "char": "\u30d5",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\u30d6",
+      "foregroundPixels": 22,
+      "contours": 7
+    },
+    {
+      "char": "\u30d7",
+      "foregroundPixels": 25,
+      "contours": 6
+    },
+    {
+      "char": "\u30d8",
+      "foregroundPixels": 13,
+      "contours": 9
+    },
+    {
+      "char": "\u30d9",
+      "foregroundPixels": 17,
+      "contours": 11
+    },
+    {
+      "char": "\u30da",
+      "foregroundPixels": 21,
+      "contours": 11
+    },
+    {
+      "char": "\u30db",
+      "foregroundPixels": 27,
+      "contours": 5
+    },
+    {
+      "char": "\u30dc",
+      "foregroundPixels": 31,
+      "contours": 6
+    },
+    {
+      "char": "\u30dd",
+      "foregroundPixels": 33,
+      "contours": 6
+    },
+    {
+      "char": "\u30de",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\u30df",
+      "foregroundPixels": 25,
+      "contours": 7
+    },
+    {
+      "char": "\u30e0",
+      "foregroundPixels": 22,
+      "contours": 5
+    },
+    {
+      "char": "\u30e1",
+      "foregroundPixels": 20,
+      "contours": 11
+    },
+    {
+      "char": "\u30e2",
+      "foregroundPixels": 28,
+      "contours": 2
+    },
+    {
+      "char": "\u30e3",
+      "foregroundPixels": 16,
+      "contours": 2
+    },
+    {
+      "char": "\u30e4",
+      "foregroundPixels": 21,
+      "contours": 6
+    },
+    {
+      "char": "\u30e5",
+      "foregroundPixels": 15,
+      "contours": 1
+    },
+    {
+      "char": "\u30e6",
+      "foregroundPixels": 22,
+      "contours": 1
+    },
+    {
+      "char": "\u30e7",
+      "foregroundPixels": 22,
+      "contours": 1
+    },
+    {
+      "char": "\u30e8",
+      "foregroundPixels": 30,
+      "contours": 1
+    },
+    {
+      "char": "\u30e9",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\u30ea",
+      "foregroundPixels": 18,
+      "contours": 4
+    },
+    {
+      "char": "\u30eb",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\u30ec",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "\u30ed",
+      "foregroundPixels": 32,
+      "contours": 2
+    },
+    {
+      "char": "\u30ef",
+      "foregroundPixels": 23,
+      "contours": 4
+    },
+    {
+      "char": "\u30f2",
+      "foregroundPixels": 27,
+      "contours": 4
+    },
+    {
+      "char": "\u30f3",
+      "foregroundPixels": 14,
+      "contours": 5
+    },
+    {
+      "char": "\u30fb",
+      "foregroundPixels": 4,
+      "contours": 1
+    },
+    {
+      "char": "\u329a",
+      "foregroundPixels": 23,
+      "contours": 8
+    },
+    {
+      "char": "\u329b",
+      "foregroundPixels": 23,
+      "contours": 4
+    },
+    {
+      "char": "\uff01",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "\uff05",
+      "foregroundPixels": 26,
+      "contours": 13
+    },
+    {
+      "char": "\uff06",
+      "foregroundPixels": 25,
+      "contours": 11
+    },
+    {
+      "char": "\uff08",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "\uff09",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "\uff0b",
+      "foregroundPixels": 13,
+      "contours": 1
+    },
+    {
+      "char": "\uff0c",
+      "foregroundPixels": 6,
+      "contours": 2
+    },
+    {
+      "char": "\uff0d",
+      "foregroundPixels": 7,
+      "contours": 1
+    },
+    {
+      "char": "\uff0e",
+      "foregroundPixels": 4,
+      "contours": 1
+    },
+    {
+      "char": "\uff0f",
+      "foregroundPixels": 10,
+      "contours": 5
+    },
+    {
+      "char": "\uff10",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\uff11",
+      "foregroundPixels": 12,
+      "contours": 1
+    },
+    {
+      "char": "\uff12",
+      "foregroundPixels": 21,
+      "contours": 8
+    },
+    {
+      "char": "\uff13",
+      "foregroundPixels": 22,
+      "contours": 7
+    },
+    {
+      "char": "\uff14",
+      "foregroundPixels": 22,
+      "contours": 3
+    },
+    {
+      "char": "\uff15",
+      "foregroundPixels": 23,
+      "contours": 4
+    },
+    {
+      "char": "\uff16",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\uff17",
+      "foregroundPixels": 15,
+      "contours": 4
+    },
+    {
+      "char": "\uff18",
+      "foregroundPixels": 26,
+      "contours": 7
+    },
+    {
+      "char": "\uff19",
+      "foregroundPixels": 25,
+      "contours": 5
+    },
+    {
+      "char": "\uff1a",
+      "foregroundPixels": 8,
+      "contours": 2
+    },
+    {
+      "char": "\uff1b",
+      "foregroundPixels": 10,
+      "contours": 3
+    },
+    {
+      "char": "\uff1d",
+      "foregroundPixels": 12,
+      "contours": 2
+    },
+    {
+      "char": "\uff1f",
+      "foregroundPixels": 16,
+      "contours": 6
+    },
+    {
+      "char": "\uff20",
+      "foregroundPixels": 28,
+      "contours": 10
+    },
+    {
+      "char": "\uff21",
+      "foregroundPixels": 26,
+      "contours": 2
+    },
+    {
+      "char": "\uff22",
+      "foregroundPixels": 29,
+      "contours": 3
+    },
+    {
+      "char": "\uff23",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\uff24",
+      "foregroundPixels": 26,
+      "contours": 2
+    },
+    {
+      "char": "\uff25",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "\uff26",
+      "foregroundPixels": 19,
+      "contours": 1
+    },
+    {
+      "char": "\uff27",
+      "foregroundPixels": 23,
+      "contours": 5
+    },
+    {
+      "char": "\uff28",
+      "foregroundPixels": 24,
+      "contours": 1
+    },
+    {
+      "char": "\uff29",
+      "foregroundPixels": 14,
+      "contours": 1
+    },
+    {
+      "char": "\uff2a",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\uff2b",
+      "foregroundPixels": 20,
+      "contours": 8
+    },
+    {
+      "char": "\uff2c",
+      "foregroundPixels": 15,
+      "contours": 1
+    },
+    {
+      "char": "\uff2d",
+      "foregroundPixels": 28,
+      "contours": 3
+    },
+    {
+      "char": "\uff2e",
+      "foregroundPixels": 28,
+      "contours": 4
+    },
+    {
+      "char": "\uff2f",
+      "foregroundPixels": 24,
+      "contours": 4
+    },
+    {
+      "char": "\uff30",
+      "foregroundPixels": 22,
+      "contours": 2
+    },
+    {
+      "char": "\uff31",
+      "foregroundPixels": 26,
+      "contours": 4
+    },
+    {
+      "char": "\uff32",
+      "foregroundPixels": 26,
+      "contours": 3
+    },
+    {
+      "char": "\uff33",
+      "foregroundPixels": 21,
+      "contours": 7
+    },
+    {
+      "char": "\uff34",
+      "foregroundPixels": 15,
+      "contours": 1
+    },
+    {
+      "char": "\uff35",
+      "foregroundPixels": 22,
+      "contours": 3
+    },
+    {
+      "char": "\uff36",
+      "foregroundPixels": 20,
+      "contours": 5
+    },
+    {
+      "char": "\uff37",
+      "foregroundPixels": 28,
+      "contours": 3
+    },
+    {
+      "char": "\uff38",
+      "foregroundPixels": 20,
+      "contours": 9
+    },
+    {
+      "char": "\uff39",
+      "foregroundPixels": 16,
+      "contours": 7
+    },
+    {
+      "char": "\uff3a",
+      "foregroundPixels": 20,
+      "contours": 6
+    },
+    {
+      "char": "\uff3f",
+      "foregroundPixels": 7,
+      "contours": 1
+    },
+    {
+      "char": "\uff41",
+      "foregroundPixels": 19,
+      "contours": 3
+    },
+    {
+      "char": "\uff42",
+      "foregroundPixels": 21,
+      "contours": 2
+    },
+    {
+      "char": "\uff43",
+      "foregroundPixels": 14,
+      "contours": 5
+    },
+    {
+      "char": "\uff44",
+      "foregroundPixels": 21,
+      "contours": 2
+    },
+    {
+      "char": "\uff45",
+      "foregroundPixels": 20,
+      "contours": 3
+    },
+    {
+      "char": "\uff46",
+      "foregroundPixels": 14,
+      "contours": 2
+    },
+    {
+      "char": "\uff47",
+      "foregroundPixels": 22,
+      "contours": 3
+    },
+    {
+      "char": "\uff48",
+      "foregroundPixels": 18,
+      "contours": 2
+    },
+    {
+      "char": "\uff49",
+      "foregroundPixels": 7,
+      "contours": 2
+    },
+    {
+      "char": "\uff4a",
+      "foregroundPixels": 9,
+      "contours": 3
+    },
+    {
+      "char": "\uff4b",
+      "foregroundPixels": 17,
+      "contours": 7
+    },
+    {
+      "char": "\uff4c",
+      "foregroundPixels": 10,
+      "contours": 1
+    },
+    {
+      "char": "\uff4d",
+      "foregroundPixels": 20,
+      "contours": 2
+    },
+    {
+      "char": "\uff4e",
+      "foregroundPixels": 15,
+      "contours": 3
+    },
+    {
+      "char": "\uff4f",
+      "foregroundPixels": 16,
+      "contours": 4
+    },
+    {
+      "char": "\uff50",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "\uff51",
+      "foregroundPixels": 19,
+      "contours": 2
+    },
+    {
+      "char": "\uff52",
+      "foregroundPixels": 10,
+      "contours": 3
+    },
+    {
+      "char": "\uff53",
+      "foregroundPixels": 17,
+      "contours": 6
+    },
+    {
+      "char": "\uff54",
+      "foregroundPixels": 12,
+      "contours": 2
+    },
+    {
+      "char": "\uff55",
+      "foregroundPixels": 15,
+      "contours": 2
+    },
+    {
+      "char": "\uff56",
+      "foregroundPixels": 12,
+      "contours": 5
+    },
+    {
+      "char": "\uff57",
+      "foregroundPixels": 16,
+      "contours": 5
+    },
+    {
+      "char": "\uff58",
+      "foregroundPixels": 12,
+      "contours": 9
+    },
+    {
+      "char": "\uff59",
+      "foregroundPixels": 17,
+      "contours": 3
+    },
+    {
+      "char": "\uff5a",
+      "foregroundPixels": 6,
+      "contours": 4
+    }
+  ],
+  "outputs": {
+    "hgss-dialogue-solid.ttf": "ab31b3f0bb17f586f1db0dc3d7902d5753b40d1b6ecb0fe2dd2b11ac735d0029",
+    "hgss-dialogue-solid.woff": "6321c184affff27b0a9627bc43e9bbd0573ec8bd40731fce969595678b685215",
+    "hgss-dialogue-transparent.png": "c3291a938fc66ee6f1ee5921eddbde78d267fd1ede9a61d32a90cfcbb9f4b714"
+  }
+}

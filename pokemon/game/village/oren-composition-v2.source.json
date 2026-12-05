@@ -1,0 +1,52 @@
+{
+  "kind": "source-native-selected-map-background",
+  "background": "cp06-c-compact-v2",
+  "crop": {
+    "x": 49,
+    "y": 43,
+    "w": 12,
+    "h": 10
+  },
+  "sha256": "ff00a20d8fba7ee43d79aa87439c72368d56ee677136d092421de0658522db43",
+  "mapSha256": "515fea5df465253d31c1e673cb1da17092ed1aa4bcb56ed2ef25f5fb0ed15074",
+  "limits": "Static background only. No gameplay, participants, Oren, Skitty or saved identities baked. Captured through actual selected map and village scenery. v1 untouched.",
+  "version": 2,
+  "revision": 2,
+  "file": "oren-composition-v2.png",
+  "width": 192,
+  "height": 160,
+  "captureScript": "scripts/capture-oren-background-v2.ts",
+  "captureScriptSha256": "ae862b583045579437e304dd72bf768aaad7f164088a4060bd88a04d7dc7679d",
+  "retainedV1": {
+    "file": "oren-composition-v1.png",
+    "sha256": "24c8dcf52da9f79f8ab107c83df35c9b0ba107e07c3d635259d0bb82e55bcf4f",
+    "unchanged": true
+  },
+  "sourceFiles": [
+    {
+      "path": "src/shared/compact-village-layout.ts",
+      "sha256": "5a5dd94bce74c613636859a5622072fd819f219b710c968b7c06a236d2ef4823"
+    },
+    {
+      "path": "src/shared/village-place-layout.ts",
+      "sha256": "040f408e2576d049496134023a1fcf9db6591503852b1c69e74ac7d64fd63f0e"
+    },
+    {
+      "path": "src/shared/oren-composition-stage.ts",
+      "sha256": "ea3ebf1fe33f1161ae7f49704b631ce4ac6fce192504f00bd6c6394569dd98b7"
+    },
+    {
+      "path": "src/client/game/compact-village-scene.ts",
+      "sha256": "ab6be1657ff86004427c2329e095a92e117fae94a8484eb9242ca5c61a604bbb"
+    },
+    {
+      "path": "src/client/game/village-scene.ts",
+      "sha256": "94e7470032f3bc55adb094bf8487acb6cb89f6bd941044cf5e10bc88bf8b7284"
+    },
+    {
+      "path": "public/pokemon/game/compact-village/terrain.png",
+      "sha256": "07dacd2fec60c0e1dadef59d0c96ecf07bc1837d5c6246935a69643f31ca10c7"
+    }
+  ],
+  "sourceNativeProvenance": "Village building/field native sources retain repository provenance; compact ground atlas documented in public/pokemon/game/compact-village/source.json. No generated image, repaint or rescaling. Frozen background only; saved recipe owns appearances/positions."
+}

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "recordId": "art-region-ar-01",
+  "tileSize": 16,
+  "assets": [
+    {
+      "key": "village.arrival",
+      "file": "arrival-marker.png",
+      "width": 64,
+      "height": 40,
+      "offset": [
+        0,
+        -8
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "sha256": "0037796decabc10cee336cbc6390ef5082e0637b59d7a733364f0f17f374796d",
+      "nativeSign": {
+        "file": "arrival-sign29.NSBMD",
+        "sha256": "79bb09f480f34420481952bf9871e44ebd09d37d5add1db372a03826a85fffae",
+        "width": 16,
+        "height": 23,
+        "counts": {
+          "vertices": 40,
+          "polygons": 11,
+          "triangles": 0,
+          "quads": 11
+        },
+        "camera": {
+          "width": 16,
+          "height": 23,
+          "bounds": [
+            [
+              -7.5,
+              -18.296387963201916
+            ],
+            [
+              8.5,
+              4.242640687119284
+            ]
+          ],
+          "pixelsPerModelUnit": 1.0,
+          "camera": {
+            "elevation": 45,
+            "front": 1
+          }
+        }
+      }
+    },
+    {
+      "key": "village.return",
+      "file": "return-marker.png",
+      "width": 64,
+      "height": 40,
+      "offset": [
+        0,
+        -8
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "sha256": "f8c4c81e7cab695f11d6e622fc563b7149bd2dd1ea5e8045e7916ab43dedc8c1",
+      "nativeSign": {
+        "file": "return-sign32.NSBMD",
+        "sha256": "44107a5cc498add2b092b355517bc3fe85af35470b626ab2e6494c308789afad",
+        "width": 24,
+        "height": 31,
+        "counts": {
+          "vertices": 94,
+          "polygons": 25,
+          "triangles": 2,
+          "quads": 23
+        },
+        "camera": {
+          "width": 24,
+          "height": 31,
+          "bounds": [
+            [
+              -12.0,
+              -28.54943629040686
+            ],
+            [
+              12.0,
+              2.1213203435596424
+            ]
+          ],
+          "pixelsPerModelUnit": 1.0,
+          "camera": {
+            "elevation": 45,
+            "front": 1
+          }
+        }
+      }
+    }
+  ],
+  "assembly": "Original native sign meshes, source rock and native grass/flowers. Arrangement of a sign in a small stone-edged planting is authored. No recolouring, resizing or generated source pixels.",
+  "meaning": "Ordinary trail markers. Arrival is scenery only. Return becomes a portal only through the existing world interaction. No Fly, badge, Surf or other ability symbol is present.",
+  "drawContract": "Draw at anchor solid origin*16 plus offset. Bottom aligns with the fixed4x2 footprint. The shallow stone-edged planting is nontraversable; stand cells and exterior paths remain unchanged."
+}

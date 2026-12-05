@@ -1,0 +1,3033 @@
+{
+  "rig": "neutral-gen4-v1",
+  "frame": {
+    "width": 32,
+    "height": 32,
+    "columns": 3,
+    "rows": [
+      "down",
+      "up",
+      "left",
+      "right"
+    ],
+    "poses": [
+      "idle",
+      "step1",
+      "step2"
+    ],
+    "foot": [
+      16,
+      30
+    ]
+  },
+  "options": {
+    "skin": [
+      "light",
+      "warm",
+      "medium",
+      "deep"
+    ],
+    "hairStyle": [
+      "crop",
+      "bob",
+      "ponytail"
+    ],
+    "hairColor": [
+      "ink",
+      "chestnut",
+      "gold",
+      "silver"
+    ],
+    "outfitShape": [
+      "field-jacket",
+      "hoodie",
+      "tunic"
+    ],
+    "outfitColor": [
+      "scarlet",
+      "teal",
+      "navy",
+      "ochre"
+    ],
+    "headwear": [
+      "none",
+      "cap"
+    ],
+    "accessory": [
+      "none",
+      "round-glasses"
+    ]
+  },
+  "shapeCombinations": 36,
+  "layerOrder": [
+    "body",
+    "outfit",
+    "hair",
+    "headwear",
+    "accessory"
+  ],
+  "sourceFrameMapping": {
+    "sourceCell": 64,
+    "scale": 2,
+    "rows": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "columns": [
+      0,
+      1,
+      3
+    ]
+  },
+  "provenance": "Coffee Cup / Poltergeist modular PNG data; one neutral-use source body. Not Nintendo-extracted whole Ethan/Lyra sprites. See scripts/game-art-source/sources.json.",
+  "notes": [
+    "Source gender labels are retained only in provenance, never eligibility.",
+    "Prepared body iris pixels use one shared brown ramp across every skin variant; original source PNGs are unchanged.",
+    "Tunic-length collared long top and leggings are assembled from source trenchcoat and pants-and-boots layers.",
+    "Cap-fitted crown alpha is authored; lower hair silhouette remains source-based."
+  ],
+  "assets": [
+    {
+      "file": "body-light.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "e1154208d1bc2f43c266ce53ba34a65d52d90f744f59b90c6fe897cf45ae1061",
+      "provenance": "source-layer-normalized",
+      "source": "coffee-cup/body-light.png; twelve iris pixels normalized to the shared brown eye ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 234
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 234
+        }
+      ]
+    },
+    {
+      "file": "body-warm.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "60bc7f4a68c3edcfac73511fd1f5aa4ad9d83af65a14e5c7114aa387e1149833",
+      "provenance": "source-layer-normalized",
+      "source": "coffee-cup/body-warm.png; twelve iris pixels normalized to the shared brown eye ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 234
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 234
+        }
+      ]
+    },
+    {
+      "file": "body-medium.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "c1db2cfa61781299baf0964afdf57c89fd70c8be71693d115b423be6af550fb6",
+      "provenance": "source-layer-normalized",
+      "source": "coffee-cup/body-medium.png; twelve iris pixels normalized to the shared brown eye ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 234
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 234
+        }
+      ]
+    },
+    {
+      "file": "body-deep.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "944f1f6a9da3479a0f42ee7705b580662e6d41ec51f28844e6292bdcd2ab8711",
+      "provenance": "source-layer-normalized",
+      "source": "coffee-cup/body-deep.png; twelve iris pixels normalized to the shared brown eye ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 283
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 281
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 281
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 234
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 215
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 237
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 234
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-ink.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "eb449cc6ac3588a07c50e8c5b6c56745f6c84b90e80205cf32c6f7e98970f919",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-crop-ink.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 145
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 198
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 164
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-ink-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "4d797d7449b5380563958494d7d2b51c551db86b4889ddb3e71bacd2d920313c",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-crop-ink.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 18
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 32
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-chestnut.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "cc049703788b71ed45186546fa5298d5629e9fcac27a78865b7b6576155b7775",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-crop-chestnut.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 145
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 198
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 164
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-chestnut-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "e0c04a88c375c6f73882434cdff9504fd0f6449c838fb6232298a2f7c7d122e9",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-crop-chestnut.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 18
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 32
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-gold.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "27f2a92d5bd91d9d14a4781175b4dfc1e266a006728e269ee4b156b80cf7f169",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-crop-gold.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 145
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 198
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 164
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-gold-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "6a1d0d292d9780573d293f6212ab619b521d31f4960b38db03257d2e54bea9c1",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-crop-gold.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 18
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 32
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-silver.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "9e316f4d180f7f6703c5b87642e57020128a1ac48b2c3791756b01a5a960ccd8",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-crop-silver.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 145
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 145
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 198
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 198
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 164
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 164
+        }
+      ]
+    },
+    {
+      "file": "hair-crop-silver-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "662fb78ea0b8490c9f29acb2a61f4db9e690fb5b2fa6e154a218ee78d8e4cc56",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-crop-silver.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 18
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 18
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 32
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-ink.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "052e6e499ca1dbcdfebd0f1cb7b02aca865d3050b2fca706643127c3adaecfd8",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-bob-ink.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 171
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 206
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 168
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-ink-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "a6e0c84ea11fbf9118d64b5ad817e0c254fc2a6dab31f2b7d32ae38391debe6c",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-bob-ink.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 34
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 38
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 30
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-chestnut.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "2739f58b7223f6e1f490b20fba8bc63209b87888539ee5833cfef203dcc2622e",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-bob-chestnut.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 171
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 206
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 168
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-chestnut-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "63bd0d2e4e3f8924a3425b9f25473ddcbe5ab32a028d0f0bdc18d6442456a819",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-bob-chestnut.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 34
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 38
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 30
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-gold.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "a9da80879dcfb5a365ee642ce0d61b87a8eba2c405ebc593e9725bd6653f3143",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-bob-gold.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 171
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 206
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 168
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-gold-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "f458c4741b76825a8123bbd090bd440c09080c3a947edcabc8b70c3cbd8dacfc",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-bob-gold.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 34
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 38
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 30
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-silver.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "4bf489043dcef10076613ff5d3a9a78c9ee085909c85cb565a59efa53a74b13b",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-bob-silver.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 171
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 171
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 206
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 206
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 168
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 168
+        }
+      ]
+    },
+    {
+      "file": "hair-bob-silver-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "b4afb3a5f977e6ca85fbed14e110c79ae7ceaf920ac6598400a2cf9de36c4840",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-bob-silver.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 34
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 34
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 38
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 38
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 30
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 30
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-ink.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "2bcef1f8c6a65804904e24f10250cb073d478d9edbae6d44b1d4b5806e125157",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-ponytail-ink.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 140
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 204
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 205
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 205
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 179
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 179
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-ink-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "ee59bd23dc34d3a6aab22886e91265f9c51edf53d9ee7afbf621ce1c2054ed50",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-ponytail-ink.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 13
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 36
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-chestnut.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "0231fcac00f1a0a1d4fc40de8a6d355ab9232159c83bcc0d7bf243be1752e7d0",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-ponytail-chestnut.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 140
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 204
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 205
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 205
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 179
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 179
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-chestnut-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "b798171c9929a507512f37f649f2df28206e7d08c0657893b9fe318208aa812b",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-ponytail-chestnut.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 13
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 36
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-gold.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "2e6df0437400b1293760a1d584f93fae7a5b1ee6b0a4b4e5be6ba484fbdfaba2",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-ponytail-gold.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 140
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 204
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 205
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 205
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 179
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 179
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-gold-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "399478f4a36ceb4b8348abf07d84fab33a0c5361b0c0a68f518249deb4e8a487",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-ponytail-gold.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 13
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 36
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-silver.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "3a7a20f4d3f1bd6999ee29568039ff9fb5e48224830bee1d346e8f2e494f69be",
+      "provenance": "source-layer",
+      "source": "coffee-cup/hair-ponytail-silver.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 140
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 140
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 204
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 205
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 205
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 179
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 178
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 179
+        }
+      ]
+    },
+    {
+      "file": "hair-ponytail-silver-cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "2df2cc7ad49a5e52b2fe075e4acd45bd2438419254569eefbc1895f7c2395a1c",
+      "provenance": "source-layer-fitted",
+      "source": "coffee-cup/hair-ponytail-silver.png + authored crown fit to coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 13
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 13
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 36
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 44
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "outfit-field-jacket-scarlet.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "3cbcb48d83f5ab458d16abdac5e9e9c5388d4b4b828d087b11048ec372d1b37a",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/jacket.png + coffee-cup/trousers.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 71
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 61
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 61
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 67
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 71
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 71
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 37
+        }
+      ]
+    },
+    {
+      "file": "outfit-field-jacket-teal.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "2087200e9e11f5c9808d03f4189fcb9cfec6ee010a27427785165c5958f54587",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/jacket.png + coffee-cup/trousers.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 71
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 61
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 61
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 67
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 71
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 71
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 37
+        }
+      ]
+    },
+    {
+      "file": "outfit-field-jacket-navy.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "03987255aafa4e3c9f31f06a4ca9808ed7b3cf39ff7c8e7f93580482a6886a88",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/jacket.png + coffee-cup/trousers.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 71
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 61
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 61
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 67
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 71
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 71
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 37
+        }
+      ]
+    },
+    {
+      "file": "outfit-field-jacket-ochre.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "465a6a25600f3566127cb2dc6e505892f9143aefe8b2c6e1f75c30878376314e",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/jacket.png + coffee-cup/trousers.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 71
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 61
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 61
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 67
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 71
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 71
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 37
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 23
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 42
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 37
+        }
+      ]
+    },
+    {
+      "file": "outfit-hoodie-scarlet.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "58cf842290d5c0a1751ecbc222ddf8fa7d9599d9a08cb04781b4773c185abae9",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/hoodie.png + coffee-cup/shorts.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 58
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 58
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 84
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "outfit-hoodie-teal.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "b19bd4cb7710965376ddec9d58f1de7c491c15929635d38c5faf6d628b8e9eb1",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/hoodie.png + coffee-cup/shorts.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 58
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 58
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 84
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "outfit-hoodie-navy.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "496e5ffc77fde92d4c97e4245b4b7f32622417fe8e7e3a58cb2b58bf95f31734",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/hoodie.png + coffee-cup/shorts.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 58
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 58
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 84
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "outfit-hoodie-ochre.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "601f7d2aa4dddfca9e8337c6ba1ccf26b5d4af6910902a06d63d4fae62a81f9c",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/hoodie.png + coffee-cup/shorts.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 58
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 58
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 84
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 84
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 45
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 32
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 51
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 45
+        }
+      ]
+    },
+    {
+      "file": "outfit-tunic-scarlet.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "cbc59533172aa2424e3f45c5e2f0b30fd88570e98ce5bd082b3dfa501e4869d2",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/long-tunic.png + coffee-cup/leggings.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 64
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 64
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 77
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 76
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 76
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 36
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 36
+        }
+      ]
+    },
+    {
+      "file": "outfit-tunic-teal.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "d0dd35d1282c61099bf117f0d6965521daff62a009569a1dcf37c5e93feed35b",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/long-tunic.png + coffee-cup/leggings.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 64
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 64
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 77
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 76
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 76
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 36
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 36
+        }
+      ]
+    },
+    {
+      "file": "outfit-tunic-navy.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "e4105d14475665ac5e2ab3432f939754e956c7b5fc0628fee8b877c873ccd3fd",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/long-tunic.png + coffee-cup/leggings.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 64
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 64
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 77
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 76
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 76
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 36
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 36
+        }
+      ]
+    },
+    {
+      "file": "outfit-tunic-ochre.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "977d8504d0e07b1a5491c92c25e1e9757247d840c52a8f6c9511ae6f110fded2",
+      "provenance": "source-layer-assembly",
+      "source": "coffee-cup/long-tunic.png + coffee-cup/leggings.png; isolated cloth ramp",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 63
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 64
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 64
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 77
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 76
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 76
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 36
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 20
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 41
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 36
+        }
+      ]
+    },
+    {
+      "file": "cap.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "1078245e68d1af9d709bffbd15d6aca33c63193751857547307b426096720f87",
+      "provenance": "source-layer",
+      "source": "coffee-cup/cap.png",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 146
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 146
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 146
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 176
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 176
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 176
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 151
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 151
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 151
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 151
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 151
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 151
+        }
+      ]
+    },
+    {
+      "file": "round-glasses.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "4e59bcd49c055a0549bc487ebed444e0d6172a531ec85bdff876c8121d3852ef",
+      "provenance": "source-layer",
+      "source": "coffee-cup/glasses.png; back frames transparent",
+      "frames": [
+        {
+          "direction": "down",
+          "pose": "idle",
+          "pixelCount": 11
+        },
+        {
+          "direction": "down",
+          "pose": "step1",
+          "pixelCount": 11
+        },
+        {
+          "direction": "down",
+          "pose": "step2",
+          "pixelCount": 11
+        },
+        {
+          "direction": "up",
+          "pose": "idle",
+          "pixelCount": 0
+        },
+        {
+          "direction": "up",
+          "pose": "step1",
+          "pixelCount": 0
+        },
+        {
+          "direction": "up",
+          "pose": "step2",
+          "pixelCount": 0
+        },
+        {
+          "direction": "left",
+          "pose": "idle",
+          "pixelCount": 4
+        },
+        {
+          "direction": "left",
+          "pose": "step1",
+          "pixelCount": 4
+        },
+        {
+          "direction": "left",
+          "pose": "step2",
+          "pixelCount": 4
+        },
+        {
+          "direction": "right",
+          "pose": "idle",
+          "pixelCount": 4
+        },
+        {
+          "direction": "right",
+          "pose": "step1",
+          "pixelCount": 4
+        },
+        {
+          "direction": "right",
+          "pose": "step2",
+          "pixelCount": 4
+        }
+      ]
+    }
+  ]
+}

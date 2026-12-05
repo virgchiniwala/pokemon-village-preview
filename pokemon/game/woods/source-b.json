@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "repository": "https://github.com/pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "archives": [
+    {
+      "path": "files/a/0/4/4",
+      "sha256": "6385837c11139c543884434a54768e7279b485214b7ca309cf8a670d8f98d647",
+      "url": "https://github.com/pret/pokeheartgold/blob/6988158691eb6178cff697cda0428045ddcba5fb/files/a/0/4/4"
+    }
+  ],
+  "assets": [
+    {
+      "key": "quarry-floor",
+      "file": "quarry-floor.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "2637e4cb3504452a549449027f3529a6c4087ee44f8d7aa06d89876f3bf2d9e5",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "road05",
+      "palette": "road05",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "quarry-rock",
+      "file": "quarry-rock.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "38307c2043a4b1cac900c5a0e41e56170c0f3cc0b4417c09c6956dea17e634f2",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "rock01",
+      "palette": "rock01",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "cave-floor",
+      "file": "cave-floor.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "f2395ca0ddd636aee76d6693b31164e129c216ad1cde43f39028768aa1f99ec1",
+      "archive": "files/a/0/4/4",
+      "member": 80,
+      "memberSha256": "1e433231b7808592ea758e710b50de529db8982aa04e7cd582df353229e8482b",
+      "texture": "droad01",
+      "palette": "droad01_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "cave-ceiling",
+      "file": "cave-ceiling.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4acf3a74a183aa368dabe6a0aa81dcf63b61b866bf6e6d8d08e17ed1a2d32dff",
+      "archive": "files/a/0/4/4",
+      "member": 80,
+      "memberSha256": "1e433231b7808592ea758e710b50de529db8982aa04e7cd582df353229e8482b",
+      "texture": "dcliff01",
+      "palette": "dcliff01_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "cave-wall",
+      "file": "cave-wall.png",
+      "width": 32,
+      "height": 16,
+      "sha256": "318db6ccf8c3cb7d4f20695a86e8d23ff7668ee665d9f6677e926b14f217657f",
+      "archive": "files/a/0/4/4",
+      "member": 80,
+      "memberSha256": "1e433231b7808592ea758e710b50de529db8982aa04e7cd582df353229e8482b",
+      "texture": "dwall_n",
+      "palette": "dwall_n_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "cave-rock",
+      "file": "cave-rock.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "3cac5a38d7372d5c34bf27dea436ec96ad6a84fd11f3f904f7200c977c52ed90",
+      "archive": "files/a/0/4/4",
+      "member": 80,
+      "memberSha256": "1e433231b7808592ea758e710b50de529db8982aa04e7cd582df353229e8482b",
+      "texture": "d_rock01s",
+      "palette": "d_rock01s_pl",
+      "transform": "unchanged native texture RGBA decode"
+    },
+    {
+      "key": "quarry-ceiling",
+      "file": "quarry-ceiling.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "268beebfa5e3bb10464b62fe70e8531a79dff3a04191db00ef6ba11ec09f3a1b",
+      "archive": "files/a/0/4/4",
+      "member": 2,
+      "memberSha256": "bfecfce0640b92a69c32fe4339cafc5a77a088a668a66f67b12e6be8cf727de1",
+      "texture": "cliff01gs",
+      "palette": "cliff01",
+      "transform": "unchanged native texture RGBA decode"
+    }
+  ],
+  "semantics": "Passive ordinary quarry and cave terrain only. No item, fossil-revival, darkness, clock, climb or new traversal mechanics."
+}

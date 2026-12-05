@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "key": "bench",
+      "file": "bench.png",
+      "width": 34,
+      "height": 16,
+      "sha256": "87741c56920bd8e8cca9781717cfa4f0fb209b7a969f220789dceb738adb990c",
+      "source": {
+        "name": "bench",
+        "file": "bench-201.NSBMD",
+        "member": 201,
+        "sha256": "77b4d784b6ceaab740ca2051eb6a97c148d960753184ccad0c0d21ee0e3e9aff"
+      },
+      "nativeCounts": {
+        "vertices": 86,
+        "polygons": 25,
+        "triangles": 6,
+        "quads": 19
+      },
+      "camera": {
+        "width": 34,
+        "height": 16,
+        "bounds": [
+          [
+            -17.0,
+            -8.838834764831844
+          ],
+          [
+            17.0,
+            6.717514421272201
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    },
+    {
+      "key": "low-wall",
+      "file": "low-wall.png",
+      "width": 32,
+      "height": 14,
+      "sha256": "88143fb3d8509680adc2983b30e267e2d6e8aa287f2f3ba2558082d1f430eab1",
+      "source": {
+        "name": "low-wall",
+        "file": "low-wall-204.NSBMD",
+        "member": 204,
+        "sha256": "ab4b63277d64c070c37ef53e0b77f23dbfe2621dd6e33fe33b689423a286eb69"
+      },
+      "nativeCounts": {
+        "vertices": 104,
+        "polygons": 30,
+        "triangles": 0,
+        "quads": 30
+      },
+      "camera": {
+        "width": 32,
+        "height": 14,
+        "bounds": [
+          [
+            -16.0,
+            -11.778437858104434
+          ],
+          [
+            16.0,
+            1.9535205898210377
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    },
+    {
+      "key": "footbridge",
+      "file": "footbridge.png",
+      "width": 64,
+      "height": 85,
+      "sha256": "a46e85250f8c2c426add963a714fa5125f48d7b153a70121a92fdfdc143c32e6",
+      "source": {
+        "name": "footbridge",
+        "file": "footbridge-59.NSBMD",
+        "member": 59,
+        "sha256": "bb98c08b576376ff2508ba37e34ff084882747430e9a602744a6221918bedbb2"
+      },
+      "nativeCounts": {
+        "vertices": 340,
+        "polygons": 92,
+        "triangles": 0,
+        "quads": 92
+      },
+      "camera": {
+        "width": 64,
+        "height": 85,
+        "bounds": [
+          [
+            -32.0,
+            -48.08326112068523
+          ],
+          [
+            32.0,
+            36.76955262170047
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    },
+    {
+      "key": "hedge",
+      "file": "hedge.png",
+      "width": 16,
+      "height": 20,
+      "sha256": "d632a73da20e938cc0bb99dda94e4c1429aae6a3b2fd2d2be3c422b826012270",
+      "source": {
+        "name": "hedge",
+        "file": "hedge-214.NSBMD",
+        "member": 214,
+        "sha256": "293811aef7204ccceb18f0afba34257fca60ad9c780ac0c0665e20e702d36f1e"
+      },
+      "nativeCounts": {
+        "vertices": 64,
+        "polygons": 25,
+        "triangles": 8,
+        "quads": 17
+      },
+      "camera": {
+        "width": 16,
+        "height": 20,
+        "bounds": [
+          [
+            -8.0,
+            -15.90990257669732
+          ],
+          [
+            8.0,
+            3.1819805153394634
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    }
+  ],
+  "meaning": "Passive native scenery only; no saved individual, item or reward is implied."
+}

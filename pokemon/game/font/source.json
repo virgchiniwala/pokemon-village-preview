@@ -1,0 +1,57 @@
+{
+  "repository": "https://github.com/pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "font": "FONT_MESSAGE",
+  "sourceMember": "files/graphic/font/font_00000001.bin",
+  "readIdenticalMember": "files/graphic/font/font_00000000.bin",
+  "sharedGitBlob": "c68131f939c7e7595b982b5f7d6c8f84dcf3c053",
+  "sourceSha256": "9a17de3036f4aac8540163e560a60d83b7facde78d0ec41e688374fdbf669e73",
+  "characterMap": "tools/msgenc/charmap.txt",
+  "characterMapSha256": "d010fe01f7a83d29d039c6732cb3e88c1d5ada4407b7aea6eb43f74e96dbfa29",
+  "decoderReferences": [
+    "src/font.c",
+    "src/font_data.c",
+    "tools/nitrogfx/font.c"
+  ],
+  "decoder": "scripts/extract-opening-font.py; little-endian 2bpp tile rows, MSB-first pixels, four 8\u00d78 tiles per glyph; code\u22121 lookup; exact native variable width table",
+  "fontConversion": "WOFF/TTF trace foreground (index1) pixels as exact grid rectangles; original shadow (index2) and box (index3) preserved only in RGBA atlas. No substitute font and no inferred Unicode mapping.",
+  "nativeCell": 16,
+  "baseline": 13,
+  "glyphsInSource": 509,
+  "mappedUnicodeCharacters": 483,
+  "proofPhrase": "Vir, Kat! Come and meet the Pok\u00e9mon.",
+  "proofAdvance": 199,
+  "outputs": [
+    {
+      "file": "README.md",
+      "bytes": 671,
+      "sha256": "0dd8ba3e66ca147ba654a2086ef904af8f453e3269e7bbc3191a6a111dcd4e55"
+    },
+    {
+      "file": "hgss-dialogue.woff",
+      "bytes": 13428,
+      "sha256": "281c6e81a0099dbcb12b58449db5969cdab7a501e41409862b40f42939bf575c"
+    },
+    {
+      "file": "hgss-dialogue.ttf",
+      "bytes": 83568,
+      "sha256": "c3b5f186303c0e921b5fe627b538d7a0917c68facbd8f4e0eef956f91d626063"
+    },
+    {
+      "file": "hgss-dialogue-metrics.json",
+      "bytes": 71368,
+      "sha256": "7640f3485dc566286005f4b275b3651e64329fccac6aaf6398e66b58789a60fb"
+    },
+    {
+      "file": "font-proof.png",
+      "bytes": 12760,
+      "sha256": "b41dac51569264c006efc05ec91ddd2c35b7961a3877e4a787cdd013bc91a4e3"
+    },
+    {
+      "file": "hgss-dialogue-atlas.png",
+      "bytes": 14657,
+      "sha256": "35aa5d5387954876be3c1f304ce554ec18fc4304671f4bcc773a1af77d2fa24a"
+    }
+  ],
+  "rendererCaveat": "Exact source foreground outlines and native advances; browser rasterization may vary. FreeType at native16px showed one accent-pixel difference for \u00e9; atlas remains literal native pixels."
+}

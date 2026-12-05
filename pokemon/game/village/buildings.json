@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "recordId": "art-region-ar-01",
+  "tileSize": 16,
+  "assets": [
+    {
+      "key": "village.home",
+      "file": "home.png",
+      "width": 76,
+      "height": 82,
+      "sha256": "7a660a8d0b2a266cc4b72a343ef5baabf7c705abf4f71020232baff62b7a1847",
+      "offset": [
+        -4,
+        -34
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "sources": [
+        {
+          "file": "home-model22.NSBMD",
+          "sha256": "7a5c88f30d11445cbe2284a5f115f12d01b07a018f3abfd91b935289ecb57f50",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "vertices": 213,
+            "polygons": 64,
+            "triangles": 9,
+            "quads": 55
+          }
+        },
+        {
+          "file": "home-door24.NSBMD",
+          "sha256": "1d7160e813b587bd576dff711834a98d2b8b2cca9bbf17f8417b1165c7cc3592",
+          "translation": [
+            2,
+            1,
+            16.05
+          ],
+          "counts": {
+            "vertices": 16,
+            "polygons": 4,
+            "triangles": 0,
+            "quads": 4
+          }
+        }
+      ],
+      "projection": {
+        "width": 76,
+        "height": 82,
+        "bounds": [
+          [
+            -36.0,
+            -59.67318320607099
+          ],
+          [
+            40.0,
+            21.920310216782973
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    },
+    {
+      "key": "village.center",
+      "file": "center.png",
+      "width": 90,
+      "height": 84,
+      "sha256": "913411f1db1aed78e0078e95c47b357f36e70d7eb1d51784f4f739f7b21bd15c",
+      "offset": [
+        -10,
+        -20
+      ],
+      "footprint": [
+        4,
+        4
+      ],
+      "sources": [
+        {
+          "file": "center-model40.NSBMD",
+          "sha256": "cbb64956956fe272bc46c932e6af40d006d23d87d94029b577e94caf1b9e4ce7",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "counts": {
+            "vertices": 462,
+            "polygons": 136,
+            "triangles": 16,
+            "quads": 120
+          }
+        },
+        {
+          "file": "center-door15.NSBMD",
+          "sha256": "b149dd3aaa74a0250e14941de08ce1d2e97ac7bd227c0fb64a5cbf82127fd2f6",
+          "translation": [
+            0,
+            0.5,
+            26.05
+          ],
+          "counts": {
+            "vertices": 4,
+            "polygons": 1,
+            "triangles": 0,
+            "quads": 1
+          }
+        }
+      ],
+      "projection": {
+        "width": 90,
+        "height": 84,
+        "bounds": [
+          [
+            -42.0,
+            -59.396969619669996
+          ],
+          [
+            48.0,
+            24.395183950935888
+          ]
+        ],
+        "pixelsPerModelUnit": 1.0,
+        "camera": {
+          "elevation": 45,
+          "front": 1
+        }
+      }
+    }
+  ],
+  "drawContract": "Native image at solid cell origin *16 + offset. Image bottom equals footprint bottom. Roofs and native shadows may overhang. Depth is footprint bottom.",
+  "preparation": "Static native geometry, original palette pixels and material alpha, nearest texture sampling with source repeat/mirror flags. Orthographic45degree camera. No generated pixels, recolouring or image rescaling."
+}

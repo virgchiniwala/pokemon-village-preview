@@ -4,8 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<title>Harbour City — Pokémon Village Preview</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><circle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%23e53e3e%22/></svg>">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>Pokémon Village — Open World</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><circle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%23e53e3e%22/><rect x=%221%22 y=%227%22 width=%2214%22 height=%222%22 fill=%22%231a202c%22/><circle cx=%228%22 cy=%228%22 r=%222.5%22 fill=%22%23ffffff%22 stroke=%22%231a202c%22 stroke-width=%221.2%22/></svg>">
 <style>
   :root { color-scheme: dark; }
   * {
@@ -17,191 +18,348 @@
   }
   html, body {
     margin: 0; padding: 0; width: 100%; height: 100dvh;
-    background: #0a1016; color: #f0f4f8;
+    background: #080d12; color: #f0f5fa;
     font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
     overflow: hidden; overscroll-behavior: none; touch-action: none;
   }
+
   #stage {
     position: relative; width: 100%; height: 100dvh;
     display: grid; place-items: center; overflow: hidden;
-    background: radial-gradient(circle at 50% 42%, #132230 0%, #090e14 100%);
+    background: #080d12;
   }
   .viewport { position: relative; display: grid; place-items: center; }
   #overlay { image-rendering: pixelated; display: block; }
 
-  /* Clean translucent top HUD */
+  /* Transition curtain for doors & battle flash */
+  #curtain {
+    position: absolute; inset: 0; z-index: 20; pointer-events: none;
+    background: #05080c; opacity: 0; transition: opacity 180ms ease;
+  }
+  #curtain.dark { opacity: 1; }
+  #curtain.flash { background: #ffffff; opacity: 0.92; transition: opacity 90ms ease; }
+
+  /* Top HUD */
   .hud-top {
     position: absolute; top: max(10px, env(safe-area-inset-top, 10px));
-    left: 12px; right: 12px; z-index: 6;
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    left: 12px; right: 12px; z-index: 8;
+    display: flex; align-items: flex-start; justify-content: space-between;
     pointer-events: none;
   }
-  .hud-pill {
-    pointer-events: auto;
-    background: rgba(14, 21, 30, 0.78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  .hud-left { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  .status-strip {
+    display: flex; gap: 6px; align-items: center; pointer-events: auto;
+  }
+  .chip {
+    background: rgba(12, 19, 28, 0.78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     border: 1px solid rgba(255,255,255,0.14); border-radius: 999px;
-    padding: 6px 12px; font-size: 12px; font-weight: 600; color: #eef4fa;
-    font-variant-numeric: tabular-nums;
+    padding: 4px 10px; font-size: 11px; font-weight: 700; color: #e2ecf8;
+    font-variant-numeric: tabular-nums; letter-spacing: 0.02em;
   }
-  .hud-right { display: flex; gap: 6px; align-items: center; }
-  .menu-btn {
-    pointer-events: auto; cursor: pointer;
-    background: rgba(24, 38, 56, 0.86); border: 1px solid rgba(147, 197, 253, 0.32);
-    border-radius: 999px; padding: 6px 13px; color: #f0f6ff; font-size: 12px; font-weight: 600;
-  }
+  .chip.mode-ride { border-color: rgba(251, 191, 36, 0.65); color: #fde68a; }
+  .chip.mode-fly { border-color: rgba(192, 132, 252, 0.75); color: #e9d5ff; }
 
-  /* Scarlet/Violet + HGSS Area-Name Banner */
   #area-banner {
-    position: absolute; top: max(50px, calc(env(safe-area-inset-top, 10px) + 42px)); left: 12px; z-index: 6;
-    background: linear-gradient(135deg, rgba(16, 26, 39, 0.92), rgba(26, 46, 68, 0.88));
+    background: linear-gradient(135deg, rgba(14, 24, 38, 0.92), rgba(26, 46, 68, 0.88));
     border-left: 3px solid #f6c453; border-radius: 6px;
-    padding: 6px 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.38);
-    transform: translateX(-16px); opacity: 0; transition: opacity 220ms ease, transform 220ms ease;
+    padding: 6px 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.42);
+    transform: translateX(-16px); opacity: 0; transition: opacity 240ms ease, transform 240ms ease;
     pointer-events: none;
   }
   #area-banner.show { opacity: 1; transform: translateX(0); }
   #area-banner .sub { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #f6c453; font-weight: 700; }
   #area-banner .title { font-size: 14px; font-weight: 700; color: #fff; margin-top: 1px; }
 
+  /* Corner Live Minimap (tap to open full World Map) */
+  #minimap-btn {
+    pointer-events: auto; cursor: pointer; padding: 4px;
+    background: rgba(12, 19, 28, 0.8); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.18); border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.38);
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+  }
+  #minimap-canvas { width: 88px; height: 64px; display: block; border-radius: 8px; }
+  .minimap-cap { font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #94a3b8; }
+
+  /* Context Action Hint Pill (e.g. "Enter Harbour Mart", "Talk to Nora") */
+  #prompt-pill {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    bottom: max(160px, calc(env(safe-area-inset-bottom, 12px) + 146px));
+    z-index: 9; display: none; pointer-events: auto; cursor: pointer;
+    background: rgba(15, 25, 40, 0.9); border: 1.5px solid #60a5fa;
+    border-radius: 999px; padding: 6px 14px; font-size: 12px; font-weight: 700;
+    color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,0.45); white-space: nowrap;
+  }
+  #prompt-pill.show { display: flex; align-items: center; gap: 6px; }
+  .prompt-badge {
+    display: inline-grid; place-items: center; width: 18px; height: 18px;
+    border-radius: 50%; background: #2563eb; color: #fff; font-size: 11px; font-weight: 800;
+  }
+
   /* Authentic HGSS / DS Dialogue Box */
   #dialogue {
     position: absolute; left: 12px; right: 12px;
-    bottom: max(168px, calc(env(safe-area-inset-bottom, 12px) + 152px));
-    max-width: 520px; margin: 0 auto; z-index: 8;
-    background: rgba(250, 252, 255, 0.96); color: #1a2433;
-    border: 3px solid #2b4566; border-radius: 12px;
-    box-shadow: 0 8px 28px rgba(0,0,0,0.45), inset 0 0 0 2px #d7e3f0;
+    bottom: max(164px, calc(env(safe-area-inset-bottom, 12px) + 150px));
+    max-width: 520px; margin: 0 auto; z-index: 12;
+    background: rgba(250, 252, 255, 0.97); color: #162030;
+    border: 3px solid #284160; border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.48), inset 0 0 0 2px #d8e4f2;
     padding: 12px 16px; display: none; cursor: pointer;
   }
   #dialogue.open { display: block; }
   #dlg-name {
-    display: inline-block; background: #2b4566; color: #fff;
+    display: inline-block; background: #284160; color: #fff;
     font-size: 11px; font-weight: 700; letter-spacing: 0.03em;
     padding: 2px 9px; border-radius: 6px; margin-bottom: 6px;
   }
   #dlg-text { font-size: 14px; line-height: 1.42; font-weight: 500; }
 
-  /* Handheld Touch Controls (Zero selectable text!) */
+  /* Handheld Touch Controls */
   .controls {
     position: absolute; left: 0; right: 0;
     bottom: max(14px, env(safe-area-inset-bottom, 14px));
-    padding: 0 18px; display: flex; align-items: flex-end; justify-content: space-between;
-    pointer-events: none; z-index: 5;
+    padding: 0 16px; display: flex; align-items: flex-end; justify-content: space-between;
+    pointer-events: none; z-index: 8;
   }
   #joy-zone {
-    pointer-events: auto; width: 132px; height: 132px;
+    pointer-events: auto; width: 128px; height: 128px;
     display: grid; place-items: center; touch-action: none;
   }
   #joy-base {
-    width: 116px; height: 116px; border-radius: 50%;
-    background: rgba(15, 23, 34, 0.44);
+    width: 112px; height: 112px; border-radius: 50%;
+    background: rgba(12, 20, 30, 0.42);
     border: 2px solid rgba(255, 255, 255, 0.22);
     backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
     display: grid; place-items: center; position: relative;
-    transition: border-color 120ms ease, background 120ms ease;
   }
-  #joy-base.active { border-color: rgba(125, 211, 252, 0.72); background: rgba(15, 23, 34, 0.62); }
-  #joy-base svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.35; pointer-events: none; }
+  #joy-base.active { border-color: rgba(125, 211, 252, 0.78); background: rgba(12, 20, 30, 0.62); }
+  #joy-base svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.34; pointer-events: none; }
   #joy-nub {
-    width: 48px; height: 48px; border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.9), rgba(186, 214, 240, 0.65));
+    width: 46px; height: 46px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.92), rgba(186, 214, 240, 0.65));
     border: 2px solid rgba(255,255,255,0.75);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-    pointer-events: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.42); pointer-events: none;
   }
 
+  .center-dock {
+    pointer-events: auto; display: flex; gap: 8px; align-items: center; padding-bottom: 12px;
+  }
+  .dock-btn {
+    width: 46px; height: 46px; border-radius: 50%;
+    background: rgba(15, 23, 36, 0.78); border: 1.5px solid rgba(255,255,255,0.22);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    display: grid; place-items: center; cursor: pointer; color: #f8fafc;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.36);
+  }
+  .dock-btn.active { background: rgba(124, 58, 237, 0.85); border-color: #ddd6fe; }
+  .dock-btn svg { width: 22px; height: 22px; pointer-events: none; }
+
   .actions {
-    pointer-events: auto; display: flex; align-items: flex-end; gap: 12px;
+    pointer-events: auto; display: flex; align-items: flex-end; gap: 10px;
     padding-bottom: 10px; touch-action: none;
   }
   .act-btn {
     width: 58px; height: 58px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.28);
     display: grid; place-items: center; cursor: pointer; touch-action: none;
     backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.36);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.38);
     transition: transform 80ms ease, background 120ms ease;
   }
-  #btn-b {
-    width: 50px; height: 50px; margin-bottom: 4px;
-    background: rgba(30, 41, 59, 0.78);
-  }
-  #btn-b.active { background: rgba(217, 119, 6, 0.88); border-color: #fde68a; }
-  #btn-a {
-    background: rgba(37, 99, 235, 0.84); border-color: rgba(147, 197, 253, 0.7);
-  }
-  #btn-a.pressed { transform: scale(0.92); background: rgba(59, 130, 246, 0.96); }
-  .act-btn svg { width: 24px; height: 24px; pointer-events: none; }
+  #btn-b { width: 48px; height: 48px; margin-bottom: 4px; background: rgba(30, 41, 59, 0.8); }
+  #btn-b.active { background: rgba(217, 119, 6, 0.9); border-color: #fde68a; }
+  #btn-a { background: rgba(37, 99, 235, 0.88); border-color: rgba(147, 197, 253, 0.72); }
+  #btn-a.pressed { transform: scale(0.92); background: rgba(59, 130, 246, 0.98); }
+  .act-btn svg { width: 22px; height: 22px; pointer-events: none; }
 
-  /* Collapsible Menu Drawer */
-  #drawer {
-    position: absolute; top: max(52px, calc(env(safe-area-inset-top, 10px) + 44px));
-    right: 12px; width: min(300px, calc(100vw - 24px)); max-height: 70dvh; overflow-y: auto;
-    z-index: 9; display: none;
-    background: rgba(14, 21, 30, 0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.16); border-radius: 14px;
-    padding: 12px; box-shadow: 0 12px 32px rgba(0,0,0,0.55);
+  /* Scarlet/Violet Radial Quick-Wheel Overlay */
+  #wheel-overlay {
+    position: absolute; inset: 0; z-index: 15; display: none;
+    background: rgba(6, 10, 16, 0.58); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    place-items: center;
   }
-  #drawer.open { display: block; }
-  .sec-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin: 10px 0 6px; }
-  .sec-title:first-child { margin-top: 0; }
-  .grid-btns { display: flex; flex-wrap: wrap; gap: 6px; }
-  .grid-btns button {
-    background: #1e293b; color: #e2e8f0; border: 1px solid #334155;
-    border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+  #wheel-overlay.open { display: grid; }
+  .wheel-card {
+    width: min(336px, calc(100vw - 24px));
+    background: rgba(14, 22, 34, 0.96); border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 20px; padding: 16px; box-shadow: 0 18px 44px rgba(0,0,0,0.62);
   }
-  .grid-btns button.active { background: #2563eb; border-color: #93c5fd; color: #fff; }
-  .drawer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
-  .gpu-line { font-size: 11px; color: #7dd3fc; margin-top: 10px; word-break: break-word; }
+  .wheel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .wheel-title { font-size: 13px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #93c5fd; }
+  .close-x { background: transparent; border: 0; color: #94a3b8; font-size: 18px; cursor: pointer; padding: 2px 6px; }
+  .wheel-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .wheel-btn {
+    background: #1b283a; border: 1px solid #30435d; border-radius: 12px;
+    padding: 12px 10px; color: #f1f5f9; font-size: 13px; font-weight: 700;
+    cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 3px;
+  }
+  .wheel-btn span { font-size: 11px; font-weight: 500; color: #94a3b8; }
+  .wheel-btn.active { background: #1d4ed8; border-color: #93c5fd; }
+  .wheel-btn.active span { color: #dbeafe; }
+  .wheel-row { display: flex; gap: 6px; margin-top: 10px; }
+  .wheel-row button {
+    flex: 1; background: #1b283a; border: 1px solid #30435d; border-radius: 10px;
+    padding: 8px 6px; color: #e2e8f0; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .wheel-row button.active { background: #2563eb; border-color: #93c5fd; color: #fff; }
+
+  /* Party & World Map Modals */
+  .modal {
+    position: absolute; inset: 0; z-index: 16; display: none;
+    background: rgba(6, 10, 16, 0.72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    place-items: center; padding: 14px;
+  }
+  .modal.open { display: grid; }
+  .modal-card {
+    width: min(440px, 100%); max-height: 82dvh; overflow-y: auto;
+    background: #101926; border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 18px; padding: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.68);
+  }
+  .party-list { display: flex; flex-direction: column; gap: 8px; }
+  .party-row {
+    display: flex; align-items: center; gap: 10px;
+    background: #182536; border: 1px solid #2b3e56; border-radius: 12px; padding: 8px 10px;
+  }
+  .party-row.lead { border-color: #60a5fa; background: #1a2d47; }
+  .party-icon { width: 40px; height: 40px; image-rendering: pixelated; flex-shrink: 0; }
+  .party-info { flex: 1; min-width: 0; }
+  .party-name { font-size: 13px; font-weight: 700; display: flex; justify-content: space-between; }
+  .hp-track { height: 6px; background: #0b121c; border-radius: 999px; overflow: hidden; margin-top: 5px; }
+  .hp-fill { height: 100%; background: #22c55e; transition: width 260ms ease; }
+  .hp-fill.mid { background: #eab308; }
+  .hp-fill.low { background: #ef4444; }
+  .party-actions { display: flex; gap: 5px; }
+  .mini-btn {
+    background: #24364e; color: #f1f5f9; border: 1px solid #3c5474;
+    border-radius: 8px; padding: 5px 8px; font-size: 11px; font-weight: 700; cursor: pointer;
+  }
+  .mini-btn.active { background: #2563eb; border-color: #93c5fd; }
+
+  #worldmap-canvas {
+    width: 100%; height: 220px; display: block; border-radius: 12px;
+    background: #0b1622; border: 1px solid #263a52; margin-bottom: 10px;
+  }
+  .region-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .region-grid button {
+    background: #182536; color: #e2ecf8; border: 1px solid #2d425c;
+    border-radius: 10px; padding: 8px 6px; font-size: 11px; font-weight: 700; cursor: pointer;
+  }
+  .region-grid button.here { background: #1d4ed8; border-color: #93c5fd; color: #fff; }
+
+  /* Full Pokémon Battle Screen */
+  #battle-screen {
+    position: absolute; inset: 0; z-index: 18; display: none;
+    flex-direction: column; justify-content: space-between;
+    background: linear-gradient(180deg, #4b93db 0%, #98cef5 36%, #6cb362 36%, #498d44 100%);
+    padding: max(18px, env(safe-area-inset-top, 18px)) 12px max(14px, env(safe-area-inset-bottom, 14px));
+  }
+  #battle-screen.open { display: flex; }
+  .battle-arena {
+    position: relative; flex: 1; min-height: 240px; max-width: 520px; width: 100%; margin: 0 auto;
+    display: flex; flex-direction: column; justify-content: flex-end; gap: 28px; padding: 12px 4px 18px;
+  }
+  .combatant { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .combatant.enemy { flex-direction: row; }
+  .combatant.player { flex-direction: row-reverse; align-items: flex-end; }
+  .stat-plate {
+    background: rgba(248, 250, 252, 0.95); color: #162030;
+    border: 2.5px solid #284160; border-radius: 12px; padding: 8px 11px;
+    min-width: 168px; max-width: 220px; box-shadow: 0 6px 16px rgba(0,0,0,0.28);
+  }
+  .plate-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .plate-name { font-size: 13px; font-weight: 800; }
+  .plate-lv { font-size: 11px; font-weight: 800; color: #475569; }
+  .plate-hp-num { font-size: 10px; font-weight: 700; color: #475569; text-align: right; margin-top: 3px; font-variant-numeric: tabular-nums; }
+  .sprite-stage {
+    position: relative; width: 132px; height: 132px; display: grid; place-items: center;
+  }
+  .sprite-stage::before {
+    content: ""; position: absolute; bottom: 10px; width: 112px; height: 28px;
+    border-radius: 50%; background: rgba(20, 56, 26, 0.38);
+  }
+  .battle-sprite {
+    width: 120px; height: 120px; image-rendering: pixelated; position: relative; z-index: 2;
+    transition: transform 160ms ease, opacity 180ms ease;
+  }
+  .battle-sprite.lunge-enemy { transform: translate(-18px, 10px); }
+  .battle-sprite.lunge-player { transform: translate(18px, -10px); }
+  .battle-sprite.hit { filter: brightness(2.2); transform: scale(0.92); }
+  .battle-sprite.shrunk { transform: scale(0.1); opacity: 0; }
+  #pokeball-fx {
+    position: absolute; width: 28px; height: 28px; border-radius: 50%;
+    background: linear-gradient(180deg, #ef4444 48%, #1e293b 48%, #1e293b 56%, #ffffff 56%);
+    border: 2.5px solid #1e293b; z-index: 4; display: none;
+  }
+  #pokeball-fx.show { display: block; animation: shakeBall 420ms ease-in-out infinite; }
+  @keyframes shakeBall {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-18deg); }
+    75% { transform: rotate(18deg); }
+  }
+
+  .battle-panel {
+    max-width: 520px; width: 100%; margin: 0 auto;
+    background: rgba(15, 23, 36, 0.96); border: 2px solid #334155;
+    border-radius: 16px; padding: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  }
+  #battle-log {
+    min-height: 44px; font-size: 13px; line-height: 1.4; font-weight: 600;
+    color: #f8fafc; margin-bottom: 10px; padding: 6px 8px;
+    background: rgba(255,255,255,0.06); border-radius: 10px;
+  }
+  .battle-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .b-btn {
+    border: 1.5px solid rgba(255,255,255,0.18); border-radius: 12px;
+    padding: 11px 10px; font-size: 13px; font-weight: 800; color: #fff; cursor: pointer;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  }
+  .b-btn small { font-size: 10px; font-weight: 600; opacity: 0.86; }
+  .b-fight { background: #dc2626; }
+  .b-bag { background: #d97706; }
+  .b-party { background: #16a34a; }
+  .b-run { background: #2563eb; }
+  .b-move { background: #1e293b; border-color: #475569; }
+  .b-back { background: #334155; grid-column: span 2; align-items: center; padding: 8px; }
 
   #status {
     position: absolute; inset: 0; display: grid; place-items: center;
-    background: rgba(10,16,22,0.92); font-size: 14px; z-index: 10; padding: 20px; text-align: center;
+    background: #080d12; font-size: 14px; font-weight: 600; z-index: 25; padding: 20px; text-align: center;
   }
+
   @media (min-width: 900px) and (pointer: fine) {
-    .controls { opacity: 0.4; }
-    .controls:hover { opacity: 0.95; }
+    .controls { opacity: 0.42; }
+    .controls:hover { opacity: 0.96; }
     #dialogue { bottom: 24px; }
+    #prompt-pill { bottom: 86px; }
   }
 </style>
 </head>
 <body>
   <div id="stage">
-    <div class="viewport">
-      <canvas id="overlay"></canvas>
-    </div>
+    <div class="viewport"><canvas id="overlay"></canvas></div>
+    <div id="curtain"></div>
 
     <div class="hud-top">
-      <span class="hud-pill" id="stats">60 FPS</span>
-      <div class="hud-right">
-        <button id="menu-toggle" class="menu-btn" type="button">Menu</button>
+      <div class="hud-left">
+        <div class="status-strip">
+          <span class="chip" id="stats">60 FPS</span>
+          <span class="chip" id="mode-chip">On Foot</span>
+        </div>
+        <div id="area-banner">
+          <div class="sub" id="area-sub">Harbour City</div>
+          <div class="title" id="area-title">Harbour Square</div>
+        </div>
       </div>
+      <button id="minimap-btn" type="button" aria-label="Open World Map">
+        <canvas id="minimap-canvas" width="176" height="128"></canvas>
+        <span class="minimap-cap">World Map</span>
+      </button>
     </div>
 
-    <div id="area-banner">
-      <div class="sub">Harbour City</div>
-      <div class="title" id="area-title">Harbour Square</div>
-    </div>
+    <button id="prompt-pill" type="button"><span class="prompt-badge">A</span><span id="prompt-text">Talk</span></button>
 
     <div id="dialogue" role="dialog" aria-live="polite">
       <div id="dlg-name"></div>
       <div id="dlg-text"></div>
-    </div>
-
-    <div id="drawer">
-      <div class="drawer-head">
-        <span class="sec-title" style="margin:0">Time of Day</span>
-        <button id="drawer-close" type="button" style="background:transparent;border:0;color:#94a3b8;font-size:16px;cursor:pointer;padding:2px 6px">✕</button>
-      </div>
-      <div class="grid-btns">
-        <button type="button" data-hour="13" class="active">Day</button>
-        <button type="button" data-hour="19">Dusk</button>
-        <button type="button" data-hour="23">Night</button>
-      </div>
-      <div class="sec-title">Following Partner</div>
-      <div class="grid-btns" id="partners"></div>
-      <div class="sec-title">Fast Travel</div>
-      <div class="grid-btns" id="spots"></div>
-      <div class="gpu-line" id="gpu">Detecting GPU...</div>
     </div>
 
     <div class="controls">
@@ -216,18 +374,112 @@
           <div id="joy-nub"></div>
         </div>
       </div>
+
+      <div class="center-dock">
+        <button id="btn-wheel" class="dock-btn" type="button" aria-label="Quick Wheel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>
+        </button>
+        <button id="btn-fly" class="dock-btn" type="button" aria-label="Fly with Mewtwo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 5c-4.5 1-8 3-10.5 6.5C8.5 9.5 6 8.5 3 8.5c2 2.2 3.4 4.3 4 6.5l-3 3.5 4.2-.8c2.2 1.2 4.8 1.5 7.3.8 2.8-.8 5-3.4 5.5-7.5.2-2.2 0-4.2 0-6z"/></svg>
+        </button>
+      </div>
+
       <div class="actions">
         <button id="btn-b" class="act-btn" type="button" aria-label="Toggle Walk or Run">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M7 5h6.5a4 4 0 0 1 2.6 7A4.2 4.2 0 0 1 14 20H7V5zm3 3v3h3.2a1.5 1.5 0 0 0 0-3H10zm0 6v3h3.6a1.5 1.5 0 0 0 0-3H10z"/></svg>
         </button>
-        <button id="btn-a" class="act-btn" type="button" aria-label="Talk or Interact">
+        <button id="btn-a" class="act-btn" type="button" aria-label="Talk or Enter">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M10.4 5h3.2l5.2 14h-3.1l-1-3H9.3l-1 3H5.2L10.4 5zm-.2 8.4h3.6L12 8.2l-1.8 5.2z"/></svg>
         </button>
       </div>
     </div>
 
-    <div id="status">Loading Harbour City...</div>
+    <!-- Quick-Wheel Overlay -->
+    <div id="wheel-overlay">
+      <div class="wheel-card">
+        <div class="wheel-head">
+          <span class="wheel-title">Adventure Wheel</span>
+          <button id="wheel-close" class="close-x" type="button">✕</button>
+        </div>
+        <div class="wheel-grid">
+          <button id="w-ride" class="wheel-btn" type="button">Ride Arcanine<span>Fast land mount (7.5 t/s)</span></button>
+          <button id="w-fly" class="wheel-btn" type="button">Fly on Mewtwo<span>Soar across all 9 regions</span></button>
+          <button id="w-party" class="wheel-btn" type="button">Pokémon Party<span>Follow, switch &amp; heal</span></button>
+          <button id="w-map" class="wheel-btn" type="button">World Map<span>Fast-fly to 9 regions</span></button>
+          <button id="w-battle" class="wheel-btn" type="button">Wild Encounter<span>Test battle &amp; catching</span></button>
+          <button id="w-sound" class="wheel-btn active" type="button">Sound: On<span>Cries, doors &amp; SFX</span></button>
+        </div>
+        <div class="wheel-row">
+          <button type="button" data-hour="13" class="active">Day</button>
+          <button type="button" data-hour="19">Dusk</button>
+          <button type="button" data-hour="23">Night</button>
+          <button type="button" id="w-rain">Rain</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Party Modal -->
+    <div id="party-modal" class="modal">
+      <div class="modal-card">
+        <div class="wheel-head">
+          <span class="wheel-title">Your Pokémon Party</span>
+          <button id="party-close" class="close-x" type="button">✕</button>
+        </div>
+        <div id="party-list" class="party-list"></div>
+        <div class="wheel-row">
+          <button id="party-heal" type="button">Heal Full Party</button>
+          <button id="party-box-info" type="button" disabled>Bag: 15 Balls</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive 9-Region World Map Modal -->
+    <div id="map-modal" class="modal">
+      <div class="modal-card">
+        <div class="wheel-head">
+          <span class="wheel-title">Continuous World Atlas (9 Regions)</span>
+          <button id="map-close" class="close-x" type="button">✕</button>
+        </div>
+        <canvas id="worldmap-canvas" width="400" height="220"></canvas>
+        <div id="region-grid" class="region-grid"></div>
+      </div>
+    </div>
+
+    <!-- Full Turn-Based Pokémon Battle Screen -->
+    <div id="battle-screen">
+      <div class="battle-arena">
+        <div class="combatant enemy">
+          <div class="stat-plate">
+            <div class="plate-top"><span class="plate-name" id="en-name">Wingull</span><span class="plate-lv" id="en-lv">Lv.14</span></div>
+            <div class="hp-track"><div class="hp-fill" id="en-hp" style="width:100%"></div></div>
+            <div class="plate-hp-num" id="en-types">Water / Flying</div>
+          </div>
+          <div class="sprite-stage">
+            <canvas id="en-sprite" class="battle-sprite" width="80" height="80"></canvas>
+            <div id="pokeball-fx"></div>
+          </div>
+        </div>
+
+        <div class="combatant player">
+          <div class="stat-plate">
+            <div class="plate-top"><span class="plate-name" id="pl-name">Pikachu</span><span class="plate-lv" id="pl-lv">Lv.18</span></div>
+            <div class="hp-track"><div class="hp-fill" id="pl-hp" style="width:100%"></div></div>
+            <div class="plate-hp-num" id="pl-hp-num">54 / 54</div>
+          </div>
+          <div class="sprite-stage">
+            <canvas id="pl-sprite" class="battle-sprite" width="80" height="80"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="battle-panel">
+        <div id="battle-log">A wild Pokémon appeared!</div>
+        <div id="battle-actions" class="battle-grid"></div>
+      </div>
+    </div>
+
+    <div id="status">Loading Continuous 9-Region World...</div>
   </div>
-  <script src="./harbour-demo.bundle.js"></script>
+  <script src="./open-world.bundle.js"></script>
 </body>
 </html>
