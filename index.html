@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<title>Harbour City — Live Device Test</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100dvh;
+    background: #0f1419; color: #e8eef5;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    overflow: hidden; overscroll-behavior: none;
+  }
+  body { display: flex; flex-direction: column; padding-bottom: env(safe-area-inset-bottom, 0); }
+  .bar {
+    display: flex; flex-wrap: nowrap; align-items: center; gap: 6px;
+    padding: 6px 8px; background: #161d26; border-bottom: 1px solid #263242;
+    font-size: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; flex-shrink: 0;
+  }
+  .bar::-webkit-scrollbar { display: none; }
+  .pill {
+    background: #202a37; border: 1px solid #324256; border-radius: 6px;
+    padding: 4px 8px; font-variant-numeric: tabular-nums; white-space: nowrap; flex-shrink: 0;
+  }
+  .gpu { color: #8fb4dc; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+  .group { display: flex; gap: 4px; align-items: center; flex-shrink: 0; }
+  button {
+    background: #222e3d; color: #e8eef5; border: 1px solid #384a60;
+    border-radius: 6px; padding: 5px 9px; font-size: 12px; cursor: pointer;
+    white-space: nowrap; flex-shrink: 0;
+  }
+  button:hover { background: #2c3b4e; }
+  button.active { background: #2b6cb0; border-color: #63b3ed; }
+  #stage {
+    position: relative; flex: 1; min-height: 0;
+    display: grid; place-items: center; overflow: hidden; background: #0b1116;
+  }
+  .viewport { position: relative; display: grid; place-items: center; }
+  #overlay { image-rendering: pixelated; display: block; }
+  #status {
+    position: absolute; inset: 0; display: grid; place-items: center;
+    background: rgba(11,17,22,0.9); font-size: 14px; z-index: 5;
+    padding: 16px; text-align: center;
+  }
+  .controls {
+    position: absolute; inset: auto 12px 14px 12px;
+    display: flex; align-items: flex-end; justify-content: space-between;
+    pointer-events: none; z-index: 4;
+  }
+  .pad {
+    pointer-events: auto; display: grid;
+    grid-template-columns: repeat(3, 46px); grid-template-rows: repeat(3, 46px);
+    gap: 4px; opacity: 0.85; user-select: none; touch-action: none;
+  }
+  .pad button {
+    width: 46px; height: 46px; padding: 0; font-size: 18px;
+    border-radius: 12px; background: rgba(22,29,38,0.88);
+    display: grid; place-items: center; pointer-events: none;
+  }
+  .pad button.active { background: #2b6cb0; border-color: #63b3ed; }
+  .walk-btn {
+    pointer-events: auto; height: 46px; min-width: 64px;
+    border-radius: 12px; background: rgba(22,29,38,0.88);
+    font-size: 13px; font-weight: 600;
+  }
+  @media (min-width: 900px) and (pointer: fine) {
+    .controls { opacity: 0.45; }
+    .controls:hover { opacity: 0.95; }
+  }
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><circle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%23e53e3e%22/></svg>">
+</head>
+<body>
+  <div class="bar">
+    <span class="pill" id="stats">Loading...</span>
+    <span class="pill gpu" id="gpu">Detecting GPU...</span>
+    <div class="group" id="spots"></div>
+    <div class="group">
+      <button data-hour="13" class="active">Day</button>
+      <button data-hour="19">Dusk</button>
+      <button data-hour="23">Night</button>
+    </div>
+  </div>
+  <div id="stage">
+    <div class="viewport">
+      <canvas id="overlay"></canvas>
+    </div>
+    <div id="status">Loading Harbour City...</div>
+    <div class="controls">
+      <div class="pad" id="dpad" aria-label="Touch D-pad">
+        <span></span><button id="pad-up" type="button">▲</button><span></span>
+        <button id="pad-left" type="button">◀</button><span></span><button id="pad-right" type="button">▶</button>
+        <span></span><button id="pad-down" type="button">▼</button><span></span>
+      </div>
+      <button id="walk-toggle" class="walk-btn" type="button">Run</button>
+    </div>
+  </div>
+  <script src="./harbour-demo.bundle.js"></script>
+</body>
+</html>
