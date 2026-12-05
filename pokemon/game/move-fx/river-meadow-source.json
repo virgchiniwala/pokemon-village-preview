@@ -1,0 +1,240 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "implementationBase": "636dea7",
+  "scope": "H08B River Meadow seven root families, exact level-12 initial moves only. No all-level/all-roster claim.",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "license": "MIT engine; FX CC0 except named exclusions"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle.ts",
+      "gitBlob": "c6fa32e4c97f36b610c737b67e40b6984eca8872",
+      "sha256": "81115bc660901ea927c0276d771d3a761c8dd2f92fc8ccdc7661c76ea709a601",
+      "license": "MIT"
+    },
+    {
+      "path": "play.pokemonshowdown.com/style/battle.css",
+      "gitBlob": "cda1373e7ef81dc2b7994b9e97e52efce489d437",
+      "sha256": "423023b756fb4bc3b5c5d091411cbb1307f325643c48127e32c8af621b2a6dc9",
+      "license": "GPLv2; inspected palette/dimensions only, CSS not imported"
+    }
+  ],
+  "audit": {
+    "evidence": "docs/campaign/h08b/h08b-learning-evidence.json",
+    "evidenceSha256": "fce8e376a7b7d1d98e90de7f6717ac3392020d263ae4f4021d5b6764ea01adf0",
+    "level": 12,
+    "loadouts": [
+      {
+        "speciesId": 79,
+        "level": 12,
+        "moves": [
+          "growl",
+          "yawn",
+          "watergun",
+          "confusion"
+        ]
+      },
+      {
+        "speciesId": 102,
+        "level": 12,
+        "moves": [
+          "hypnosis",
+          "uproar",
+          "reflect",
+          "leechseed"
+        ]
+      },
+      {
+        "speciesId": 307,
+        "level": 12,
+        "moves": [
+          "meditate",
+          "confusion",
+          "detect",
+          "endure"
+        ]
+      },
+      {
+        "speciesId": 325,
+        "level": 12,
+        "moves": [
+          "confusion",
+          "psywave",
+          "growl",
+          "odorsleuth"
+        ]
+      },
+      {
+        "speciesId": 333,
+        "level": 12,
+        "moves": [
+          "safeguard",
+          "disarmingvoice",
+          "sing",
+          "furyattack"
+        ]
+      },
+      {
+        "speciesId": 351,
+        "level": 12,
+        "moves": [
+          "tackle",
+          "ember",
+          "powdersnow",
+          "watergun"
+        ]
+      },
+      {
+        "speciesId": 418,
+        "level": 12,
+        "moves": [
+          "soak",
+          "watersport",
+          "pursuit",
+          "quickattack"
+        ]
+      }
+    ],
+    "implementedIds": [
+      "reflect",
+      "psywave",
+      "odorsleuth",
+      "safeguard",
+      "sing",
+      "powdersnow"
+    ],
+    "remainingAtLevel12": [],
+    "evidenceIntegration": "Owned by the parallel H08B content lane; this repository-relative path resolves after integration. Frozen input independently inspected at /workspace/shared/pokemon-frozen-next/next-public-frontier/h08b-learning-evidence.json; SHA256 recorded above. Ordered level12 arrays are included here so this move-only commit is independently auditable."
+  },
+  "adaptation": "Existing 256x160 native-sprite canvas. Particle x/y offsets ×0.4 with y inverted, effect descriptor sizes ×0.32, depth flattened along battle axis. Shield pos projection at ×0.4 around native allied-field slot center; 1px border inset for pixel readability. No donor DOM/runtime/dependency. No native mechanics, loadout, damage, sleep, PP, weather, AI, capture or escape change.",
+  "mappings": [
+    {
+      "move": "reflect",
+      "speciesId": 102,
+      "sequence": "side-condition",
+      "moveSourceLine": 2427,
+      "sceneSourceLines": [
+        1183,
+        1202
+      ],
+      "durationMs": 700,
+      "timing": "Move table is empty. Matching native -sidestart attaches the actual side plane: yscale 0→1, alpha .1→.7 over400ms, then alpha .7→.3 over300ms. Reflect depth side.behind(-17), width100/height50 before source pos projection, fill #EEEEEE, border #888888. Persists at alpha .3 until native side-end; removal is immediate, no invented fade."
+    },
+    {
+      "move": "psywave",
+      "speciesId": 325,
+      "sequence": "psybeam",
+      "donorSourceLine": 16722,
+      "durationMs": 600,
+      "timing": "Explicit final Psywave→Psybeam alias. Existing four alternating mistball/purplewisp projectiles at0/50/100/150ms,200ms linear flight plus200ms expanding fade. Failed targets omit the terminal burst.",
+      "aliasSourceLine": 38509
+    },
+    {
+      "move": "odorsleuth",
+      "speciesId": 325,
+      "sequence": "dance",
+      "moveSourceLine": 936,
+      "helperSourceLine": 4314,
+      "durationMs": 600,
+      "timing": "Explicit dance alias; existing finite actor-only sway adaptation reused. No invented tracking beam or successful identification flash."
+    },
+    {
+      "move": "safeguard",
+      "speciesId": 333,
+      "sequence": "side-condition",
+      "moveSourceLine": 2430,
+      "sceneSourceLines": [
+        1203,
+        1222
+      ],
+      "durationMs": 700,
+      "timing": "Move table is empty. Same native side-start 400ms expansion +300ms opacity settle. Safeguard depth side.behind(-20), fill #DD88DD and border #AA66AA; source width100/height50. Persists until native side-end. No generic selfstatus effect."
+    },
+    {
+      "move": "sing",
+      "speciesId": 333,
+      "sequence": "sound",
+      "moveSourceLine": 14632,
+      "helperSourceLine": 4494,
+      "durationMs": 900,
+      "timing": "Explicit sound alias; existing three actor-origin expanding wisps at0/150/300ms reused. Native status line alone announces sleep; miss/immune keeps only cast gesture."
+    },
+    {
+      "move": "powdersnow",
+      "speciesId": 351,
+      "sequence": "icy-wind",
+      "donorSourceLine": 16363,
+      "durationMs": 950,
+      "timing": "Explicit final Powder Snow→Icy Wind alias. Four linear wisps at0/100/200/300ms, each400ms flight, scale1.7→2.5, alpha .3→.4, then200ms triple-scale explosion. Three icicles at0/200/300ms each400ms flight, constant .3 scale, alpha .2→.6 then100ms fade. Original80x60 descriptor preserved despite40x30 source bytes. Failed native target omits terminal target burst/fade; each observed spread target owns its own outcome.",
+      "aliasSourceLine": 38401
+    }
+  ],
+  "assets": [
+    {
+      "name": "mistball",
+      "path": "play.pokemonshowdown.com/fx/mistball.png",
+      "gitBlob": "05dee069a8d3b976089f7d193f3ef23bf41f8244",
+      "sha256": "4ea7bbf58196f6a60be073fde13f126b41e2796752112ff73e69714d6951d406",
+      "new": false,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "purplewisp",
+      "path": "play.pokemonshowdown.com/fx/purplewisp.png",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "new": false,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "wisp",
+      "path": "play.pokemonshowdown.com/fx/wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "new": false,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "icicle",
+      "path": "play.pokemonshowdown.com/fx/icicle.png",
+      "gitBlob": "1b2f275a2cc4bb461a6f281191714f5a2f27e6ae",
+      "sha256": "81046c6c2f6c4da88da4f6d466f51366745c086eb7edc61b2da4fb89395029f3",
+      "new": true,
+      "license": "CC-BY-SA-3.0",
+      "credit": "Clint Bellanger",
+      "title": "Icicle Spell / Pokémon Showdown icicle effect",
+      "originalWork": "https://opengameart.org/content/icicle-spell",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "None: identical pinned PNG bytes. Scaled only at draw time. Source explicitly offers GPLv2/GPLv3/CC-BY-SA-3.0; this distribution selects the latter, not CC0. Present-day original-work page lists CC-BY3.0, pinned source attribution retained conservatively.",
+      "dimensions": [
+        40,
+        30
+      ],
+      "sourceDisplayDescriptor": [
+        80,
+        60
+      ]
+    }
+  ],
+  "shieldAuthority": "Public active snapshot from restored native Battle.sides[].sideConditions, not bounded log inference. Entrance/end facts remain filtered public -sidestart/-sideend. p1+p3 / p2+p4 map to one allied field for this runtime. Snapshot restores static state on remount/epoch; polling does not replay entrance. Reduced motion shows settled native shield with no interpolation. No duration or protection inferred by client.",
+  "evidence": {
+    "reference": "Inspected exact source blocks, unchanged icicle pixels, and source-reconstructed near/far CSS planes (not live browser capture).",
+    "offlineReplay": "604 production-rendered frames, six individual four-case PNG strips and MP4 clips, front/back plus native success/failure; scripts/review-river-meadow-move-fx.ts and scripts/replay-river-meadow-move-fx.py",
+    "acceptanceLimits": [
+      "Offline replay is not browser/CSS timing, audio, device or user acceptance.",
+      "Shield videos show 700ms entrance then settled persistent plane; do not imply expiry at the clip end. Native side-end and restore are exercised in mounted and simulator tests.",
+      "Base Castform351 is shown; no weather is inferred from Powder Snow.",
+      "Odor Sleuth and Sing intentionally reuse their exact upstream alias families; no artificial uniqueness."
+    ]
+  }
+}

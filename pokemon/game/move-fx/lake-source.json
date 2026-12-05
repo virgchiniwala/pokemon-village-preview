@@ -1,0 +1,256 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "implementationBase": "fc9d89757749a13dd59e69ab1488c338528de923",
+  "scope": "H09A seven frozen root families, exact level-12 initial ordered moves. Five visual mappings and separate Copycat called-move playback support; not six unique artworks.",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "license": "MIT engine; FX CC0 except named exclusions"
+    }
+  ],
+  "audit": {
+    "evidence": "docs/campaign/h09a/h09a-learning-evidence.json",
+    "originalSourceSha256": "e2cceae3df8007302d290b1c1939470297f3e9b2f398396f85085c0b17e06fcc",
+    "evidenceSha256": "0e9562785e0bb022fb414b85a49dfff9aa8363e72293a2cf45744ccf169a3336",
+    "immutableSourceCommit": "26428cf39dca77b2efacd59d4d65cbc8a5961286",
+    "immutableEvidenceCommit": "5856323dd62da76b229fb6bf72e2676e9de8db56",
+    "level": 12,
+    "loadouts": [
+      {
+        "speciesId": 86,
+        "level": 12,
+        "moves": [
+          "charm",
+          "watersport",
+          "growl",
+          "icywind"
+        ]
+      },
+      {
+        "speciesId": 131,
+        "level": 12,
+        "moves": [
+          "sing",
+          "confuseray",
+          "iceshard",
+          "mist"
+        ]
+      },
+      {
+        "speciesId": 220,
+        "level": 12,
+        "moves": [
+          "mudsport",
+          "flail",
+          "powdersnow",
+          "mudslap"
+        ]
+      },
+      {
+        "speciesId": 238,
+        "level": 12,
+        "moves": [
+          "copycat",
+          "sweetkiss",
+          "powdersnow",
+          "confusion"
+        ]
+      },
+      {
+        "speciesId": 349,
+        "level": 12,
+        "moves": [
+          "splash"
+        ]
+      },
+      {
+        "speciesId": 361,
+        "level": 12,
+        "moves": [
+          "leer",
+          "bite",
+          "doubleteam",
+          "iceshard"
+        ]
+      },
+      {
+        "speciesId": 363,
+        "level": 12,
+        "moves": [
+          "rollout",
+          "watergun",
+          "encore",
+          "powdersnow"
+        ]
+      }
+    ],
+    "visualMappings": [
+      "icywind",
+      "iceshard",
+      "mudsport",
+      "flail",
+      "sweetkiss"
+    ],
+    "calledMovePlayback": [
+      "copycat"
+    ]
+  },
+  "moves": [
+    {
+      "move": "icywind",
+      "speciesIds": [
+        86
+      ],
+      "sequence": "icy-wind",
+      "sourceLine": 16363,
+      "durationMs": 950,
+      "adaptation": "Reuse the already-inspected Icy Wind track that Powder Snow explicitly aliases at source line38401. Four staggered wind plumes and three native icicles; no artificial visual difference. Each native spread target retains independent success/failure and pre-faint identity."
+    },
+    {
+      "move": "iceshard",
+      "speciesIds": [
+        131,
+        361
+      ],
+      "sequence": "ice-shard",
+      "sourceLine": 15950,
+      "durationMs": 650,
+      "adaptation": "Three linear icicles at0/100/200ms, each300ms flight, constant1.5 scale; first alpha.2\u2192.6, other two.1\u2192.3. First triples scale over200ms; others fade100ms. Failed targets keep flight only, no terminal effect. Preserve80\u00d760 descriptor and existing.32 canvas normalization."
+    },
+    {
+      "move": "mudsport",
+      "speciesIds": [
+        220
+      ],
+      "sequence": "mud",
+      "sourceLine": 38546,
+      "donorSourceLine": 17283,
+      "durationMs": 850,
+      "adaptation": "Explicit Mud Bomb alias, reusing its existing three ballistic wisps. Actual native successful move targets self. Duplicate native attempt has empty target+[still]+-fail and paints no targetless mud. No invented persistent field or shield rule."
+    },
+    {
+      "move": "flail",
+      "speciesIds": [
+        220
+      ],
+      "sequence": "xattack",
+      "sourceLine": 1936,
+      "helperSourceLine": 3344,
+      "durationMs": 1300,
+      "adaptation": "Explicit xattack alias, reusing existing two crossing rushes and expanding wisps, not generic contact. Existing flattened-canvas movement adaptation is retained; no claim of unique Flail artwork."
+    },
+    {
+      "move": "copycat",
+      "speciesIds": [
+        238
+      ],
+      "sequence": "native-call",
+      "sourceLine": 9933,
+      "durationMs": 750,
+      "adaptation": "Source anim() is deliberately empty. Existing750ms narration hold retained; no self gesture, particles, borrowed outcome, mechanics or field state. Only an explicit subsequent native |move|...|[from] move: Copycat owns its own animation. Unsupported called moves stay visibly named but have no substitute FX."
+    },
+    {
+      "move": "sweetkiss",
+      "speciesIds": [
+        238
+      ],
+      "sequence": "lovely-kiss",
+      "sourceLine": 38538,
+      "donorSourceLine": 17539,
+      "durationMs": 1150,
+      "adaptation": "Explicit Lovely Kiss alias: one decelerating approach heart0\u2013500ms (100ms fade), one swing crossing500\u2013700ms (100ms fade), one swing return700\u2013900ms then200ms triple-scale explosion. Miss branch returns before crossing. Uses30\u00d730 native heart descriptor with existing.32 canvas normalization; no Charm sway or inferred confusion."
+    }
+  ],
+  "assets": [
+    {
+      "name": "wisp",
+      "path": "play.pokemonshowdown.com/fx/wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "new": false,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "icicle",
+      "path": "play.pokemonshowdown.com/fx/icicle.png",
+      "gitBlob": "1b2f275a2cc4bb461a6f281191714f5a2f27e6ae",
+      "sha256": "81046c6c2f6c4da88da4f6d466f51366745c086eb7edc61b2da4fb89395029f3",
+      "new": false,
+      "license": "CC-BY-SA-3.0",
+      "credit": "Clint Bellanger",
+      "title": "Icicle Spell / Pok\u00e9mon Showdown icicle effect",
+      "originalWork": "https://opengameart.org/content/icicle-spell",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "None: identical pinned PNG bytes. Scaled only at draw time. Source explicitly offers GPLv2/GPLv3/CC-BY-SA-3.0; this distribution selects the latter, not CC0. Present-day original-work page lists CC-BY3.0, pinned source attribution retained conservatively.",
+      "dimensions": [
+        40,
+        30
+      ],
+      "sourceDisplayDescriptor": [
+        80,
+        60
+      ]
+    },
+    {
+      "name": "mudwisp",
+      "path": "play.pokemonshowdown.com/fx/mudwisp.png",
+      "gitBlob": "ef1d4a23ae1f059c079e1952e3c2d643225babcd",
+      "sha256": "1fd09f0213c7bbd3133ef6f989ecd41a7c9269fa86c38b3676278f151ecf1538",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "heart",
+      "gitBlob": "42c0478023d454ad792dc81c18cc9c1631fcfbc7",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/heart.png",
+      "sha256": "62afb3c9c0ea6e4477114577353602711ddbcab6c5258c67be2563c901e08b2b",
+      "artist": "SailorCosmos (upstream source attribution)",
+      "path": "play.pokemonshowdown.com/fx/heart.png",
+      "new": false,
+      "license": "CC0-1.0"
+    }
+  ],
+  "nativeFacts": {
+    "package": "@pkmn/sim@0.10.11",
+    "tests": "tests/unit/lake-native-presentation.test.ts",
+    "copycat": [
+      "|move|p1a: copycat-mon|Copycat|p1a: copycat-mon",
+      "|move|p1a: copycat-mon|Tackle|p2a: source-mon|[from] move: Copycat"
+    ],
+    "mudsport": [
+      "|move|p1a: mud-mon|Mud Sport|p1a: mud-mon",
+      "|move|p1a: mud-mon|Mud Sport||[still]",
+      "|-fail|p1a: mud-mon"
+    ],
+    "notes": [
+      "Called-move failures do not become Copycat failures.",
+      "No prior native move can produce Copycat alone with no failure line; presentation must not invent either outcome.",
+      "Native Icy Wind spread target resolution survives same-result double KO and protected sibling.",
+      "Projection reads leave serialized native bytes unchanged."
+    ]
+  },
+  "evidence": {
+    "reference": "Inspected pinned exact source blocks, aliases, helper sequence and original PNG pixels; source bytes SHA256 match prior pinned manifests.",
+    "offlineReplay": "892 production-hook frames; six individual front/back success/failure strips and finite sequences from scripts/review-lake-move-fx.ts and scripts/replay-lake-move-fx.py. Copycat sequence explicitly separates its empty cue from the native called Tackle example.",
+    "acceptanceLimits": [
+      "Not browser, HUD timing, audio, physical-device or user acceptance.",
+      "Copycat itself intentionally has no visual; its clip labels the separate native called Tackle example. This is not counted as unique Copycat artwork.",
+      "Icy Wind, Mud Sport and Flail intentionally retain source aliases; Sweet Kiss shares Lovely Kiss donor.",
+      "All existing asset bytes are unchanged. No original-game sequence substitution was required because exact pinned donors were available.",
+      "Called moves outside the implemented catalogue remain an honest FX coverage gap."
+    ]
+  }
+}

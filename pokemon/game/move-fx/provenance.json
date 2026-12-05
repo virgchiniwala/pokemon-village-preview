@@ -1,0 +1,52 @@
+{
+  "repository": "smogon/pokemon-showdown-client",
+  "commit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "license": "CC0-1.0; helper choreography MIT, see SOURCES.md",
+  "files": [
+    {
+      "file": "waterwisp.png",
+      "gitBlob": "3f15e7d5952523e2639311e9344addd40157f1b1",
+      "sha256": "264d200ffb493324c3b49b0e3802fc74c2c596a75d7ed5d8512da1dc68fd5ee7"
+    },
+    {
+      "file": "wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c"
+    },
+    {
+      "file": "hitmarker.png",
+      "gitBlob": "5a16a2892365546c487fc6f060a67b48bb9c95ef",
+      "sha256": "ea594f5f29f78232038ea4b2e5de0f70ea96401569a6d6ad240a2189d65d2f7f"
+    },
+    {
+      "file": "fireball.png",
+      "gitBlob": "6c393d6b15fcdc317aaa9f135340f098779c60c3",
+      "sha256": "6eb03a7bb5da44d3b8db50302593af47c0e2eda500b93ea9af4d009a4f7b6d73"
+    },
+    {
+      "file": "rightslash.png",
+      "gitBlob": "0260ac4e507c1db00573f8c10b9def9402047357",
+      "sha256": "85a43788d247c8c4889cc4e2faa0974655e25b57a105aa89c959025ff21bf47a"
+    },
+    {
+      "file": "iceball.png",
+      "gitBlob": "9dd66043d7725672a5db89f628cb37cd1a2a169e",
+      "sha256": "6b66ab6fc33fbd06ad16afb77c23e7cda7ebb41a5075a0903143f4f9279a29d8"
+    },
+    {
+      "file": "energyball.png",
+      "gitBlob": "f0886e2b46e554b8fa7a947b97d2662e149eeb9c",
+      "sha256": "3e69c9ef298a14a124242ae56ac4f54351b62e05269dcbc096df676c45744156"
+    },
+    {
+      "file": "shell.png",
+      "gitBlob": "bbeeeda9119047a05aa9fe01ca851e0d79d46044",
+      "sha256": "69cf5ebc38af7365f5246e14250628d51db2afcc0cbd0ab34d08d065ebcd56be"
+    },
+    {
+      "file": "electroball.png",
+      "gitBlob": "8a901165727e6f97902c09737a90cf7d4adbf79c",
+      "sha256": "860acbe504d59f4fa7987cc926761518cd1ad77430ad12685a7f1f41d7cd12a9"
+    }
+  ]
+}

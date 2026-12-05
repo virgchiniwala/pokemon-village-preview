@@ -1,0 +1,63 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "license": "MIT; FX declaration CC0 except named exclusions"
+    }
+  ],
+  "scope": "Drowzee (species96) approved native initial loadouts levels13\u201324: Headbutt at13\u201324, Poison Gas at17\u201328. No learning, mechanics, audio or loadout changes.",
+  "mappings": [
+    {
+      "move": "headbutt",
+      "sequence": "contact",
+      "moveSourceLines": [
+        7167,
+        7168
+      ],
+      "durationMs": 1000,
+      "timing": "Explicit contactattack alias; existing approach, contact, hitmarker and return. Native failed target suppresses impact/recoil."
+    },
+    {
+      "move": "poisongas",
+      "sequence": "poison-gas",
+      "moveSourceLines": [
+        13606,
+        13650
+      ],
+      "durationMs": 550,
+      "timing": "Three target purplewisps: source x offsets +10/-30/+40; y\u221235\u2192+20; linear scale .4\u2192.7 and alpha1\u21920; start0/100/200ms, end300/400/500ms. Canvas x/y offsets \u00d7.4, y inverted; FX100px basis \u00d7.32. Hit-only target effect; no invented travel, poison or damage."
+    }
+  ],
+  "assets": [
+    {
+      "name": "purplewisp",
+      "path": "play.pokemonshowdown.com/fx/purplewisp.png",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    }
+  ],
+  "limits": [
+    "Source-backed Showdown adaptation, not recovered historical HGSS timing.",
+    "Headbutt intentionally shares the exact donor contact family, not a generic missing-move fallback.",
+    "Source effect-free moves are not animation bugs: Reflect/Safeguard use side conditions; Copycat/called moves use separate native events.",
+    "Pixel review is offline native canvas composition, not browser/device/user acceptance."
+  ]
+}

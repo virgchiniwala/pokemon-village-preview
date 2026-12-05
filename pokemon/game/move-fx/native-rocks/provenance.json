@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/pret/pokefirered",
+  "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "copyright": "Original Pokémon game graphics: Nintendo / Creatures / GAME FREAK. Public source availability is not a copyright permission or a CC0 declaration. This is the project's already-established original-game-art provenance, separate from the Showdown CC0/MIT donors.",
+  "method": "Original indexed PNG bytes are retained under scripts/game-art-source/woods-move-fx. Data-only Python/Pillow export preserves source dimensions, frames, palette and every RGB value; only native transparent index 0 becomes alpha 0. X-sign's embedded palette is verified equal to the native HollowOrb palette binding. No resize, repaint, recolouring, ROM or upstream code execution.",
+  "assets": [
+    {"name":"rocks.png","path":"graphics/battle_anims/sprites/rocks.png","gitBlob":"89e01f78afa7ee62164df0cbc48eb0087a21ab08","sha256":"19737d1c20f58c67da01fc637e17e71fc4d7045b8ff49c2e589d44facb460b2e","width":32,"height":192},
+    {"name":"x_sign.png","path":"graphics/battle_anims/sprites/x_sign.png","gitBlob":"4088e332892ee77391ee5a4deaa0f0d2873a769d","sha256":"28fa99d6da36b8b7d2573a88b32e3d0e6180c1b819351739a44fc8669cbc40d2","width":64,"height":64},
+    {"name":"hollow_orb.png","path":"graphics/battle_anims/sprites/hollow_orb.png","gitBlob":"33d6511ffde5ebceb8baeca151e68990197c9252","sha256":"9f1c4bc8bb6311437770302eb4cb988d6c16ac7b871325ebcb1551584f683a65","role":"Palette binding for ANIM_TAG_X_SIGN; not drawn as a replacement effect"}
+  ],
+  "outputs": {
+    "rocks.png":{"width":32,"height":192,"sha256":"12ee55b66e3ede34590dfcfc543df9d6bcdadf1660456810dbfe813ee45e03bd"},
+    "x-sign.png":{"width":64,"height":64,"sha256":"ced0918b54ed67729a6bea651c63f3c1147b6acbeeb7189c5433cfdd1cd0ad1c"}
+  },
+  "codeEvidence": [
+    {"path":"data/battle_anim_scripts.s","gitBlob":"9ae0ed9d1b163ebc6321d85323e957352f9de068","locations":"Move_ROCK_THROW line 2151; Move_ROCK_TOMB line 9286"},
+    {"path":"src/battle_anim_rock.c","gitBlob":"34e52638b4c4c4d9401ba7b6e67aa71cdbaf56a9","locations":"Native 32x32 templates and frame tables; AnimFallingRock/Step lines 308/327; AnimRockTomb/Step lines 715/727"},
+    {"path":"src/battle_anim_mons.c","gitBlob":"87e71d0ad627009e68574cbe1a7ec5008dd6d098","locations":"TranslateSpriteInEllipse line 486"},
+    {"path":"src/battle_anim_psychic.c","gitBlob":"1a5683b85c8ecba5e3c571e9f385ad6adb86035e","locations":"gRedXSpriteTemplate line 293; AnimRedX/Step lines 790/781"},
+    {"path":"src/battle_anim_normal.c","gitBlob":"a76ad1fa242a529498d595d0fbc718c52802cd5b","locations":"AnimShakeMonOrBattleTerrain/Step lines 771/804; AnimTask_ShakeBattleTerrain line 864"},
+    {"path":"src/battle_anim_mon_movement.c","gitBlob":"a514080166189f4216eb6778928d4cd145096315","locations":"AnimTask_ShakeMon line 94"},
+    {"path":"src/battle_anim.c","gitBlob":"30f9a7ad2482d1767f5c70ee30a3c85528605bb3","locations":"Cmd_createsprite: subpriority 2 is in front of the target; 66 is behind"},
+    {"path":"src/data/battle_anim.h","gitBlob":"ec8dc3de772056de958bba1227e7172b500a0380","locations":"ANIM_TAG_ROCKS image/palette binding lines 1070/1363; ANIM_TAG_X_SIGN uses HollowOrb palette"},
+    {"path":"src/graphics.c","gitBlob":"94fd2cc6e67c7561c26a20d21c56510988cad252","locations":"Rocks image/palette paths lines 202/203; XSign image path line 895"},
+    {"path":"src/trig.c","gitBlob":"2181ebef75cad163187971dac4b2179f95a4ef31","locations":"Every fourth Q8 gSineTable entry and native signed multiply/shift semantics"}
+  ],
+  "timingAdaptation": {
+    "logicalFramesPerSecond":60,
+    "rockthrow":"Launches at frames 0/6/12/18/24, source sheet frames 3/3/4/3/4. Each uses 16 ellipse samples, one callback handoff frame, 32 bounce samples, then removal. Native terrain Y shake and defender Y shake are separate tracks. Finite duration 75 logical frames (1250ms).",
+    "rocktomb":"Initial terrain shake is 20 logical frames; rocks start 20/36/52/68 and use original frame 0. Native acceleration starts at 3px/frame from -64px; holds 114/98/82/66 frames align removal at frame 144. Third rock is behind the target. X-sign appears at frame 100 and blinks before removal at 151. Finite duration 152 logical frames (2533.33ms).",
+    "limits":"Native script frame counts and callback choreography are adapted to local 60Hz playback, not claimed frame-exact hardware/script dispatch timing. Target anchors and terrain translation are adapted to the existing HGSS canvas; terrain selection is unchanged. Reduced motion uses the existing no-move-FX narration path. Failed moves have no target rocks, X or shakes. Audio is not added by this slice."
+  }
+}

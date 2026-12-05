@@ -1,0 +1,470 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "license": "MIT; FX declaration CC0 except named exclusions"
+    }
+  ],
+  "adaptation": "Finite existing 256\u00d7160 HGSS-style canvas adaptation, not original HGSS animations or exact Showdown projection. x/y source offsets \u00d70.4 with y inverted; FX100px basis \u00d70.32; radial planar fields x\u00d70.2,z\u00d70.1 (same flattened plane used by Mist); native creature sheets remain80\u00d780 and are only transformed at draw time. Washes use existing canvas overlay composition rather than importing donor DOM layers. No runtime donor code, dependency, new asset, timing-policy, AI, capture or loadout change.",
+  "mappings": [
+    {
+      "move": "teleport",
+      "sequence": "teleport",
+      "moveSourceLines": [
+        3427
+      ],
+      "helperSourceLines": [],
+      "durationMs": 1350,
+      "timing": "Source 0\u2013200ms horizontal squeeze; 200\u2013500ms upward acceleration, xscale0.1, yscale2, alpha0.5; hold to1000; restore default location and opacity0\u21921 to1300. Black wash ramps250ms, holds to1000, fades250ms. Failed native casts squeeze/release at home without opacity change: intentional outcome-safe adaptation, not an escape event."
+    },
+    {
+      "move": "hypnosis",
+      "sequence": "hypnosis",
+      "moveSourceLines": [
+        25498
+      ],
+      "helperSourceLines": [],
+      "durationMs": 650,
+      "timing": "Three target mistball rings start0/100/200ms, expand scale0\u21922 over400ms, alpha0.8\u21920. Failed native targets omit applied rings."
+    },
+    {
+      "move": "magnetrise",
+      "sequence": "magnet-rise",
+      "moveSourceLines": [
+        3974
+      ],
+      "helperSourceLines": [],
+      "durationMs": 850,
+      "timing": "Three wisps at x+40/\u221240/0 start0/200/400ms; y\u221240\u2192+130 over400ms accelerated. No source user-sprite float, held pose or status duration invented."
+    },
+    {
+      "move": "psybeam",
+      "sequence": "psybeam",
+      "moveSourceLines": [
+        16722
+      ],
+      "helperSourceLines": [],
+      "durationMs": 600,
+      "timing": "Mistball/purplewisp/mistball/purplewisp start0/50/100/150ms, each200ms linear travel plus200ms expanding fade. Terminal target offsets0,0 /10,\u22125 /\u221210,+5 /0,\u22125; behind20 projected8px along battle axis. Native misses omit explosion."
+    },
+    {
+      "move": "storedpower",
+      "sequence": "stored-power",
+      "moveSourceLines": [
+        4959
+      ],
+      "helperSourceLines": [],
+      "durationMs": 850,
+      "timing": "Eight outward purplewisps over800ms with accelerated travel; diagonal x\u00b1240,z\u00b1137 and cardinal x\u00b1339,z\u00b1194; scale0.5\u21921, alpha1\u21920.5. Source has no appended fade."
+    },
+    {
+      "move": "nightshade",
+      "sequence": "night-shade",
+      "moveSourceLines": [
+        15257
+      ],
+      "helperSourceLines": [],
+      "durationMs": 950,
+      "timing": "50\u2013600ms source attacker-sp apparition scales3\u21923.5, alpha0.3\u21920.1, acceleration from attacker y+30 to defender y+35;100ms terminal fade. Red wash starts0 and black starts400, each250ms in/250ms out. Native misses suppress target apparition, keep cast washes. Source showEffect sprite center is retained by compensating the native callback\u2019s bottom anchor; otherwise the front apparition clips above the arena."
+    },
+    {
+      "move": "luckychant",
+      "sequence": "light-status",
+      "moveSourceLines": [
+        3917
+      ],
+      "helperSourceLines": [
+        4017
+      ],
+      "durationMs": 650,
+      "timing": "Explicit lightstatus alias; unchanged established contracting electroball self gesture, independent of native critical-hit protection outcome."
+    },
+    {
+      "move": "hiddenpower",
+      "sequence": "hidden-power",
+      "moveSourceLines": [
+        4920
+      ],
+      "helperSourceLines": [],
+      "durationMs": 950,
+      "timing": "Eight outward electroballs with same documented source coordinates as Stored Power, but distinct unchanged electroball art and100ms explicit fade after800ms."
+    },
+    {
+      "move": "disarmingvoice",
+      "sequence": "sound",
+      "moveSourceLines": [
+        14644
+      ],
+      "helperSourceLines": [
+        4494
+      ],
+      "durationMs": 900,
+      "timing": "Explicit sound alias; unchanged three actor-origin expanding wisps. No invented hearts or status event."
+    },
+    {
+      "move": "doubleteam",
+      "sequence": "double-team",
+      "moveSourceLines": [
+        487
+      ],
+      "helperSourceLines": [
+        4307
+      ],
+      "durationMs": 750,
+      "timing": "Source shake x\u221210\u2192+10\u2192home in200/300/200ms; two native attacker-sp echoes decelerate outward\u00b160 over500ms alpha0.3\u21920. Native self targeting centers them on actor; no Agility disappearance."
+    },
+    {
+      "move": "wrap",
+      "sequence": "wrap",
+      "moveSourceLines": [
+        38416,
+        7787
+      ],
+      "helperSourceLines": [],
+      "durationMs": 1350,
+      "timing": "Explicit Bind alias. Source actor approach/cross/rise/cross/return durations400/100/200/100/500; target leftof\u00b130 projected facing-aware12px; y+80/+5 projected\u221232/\u22122. Three iceball bands start500/550/600ms,600ms decelerating independent xscale2\u21921, yscale0.7\u21920.4,100ms fade. Target stretch1\u21921.3\u21921 at450\u2013850/875\u20131275 plus source offsets, suppressed on native failures."
+    },
+    {
+      "move": "payback",
+      "sequence": "contact",
+      "moveSourceLines": [
+        38461,
+        6409
+      ],
+      "helperSourceLines": [
+        3316
+      ],
+      "durationMs": 1000,
+      "timing": "Explicit Slam/contactattack alias. Existing approach/contact/return and hitmarker adaptation; no damage-doubling inference."
+    },
+    {
+      "move": "imprison",
+      "sequence": "imprison",
+      "moveSourceLines": [
+        38569,
+        1165
+      ],
+      "helperSourceLines": [],
+      "durationMs": 950,
+      "timing": "Explicit Embargo alias: paired opposing purplewisps start400/600ms, each cross target x\u00b150 over200ms then100ms fade; scale0.2\u21920.4 and alpha1\u21920.4. Actual self-target fact centers on actor; targetless self cast uses actor. Failed native casts omit applied crossing seal."
+    }
+  ],
+  "assets": [
+    {
+      "name": "mistball",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/mistball.png",
+      "sha256": "4ea7bbf58196f6a60be073fde13f126b41e2796752112ff73e69714d6951d406",
+      "gitBlob": "05dee069a8d3b976089f7d193f3ef23bf41f8244",
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "purplewisp",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/purplewisp.png",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "wisp",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/wisp.png",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "electroball",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/electroball.png",
+      "sha256": "860acbe504d59f4fa7987cc926761518cd1ad77430ad12685a7f1f41d7cd12a9",
+      "gitBlob": "8a901165727e6f97902c09737a90cf7d4adbf79c",
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "iceball",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/iceball.png",
+      "sha256": "6b66ab6fc33fbd06ad16afb77c23e7cda7ebb41a5075a0903143f4f9279a29d8",
+      "gitBlob": "9dd66043d7725672a5db89f628cb37cd1a2a169e",
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "hitmarker",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/hitmarker.png",
+      "sha256": "ea594f5f29f78232038ea4b2e5de0f70ea96401569a6d6ad240a2189d65d2f7f",
+      "gitBlob": "5a16a2892365546c487fc6f060a67b48bb9c95ef",
+      "license": "CC0-1.0",
+      "new": false
+    }
+  ],
+  "audit": {
+    "base": "ab12a728",
+    "auditedUniqueMoveCount": 74,
+    "loadouts": [
+      {
+        "speciesId": 63,
+        "moves": [
+          "teleport"
+        ]
+      },
+      {
+        "speciesId": 96,
+        "moves": [
+          "hypnosis",
+          "pound",
+          "disable",
+          "confusion"
+        ]
+      },
+      {
+        "speciesId": 137,
+        "moves": [
+          "tackle",
+          "magnetrise",
+          "agility",
+          "psybeam"
+        ]
+      },
+      {
+        "speciesId": 177,
+        "moves": [
+          "storedpower",
+          "nightshade",
+          "teleport",
+          "luckychant"
+        ]
+      },
+      {
+        "speciesId": 201,
+        "moves": [
+          "hiddenpower"
+        ]
+      },
+      {
+        "speciesId": 280,
+        "moves": [
+          "disarmingvoice",
+          "doubleteam",
+          "drainingkiss",
+          "teleport"
+        ]
+      },
+      {
+        "speciesId": 433,
+        "moves": [
+          "wrap",
+          "growl",
+          "astonish",
+          "confusion"
+        ]
+      },
+      {
+        "speciesId": 436,
+        "moves": [
+          "hypnosis",
+          "payback",
+          "confuseray",
+          "imprison"
+        ]
+      }
+    ],
+    "reviewParties": [
+      {
+        "speciesId": 1,
+        "level": 12,
+        "moves": [
+          "growth",
+          "leechseed",
+          "vinewhip",
+          "razorleaf"
+        ]
+      },
+      {
+        "speciesId": 4,
+        "level": 12,
+        "moves": [
+          "scratch",
+          "ember",
+          "smokescreen",
+          "dragonbreath"
+        ]
+      },
+      {
+        "speciesId": 7,
+        "level": 12,
+        "moves": [
+          "watergun",
+          "rapidspin",
+          "withdraw",
+          "bite"
+        ]
+      },
+      {
+        "speciesId": 393,
+        "level": 12,
+        "moves": [
+          "bubble",
+          "watergun",
+          "charm",
+          "watersport"
+        ]
+      }
+    ],
+    "missingAtBase": [
+      "calmmind",
+      "conversion",
+      "conversion2",
+      "disarmingvoice",
+      "discharge",
+      "doubleedge",
+      "doubleteam",
+      "dreameater",
+      "entrainment",
+      "extrasensory",
+      "futuresight",
+      "guardswap",
+      "gyroball",
+      "headbutt",
+      "healblock",
+      "healpulse",
+      "heavyslam",
+      "hiddenpower",
+      "hypnosis",
+      "imprison",
+      "irondefense",
+      "lastresort",
+      "lifedew",
+      "lockon",
+      "luckychant",
+      "magicalleaf",
+      "magiccoat",
+      "magnetrise",
+      "mefirst",
+      "metalsound",
+      "miracleeye",
+      "nastyplot",
+      "nightshade",
+      "ominouswind",
+      "payback",
+      "poisongas",
+      "powerswap",
+      "psybeam",
+      "psychic",
+      "psychoshift",
+      "psychup",
+      "psyshock",
+      "psywave",
+      "recover",
+      "safeguard",
+      "sharpen",
+      "signalbeam",
+      "storedpower",
+      "synchronoise",
+      "teleport",
+      "triattack",
+      "wakeupslap",
+      "wish",
+      "wrap",
+      "zapcannon",
+      "zenheadbutt"
+    ],
+    "implementedLevel12": [
+      "teleport",
+      "hypnosis",
+      "magnetrise",
+      "psybeam",
+      "storedpower",
+      "nightshade",
+      "luckychant",
+      "hiddenpower",
+      "disarmingvoice",
+      "doubleteam",
+      "wrap",
+      "payback",
+      "imprison"
+    ],
+    "remainingAtLevel12": [],
+    "remainingFullRange": [
+      "calmmind",
+      "conversion",
+      "conversion2",
+      "discharge",
+      "doubleedge",
+      "dreameater",
+      "entrainment",
+      "extrasensory",
+      "futuresight",
+      "guardswap",
+      "gyroball",
+      "healpulse",
+      "heavyslam",
+      "irondefense",
+      "lastresort",
+      "lifedew",
+      "lockon",
+      "magicalleaf",
+      "magiccoat",
+      "mefirst",
+      "metalsound",
+      "miracleeye",
+      "nastyplot",
+      "ominouswind",
+      "powerswap",
+      "psychoshift",
+      "psychup",
+      "psyshock",
+      "recover",
+      "sharpen",
+      "signalbeam",
+      "synchronoise",
+      "triattack",
+      "wish",
+      "zapcannon",
+      "zenheadbutt"
+    ],
+    "implementedBeyondLevel12": [
+      "psychic",
+      "wakeupslap"
+    ],
+    "closedByRiverMeadow": [
+      "psywave",
+      "safeguard"
+    ],
+    "closedByTerrace": [
+      "healblock"
+    ],
+    "closedByDrowzeeExtension": [
+      "headbutt",
+      "poisongas"
+    ]
+  },
+  "limits": [
+    "Original bounded Academy slice added13 level12 mappings. Later Psychic/Wake-Up Slap, Psywave/Safeguard, Heal Block and Headbutt/Poison Gas bring the original56 full-range gaps to36. Not full-level coverage.",
+    "Teleport cast is presentation only. No success, escape, switch, faint or inactive state is inferred from its animation.",
+    "Source gestures sharing explicit aliases remain identical by design.",
+    "Offline native composition is not browser smoothness, audio, hardware validation or user acceptance."
+  ],
+  "higherLevelExtension": {
+    "moves": [
+      "psychic",
+      "wakeupslap"
+    ],
+    "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+    "sourceGitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+    "mapping": "Original Psychic and Wake-Up Slap sequences already used through explicit upstream aliases Confusion and Double Slap; now map their own move IDs. No generic animation substitution, move or combat changes."
+  }
+}

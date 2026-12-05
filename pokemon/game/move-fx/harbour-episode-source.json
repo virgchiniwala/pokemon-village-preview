@@ -1,0 +1,166 @@
+{
+  "sourceRepository": "smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "implementationBase": "5c3b3c7578b754daf6e18b05cfab9fa4ac09aeb9",
+  "scope": "Exactly four missing effects from the approved optional Harbour episode native teams: Yanma and Vigoroth at level 30. No all-roster/all-level claim or loadout edit.",
+  "audit": {
+    "explicitBefore": 92,
+    "explicitAfter": 96,
+    "missingIds": [
+      "bugbite",
+      "chipaway",
+      "endure",
+      "throatchop"
+    ],
+    "loadouts": [
+      {
+        "speciesId": 193,
+        "level": 30,
+        "moves": [
+          "detect",
+          "uproar",
+          "bugbite",
+          "pursuit"
+        ]
+      },
+      {
+        "speciesId": 288,
+        "level": 30,
+        "moves": [
+          "slash",
+          "endure",
+          "chipaway",
+          "throatchop"
+        ]
+      }
+    ],
+    "authority": "Exact team arrays supplied in the current approved root task; separate harbour-endorsement content lane owns implementation."
+  },
+  "moveTable": {
+    "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+    "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+    "license": "CC0-1.0"
+  },
+  "helpers": {
+    "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+    "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+    "license": "MIT; reused FX CC0, none of the exclusions are added here"
+  },
+  "adaptation": "Existing finite 2D HGSS-style canvas, not recovered HGSS animations or pixel-exact Showdown perspective. Source x/y for the new chop \u00d70.4 with y inverted; particle dimensions \u00d70.32; depth/perspective omitted. Existing family adaptations stay unchanged.",
+  "mappings": [
+    {
+      "move": "bugbite",
+      "source": "BattleOtherAnims.bite + BattleOtherAnims.contactattack",
+      "moveSourceLine": 5829,
+      "helperSourceLines": [
+        3641,
+        3316
+      ],
+      "sequence": "bite",
+      "durationMs": 1000,
+      "timing": "Same explicit source composition as Bite. Reuse its existing approach/contact/return and paired top/bottom jaw adaptation, including existing finite fade timings. Failed native impacts omit jaws. No invented berry-consumption effect or inventory result."
+    },
+    {
+      "move": "endure",
+      "source": "BattleOtherAnims.selfstatus",
+      "moveSourceLine": 2721,
+      "helperSourceLine": 3989,
+      "sequence": "self-status",
+      "durationMs": 650,
+      "timing": "Explicit source alias, matching existing Protect/Harden/Meditate adaptation: two self wisps contract at0\u2013300/200\u2013500ms. Targetless and failed attempts still render the self gesture. No held pose, preparation phase or one-HP survival is inferred."
+    },
+    {
+      "move": "chipaway",
+      "source": "BattleOtherAnims.contactattack",
+      "moveSourceLine": 6565,
+      "helperSourceLine": 3316,
+      "sequence": "contact",
+      "durationMs": 1000,
+      "timing": "Explicit source alias matching existing Tackle/Pound/Assurance adaptation, including its already-existing finite hitmarker/contact reaction. No new particle invented to differentiate an identical source helper; no accuracy/defense bypass decision."
+    },
+    {
+      "move": "throatchop",
+      "source": "BattleMoveAnims.karatechop",
+      "moveSourceLine": 38452,
+      "helperSourceLine": 7086,
+      "sequence": "karate-chop",
+      "durationMs": 1000,
+      "timing": "Final explicit alias. One rightchop starts 475ms at defender.leftof(30),y+50: canvas horizontal offset\u00b112px and vertical -20px. Source y-20 at 550ms becomes canvas +8px. Source scale 0.6 becomes 19.2\u00d724.96px; opacity 1\u21920.5 over 75ms, then 100ms fade to 0 at 650ms. Constant source z=defender.behind(-10) is omitted in this flat particle plane. Existing contactattack actor adaptation reused; source defender recoil 450\u2013550ms to 8px, returns 550\u2013850ms. Native failure omits the chop/recoil. No generic hitmarker, left chop or silence outcome is added."
+    }
+  ],
+  "assets": [
+    {
+      "name": "topbite",
+      "path": "play.pokemonshowdown.com/fx/topbite.png",
+      "gitBlob": "b374a9c45a4edd190e3eda3e69046fa4d4863701",
+      "sha256": "c560ea6535e103d8983535a79f430a58f570ed5d906ac258d974c021f84fec3d",
+      "dimensions": [
+        108,
+        64
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; reused unchanged pinned PNG bytes."
+    },
+    {
+      "name": "bottombite",
+      "path": "play.pokemonshowdown.com/fx/bottombite.png",
+      "gitBlob": "7c56f7ade7ad6114b66ec91aed5e4848a0419089",
+      "sha256": "ba4ed6edb11460067c8cad139b280e7e1e0de4afb3fc98f68a59779bd30f55ac",
+      "dimensions": [
+        108,
+        64
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; reused unchanged pinned PNG bytes."
+    },
+    {
+      "name": "wisp",
+      "path": "play.pokemonshowdown.com/fx/wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; reused unchanged pinned PNG bytes."
+    },
+    {
+      "name": "hitmarker",
+      "path": "play.pokemonshowdown.com/fx/hitmarker.png",
+      "gitBlob": "5a16a2892365546c487fc6f060a67b48bb9c95ef",
+      "sha256": "ea594f5f29f78232038ea4b2e5de0f70ea96401569a6d6ad240a2189d65d2f7f",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; reused unchanged pinned PNG bytes.",
+      "credit": "Pok\u00e9mon Showdown user Ridaz"
+    },
+    {
+      "name": "rightchop",
+      "path": "play.pokemonshowdown.com/fx/rightchop.png",
+      "gitBlob": "0fac44436042a36a34299d81dcccb17d4c0aedd9",
+      "sha256": "cce9fd8c4debf3f4bab2c9c4f498264eebbd4dc6cb105bcf5af21098ae24abdc",
+      "dimensions": [
+        100,
+        130
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; reused unchanged pinned PNG bytes.",
+      "credit": "Pok\u00e9mon Showdown user SailorCosmos"
+    }
+  ],
+  "limits": [
+    "No loadout, server, command, native outcome, berry/item, healing or move-availability changes.",
+    "No new asset or dependency. Existing separately licensed lightning remains CC-BY-SA-3.0, not reclassified.",
+    "Native source asset sheet and offline composed FX frames are inspected; not browser timing, CSS, audio or physical-device acceptance.",
+    "Existing capture, Dig, background underlay and independent target failures remain unchanged."
+  ]
+}

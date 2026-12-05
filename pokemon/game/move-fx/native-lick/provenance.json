@@ -1,0 +1,70 @@
+{
+  "repository": "https://github.com/pret/pokefirered",
+  "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "copyright": "Original Pokémon game graphics: Nintendo / Creatures / GAME FREAK. Public reconstruction availability is not copyright permission or a CC0 declaration. Uses the project's already-established original-game-art provenance, separate from Showdown CC0/MIT donors.",
+  "method": "Data-only Pillow export of retained original indexed PNG. Source dimensions, five frames, embedded palette and every RGB value remain exact; only native transparent index 0 becomes alpha 0. No resizing, recolouring, repainting, ROM, donor runtime, upstream build or new dependency.",
+  "asset": {
+    "path": "graphics/battle_anims/sprites/lick.png",
+    "gitBlob": "ec1b2246bd7c8eb885f0dba1d5517077421fe2c6",
+    "sha256": "3ef40f2ad263b21eb4cf0c5b8ad7681ffd6b2fb76fded5ba4414b9c103fdca34",
+    "width": 16,
+    "height": 160
+  },
+  "output": {
+    "path": "lick.png",
+    "sha256": "d73d38891bba2c6fa1919903e8c3116b8c6c1fc3dbc71800bc613ce55965c835",
+    "width": 16,
+    "height": 160
+  },
+  "codeEvidence": [
+    {
+      "path": "data/battle_anim_scripts.s",
+      "gitBlob": "9ae0ed9d1b163ebc6321d85323e957352f9de068",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/battle_anim_scripts.s",
+      "lines": "7490-7497"
+    },
+    {
+      "path": "src/battle_anim_ghost.c",
+      "gitBlob": "d378c278c344073cdf73e79c85dc0a2327964882",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/battle_anim_ghost.c",
+      "lines": "102-126, 458-509"
+    },
+    {
+      "path": "src/battle_anim_mon_movement.c",
+      "gitBlob": "a514080166189f4216eb6778928d4cd145096315",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/battle_anim_mon_movement.c",
+      "lines": "140-147, 188-226"
+    },
+    {
+      "path": "src/sprite.c",
+      "gitBlob": "d0198d53004775c8664dcccf57833e178833776e",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/sprite.c",
+      "lines": "304-319, 904-995"
+    },
+    {
+      "path": "src/battle_anim_mons.c",
+      "gitBlob": "87e71d0ad627009e68574cbe1a7ec5008dd6d098",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/battle_anim_mons.c",
+      "lines": "792-803"
+    },
+    {
+      "path": "src/data/battle_anim.h",
+      "gitBlob": "ec8dc3de772056de958bba1227e7172b500a0380",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/data/battle_anim.h",
+      "lines": "1189-1189, 1482-1482"
+    },
+    {
+      "path": "src/graphics.c",
+      "gitBlob": "94fd2cc6e67c7561c26a20d21c56510988cad252",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/graphics.c",
+      "lines": "582-583"
+    }
+  ],
+  "timingAdaptation": {
+    "logicalFramesPerSecond": 60,
+    "durationMs": 1100,
+    "sequence": "Move_LICK waits 15 logical frames, then creates gLickSpriteTemplate at the target center, in front. Five original 16x32 images use tile offsets 0/8/16/24/32 for two ticks each. AnimateSprites calls callbacks before AnimateSprite, retaining the last image for the age-10 ANIMCMD_END handoff tick. The AnimLick_Step tail hides each tick then shows the final image at absolute frames 28/31/34/37/40 and 45/50/55/60/65; removed at frame 66.",
+    "shake": "AnimTask_ShakeMon2(target,1,0,16,1): target X starts +1 at frame 15, toggles +/-1 on alternate ticks, and resets after the sixteenth toggle at frame 46. Actor stays at home; no contactattack lunge or generic hitmarker.",
+    "limits": "Logical 60Hz native script/callback adaptation, not hardware/script-dispatch or historical HGSS fidelity. Native target center is projected to the existing 80x80 HGSS canvas frame center rather than species-specific GBA picture offsets. Source pixels remain 16x32. Sound SE_M_LICK is not imported in this slice. Native miss/Protect/immunity facts suppress effect and shake. Reduced motion keeps existing narration without movement/FX. Effects never decide paralysis, damage or hit."
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "implementationBase": "5fd6ada8d5fe71baee001b20422d604bdeca59aa",
+  "scope": "Only seven root-family ordered initial loadouts at level 12. Derived bounded evidence, not a byte-for-byte copy or all-level claim. No absolute workspace paths, account metadata or source package directory.",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "license": "MIT engine; FX CC0 except named exclusions"
+    }
+  ],
+  "audit": {
+    "evidence": "docs/evidence/terrace-moves/runtime-audit.json",
+    "originalSourceSha256": "87f990327cd1797cc36ae6e86a88ac678fa3eac355361c7b8bba88456deb48b1",
+    "evidenceSha256": "0a2904f81a5b51ca09f0243b88398f681bf7ae979be284a5370fe99d5b0447c4",
+    "explicitBefore": 123,
+    "explicitAfter": 134,
+    "level": 12,
+    "loadouts": [
+      {
+        "speciesId": 173,
+        "level": 12,
+        "moves": [
+          "encore",
+          "sing",
+          "sweetkiss",
+          "disarmingvoice"
+        ]
+      },
+      {
+        "speciesId": 337,
+        "level": 12,
+        "moves": [
+          "confusion",
+          "rockthrow",
+          "rockpolish",
+          "hypnosis"
+        ]
+      },
+      {
+        "speciesId": 338,
+        "level": 12,
+        "moves": [
+          "confusion",
+          "rockthrow",
+          "rockpolish",
+          "firespin"
+        ]
+      },
+      {
+        "speciesId": 343,
+        "level": 12,
+        "moves": [
+          "healblock",
+          "rocktomb",
+          "psybeam",
+          "powertrick"
+        ]
+      },
+      {
+        "speciesId": 425,
+        "level": 12,
+        "moves": [
+          "astonish",
+          "focusenergy",
+          "gust",
+          "payback"
+        ]
+      },
+      {
+        "speciesId": 442,
+        "level": 12,
+        "moves": [
+          "pursuit",
+          "shadowsneak",
+          "feintattack",
+          "spite"
+        ]
+      },
+      {
+        "speciesId": 447,
+        "level": 12,
+        "moves": [
+          "metalclaw",
+          "feint",
+          "forcepalm",
+          "counter"
+        ]
+      }
+    ],
+    "missingIds": [
+      "rockpolish",
+      "firespin",
+      "healblock",
+      "powertrick",
+      "gust",
+      "shadowsneak",
+      "spite",
+      "metalclaw",
+      "feint",
+      "forcepalm",
+      "counter"
+    ]
+  },
+  "adaptation": "Independent finite 256×160 canvas adaptation, not imported donor runtime or historical HGSS attack frames. New FX positions use source x×.4 and inverted y×.4; source descriptors×.32; Gust behind depth×.2 along facing axis. Real native80×80 creature frames remain unchanged. Existing aliases preserve their established finite adapters. Source timing/order/easing retained where explicit, no damage/status/PP/weather/condition rules are inferred.",
+  "moves": [
+    {
+      "move": "rockpolish",
+      "sequence": "rock-polish",
+      "sourceLine": 2730,
+      "durationMs": 850,
+      "adaptation": "Four slashes at 0/100/200/200ms, scale .7, opacity .3→0 over300ms. Four shine overlays at0/100/200/300ms, scale .3, opacity .6→0 over300ms. Three small scale .2 shines at0/200/400ms over400ms; first rises y-30→+40 with accel, middle is intentionally stationary y+40→+40, last rises y+30→+40. No actor movement or invented speed boost."
+    },
+    {
+      "move": "firespin",
+      "sequence": "fire-spin",
+      "sourceLine": 14491,
+      "durationMs": 950,
+      "adaptation": "Four waves at0/200/400/600ms, each four source fireball paths across x±50,y-35/y+35/y0, scale .5→1 and opacity1→.4 over200ms then100ms fade. The asymmetric final two paths both end at y-35 exactly as source. Native failure suppresses successful target flames. No persistent trapping or residual attack cue."
+    },
+    {
+      "move": "healblock",
+      "sequence": "heal-block",
+      "sourceLine": 1229,
+      "durationMs": 950,
+      "adaptation": "Two pairs at400/600ms cross x+50↔-50 over200ms, scale .2→.4, opacity1→.4, then100ms fade. White wisp, not Imprison purple. Native target failure suppresses rings; no guessed duration or persistent condition."
+    },
+    {
+      "move": "powertrick",
+      "sequence": "self-status",
+      "sourceLine": 3386,
+      "helperSourceLine": 3989,
+      "durationMs": 650,
+      "adaptation": "Explicit selfstatus alias; retain existing two contracting self wisps. No stat swap mechanics in client."
+    },
+    {
+      "move": "gust",
+      "sequence": "whirlwind",
+      "sourceLine": 38477,
+      "donorSourceLine": 13974,
+      "durationMs": 750,
+      "adaptation": "Explicit Whirlwind alias. Three waves at0/200/400ms, each four crossing white-wisp paths x±30,y±35/0 over200ms plus100ms fade, scale .2→.4 opacity1→.4. Source behind(-60,-20,+20) is flattened to battle-axis depth offsets; not a type-based substitute or invented wind shape."
+    },
+    {
+      "move": "shadowsneak",
+      "sequence": "shadow-sneak",
+      "sourceLine": 12882,
+      "helperSourceLine": 3847,
+      "durationMs": 1100,
+      "adaptation": "Source sneakattack plus black backgroundEffect700ms at.3, with250ms entrance and250ms exit. Existing sneakattack finite path/alpha/recoil adaptation retained (1ms source relocations folded into adjacent tracks), no shadowball artwork."
+    },
+    {
+      "move": "spite",
+      "sequence": "spite",
+      "sourceLine": 28180,
+      "durationMs": 1550,
+      "adaptation": "Purple wisp travels user→defender0–400ms with decel, scale1→1.2, opacity1→0. Actual defender sprite echoes start200/700ms, each600ms: x±7 and xscale1→1.5 with accel, yscale1, opacity1→0 linear. Dark .3 background has exact source duration1300ms plus250ms exit (1550ms total). Target echoes use native defender artwork, not attacker; failures omit target echoes. No PP loss manufactured."
+    },
+    {
+      "move": "metalclaw",
+      "sequence": "claw",
+      "sourceLine": 5656,
+      "helperSourceLine": 3460,
+      "durationMs": 1300,
+      "adaptation": "Explicit clawattack alias. Actor crosses at400/500/700/800ms and returns over500ms; source ballisticUp retained on middle ascent. Two leftclaw tracks400–700ms at x-20/y±20; two rightclaw700–1000ms x+20/y±20, scale0→3 opacity1→0,100ms source fade is already invisible. Hit-only defender recoil450–550–750–850–1150ms. Actual44×60 claw descriptors, not slash/scratch particles. Composed pixel review showed source vertical overshoot cropping back Riolu. The finite canvas projection constrains actor centers x to40–max(216, actor home x), y to40–max(120, actor home y) (full native80px frame) while preserving source horizontal crossings, phase boundaries and unclamped ballistic progression. It is not pixel-exact Showdown perspective."
+    },
+    {
+      "move": "feint",
+      "sequence": "sneak",
+      "sourceLine": 12876,
+      "helperSourceLine": 3847,
+      "durationMs": 1100,
+      "adaptation": "Explicit sneakattack alias; identical existing Feint Attack finite adapter. No invented impact or shield-break particle. Native Feint activation does not become Protect failure."
+    },
+    {
+      "move": "forcepalm",
+      "sequence": "force-palm",
+      "sourceLine": 6421,
+      "durationMs": 1000,
+      "adaptation": "Native rightchop350–500ms at x0→+20, scale.6→.5, opacity.1→1,100ms fade. Second hand500–800ms and third575–850ms travel x+20→-15 with decel; opacity1/.3→0. Source low400ms approach,50ms contact,500ms return; hit-only15-unit/6px target recoil425–475–775ms. Flat plane omits constant z-10."
+    },
+    {
+      "move": "counter",
+      "sequence": "contact",
+      "sourceLine": 38460,
+      "donorSourceLine": 6409,
+      "helperSourceLine": 3316,
+      "durationMs": 1000,
+      "adaptation": "Explicit Counter→Slam→contactattack alias. Retains the already-established contact adapter, including its existing finite hitmarker/contact reaction; no new generic fallback or particle is invented to differentiate the alias. Native empty-target failure never lunges at self; actual native target and HP results remain authoritative."
+    }
+  ],
+  "assets": [
+    {
+      "name": "shine",
+      "path": "play.pokemonshowdown.com/fx/shine.png",
+      "gitBlob": "aaf39e5ac98e7b2c2355af0b95b606af4f1a737c",
+      "sha256": "22d78fd51531fa27d9710c456c1962ec144b0b04ddd245fb19b379100f43b950",
+      "dimensions": [
+        80,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": true,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time.",
+      "credit": "Smogon user Jajoken",
+      "sourceDisplayDescriptor": [
+        127,
+        119
+      ]
+    },
+    {
+      "name": "leftclaw",
+      "path": "play.pokemonshowdown.com/fx/leftclaw.png",
+      "gitBlob": "2d74da0a637d8b7855c42746b95adabf42225e64",
+      "sha256": "f1cb1f1f2c4d4a93acdcdb6003fcd433008c0080e59189422dbb340b6c7de8e1",
+      "dimensions": [
+        44,
+        60
+      ],
+      "license": "CC0-1.0",
+      "new": true,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time."
+    },
+    {
+      "name": "rightclaw",
+      "path": "play.pokemonshowdown.com/fx/rightclaw.png",
+      "gitBlob": "ba24e92a820ffd11c64a932c41c6435dca68e6bc",
+      "sha256": "0d0351c4dd89d3f8b31275c45c39f9f75b9bb43d342f50f4537daa0253f6859d",
+      "dimensions": [
+        44,
+        60
+      ],
+      "license": "CC0-1.0",
+      "new": true,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time."
+    },
+    {
+      "name": "leftslash",
+      "path": "play.pokemonshowdown.com/fx/leftslash.png",
+      "gitBlob": "e1d28fb8ef36ec0700d1130795947983828ed8e5",
+      "sha256": "3b62427f76c08bd782d4c00da5814683d5b2192fab6895701f336296ba0873a4",
+      "dimensions": [
+        57,
+        56
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time.",
+      "credit": "Pokémon Showdown user Modeling Clay"
+    },
+    {
+      "name": "rightslash",
+      "path": "play.pokemonshowdown.com/fx/rightslash.png",
+      "gitBlob": "0260ac4e507c1db00573f8c10b9def9402047357",
+      "sha256": "85a43788d247c8c4889cc4e2faa0974655e25b57a105aa89c959025ff21bf47a",
+      "dimensions": [
+        57,
+        56
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time.",
+      "credit": "Pokémon Showdown user Modeling Clay"
+    },
+    {
+      "name": "fireball",
+      "path": "play.pokemonshowdown.com/fx/fireball.png",
+      "gitBlob": "6c393d6b15fcdc317aaa9f135340f098779c60c3",
+      "sha256": "6eb03a7bb5da44d3b8db50302593af47c0e2eda500b93ea9af4d009a4f7b6d73",
+      "dimensions": [
+        32,
+        32
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time."
+    },
+    {
+      "name": "wisp",
+      "path": "play.pokemonshowdown.com/fx/wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time."
+    },
+    {
+      "name": "purplewisp",
+      "path": "play.pokemonshowdown.com/fx/purplewisp.png",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time."
+    },
+    {
+      "name": "rightchop",
+      "path": "play.pokemonshowdown.com/fx/rightchop.png",
+      "gitBlob": "0fac44436042a36a34299d81dcccb17d4c0aedd9",
+      "sha256": "cce9fd8c4debf3f4bab2c9c4f498264eebbd4dc6cb105bcf5af21098ae24abdc",
+      "dimensions": [
+        100,
+        130
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time.",
+      "credit": "Pokémon Showdown user SailorCosmos"
+    },
+    {
+      "name": "hitmarker",
+      "path": "play.pokemonshowdown.com/fx/hitmarker.png",
+      "gitBlob": "5a16a2892365546c487fc6f060a67b48bb9c95ef",
+      "sha256": "ea594f5f29f78232038ea4b2e5de0f70ea96401569a6d6ad240a2189d65d2f7f",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false,
+      "modifications": "None; byte-identical pinned PNG, scaled only at draw time.",
+      "credit": "Pokémon Showdown user Ridaz"
+    }
+  ],
+  "nativeFacts": {
+    "package": "@pkmn/sim",
+    "version": "0.10.11",
+    "tests": "tests/unit/terrace-native-presentation.test.ts",
+    "authority": "Read-only native public facts through existing battlePresentation/nativeBeats. No adapter, simulator, battle-state, PP, HP, loadout, stat, trap, counter or side-condition mechanics changes."
+  },
+  "verification": {
+    "productionHooks": "scripts/review-terrace-move-fx.ts",
+    "pixelReplay": "scripts/replay-terrace-move-fx.py",
+    "limits": [
+      "Offline native PNG/canvas-hook compositions, not browser recordings, HUD timing, CSS, audio, physical-device or user acceptance.",
+      "390px phone-width arena sheets inspect scaled source pixels, not a real phone viewport.",
+      "No all-level/full-roster coverage claimed. Source aliases remain shared rather than artificially unique."
+    ]
+  }
+}

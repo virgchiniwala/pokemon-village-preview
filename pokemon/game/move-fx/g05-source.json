@@ -1,0 +1,139 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87"
+    },
+    {
+      "path": "play.pokemonshowdown.com/style/battle.css",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/style/battle.css",
+      "sha256": "423023b756fb4bc3b5c5d091411cbb1307f325643c48127e32c8af621b2a6dc9",
+      "gitBlob": "cda1373e7ef81dc2b7994b9e97e52efce489d437"
+    }
+  ],
+  "assets": [
+    {
+      "name": "wisp.png",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/wisp.png",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f"
+    },
+    {
+      "name": "purplewisp.png",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/purplewisp.png",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda"
+    },
+    {
+      "name": "leaf1.png",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leaf1.png",
+      "sha256": "608a387738675f34f9228be3e4f5a10089360c18a43f7df2809975657f34f15e",
+      "gitBlob": "3c5df489796bf8b3a94cf221957288b1d91d9ba1"
+    },
+    {
+      "name": "leaf2.png",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leaf2.png",
+      "sha256": "82a732a9e732f20e53578c34f1fb1dc3a1e6214c0c2e36c4598a4ef7a0b20057",
+      "gitBlob": "7ca2edb88594caa246f192e276679f9957e1e50a"
+    },
+    {
+      "name": "weather-sunnyday.jpg",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/weather-sunnyday.jpg",
+      "sha256": "1b125b7f4ae75bb96676496ac9b1872e73ba8ae550c67af1f8c23a137d120881",
+      "gitBlob": "4518f3f1ab8a688efe52814faf4ddd27aa859798"
+    },
+    {
+      "name": "weather-raindance.jpg",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/weather-raindance.jpg",
+      "sha256": "20bda3c6eb2c78385ede66367a9febde1e50ed9e091bee7241037c4e8cc6a76d",
+      "gitBlob": "7ecad70b1e4510a7b9ca20b5b5598d4e1020af89"
+    }
+  ],
+  "scope": "Five missing IDs from all six exact cp12a-source.json G05 NPC loadouts. No preferredMoves-only expansion.",
+  "mappings": [
+    {
+      "move": "sunnyday",
+      "sequence": "dance",
+      "lines": [
+        672,
+        674
+      ],
+      "durationMs": 600
+    },
+    {
+      "move": "magicalleaf",
+      "sequence": "leaves",
+      "lines": [
+        27258,
+        27350
+      ],
+      "durationMs": 850,
+      "adaptation": "Uses already-inspected six-leaf donor previously adapted for Razor Leaf; no new generic fallback."
+    },
+    {
+      "move": "acrobatics",
+      "sequence": "flight",
+      "lines": [
+        1474,
+        1476
+      ],
+      "durationMs": 1150,
+      "adaptation": "Explicit donor helper, existing takeoff/dive/pass-through/settle and native-hit-only impact."
+    },
+    {
+      "move": "airslash",
+      "sequence": "air-slash",
+      "lines": [
+        21518,
+        21593
+      ],
+      "durationMs": 500,
+      "adaptation": "Four linear target diagonal wisps, starts0/100/100/200ms, each200ms travel+100ms fade. x/y distances projected0.2; source scale multiplied32. Suppressed on failed target."
+    },
+    {
+      "move": "toxic",
+      "sequence": "toxic",
+      "lines": [
+        16954,
+        16973
+      ],
+      "durationMs": 600,
+      "adaptation": "One400ms sourceFlight ballistic purplewisp, scale.1\u2192.6 and alpha0\u21921, then200ms triple-size explode. Failed native targets retain travel but no landing burst."
+    }
+  ],
+  "weather": {
+    "source": "battle-animations.ts updateWeather lines1033\u20131077 and battle.css lines426\u2013437",
+    "adaptation": "Unchanged700\u00d7500 sun/rain JPGs flattened to256\u00d7160 canvas behind native creature sprites at donor0.5opacity. Persistent static field, including reduced motion; no invented wash, timers or climate simulation. Actual native snapshot establishes mount/reconnect, queued -weather facts govern timeline, unknown IDs have no substitute."
+  },
+  "narration": {
+    "package": "@pkmn/sim@0.10.11",
+    "path": "build/esm/data/text/default.mjs",
+    "url": "https://unpkg.com/@pkmn/sim@0.10.11/build/esm/data/text/default.mjs",
+    "sha256": "2e6220d12dd6e4403602a3df0d7ae08293f126a924428e5b9158a4506d594253",
+    "keys": [
+      "sunnyday.start",
+      "sunnyday.upkeep",
+      "sunnyday.end",
+      "raindance.start",
+      "raindance.upkeep",
+      "raindance.end",
+      "default.typeChange"
+    ],
+    "adaptation": "Trim leading formatting spaces; native species display name and existing curly apostrophe convention. Source upkeep parentheses retained; no invented damage or stat text."
+  },
+  "limits": [
+    "Native mechanics, audio, loadouts unchanged.",
+    "Source-hook offline canvas replay is not browser/device evidence or user acceptance.",
+    "No weather art for other native IDs; no claim of all-roster move coverage."
+  ]
+}

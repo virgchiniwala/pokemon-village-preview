@@ -1,0 +1,43 @@
+{
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "license": "Upstream FX CC0 declaration; see SOURCES.md",
+  "assets": [
+    {
+      "name": "purplewisp",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/purplewisp.png",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90"
+    },
+    {
+      "name": "shadowball",
+      "gitBlob": "63fac6988346af26108c7ac40181b1e75ffc49e2",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/shadowball.png",
+      "sha256": "095793124bd03f8fb03449b865f8b6dba95bb6325105510eed5f598367c997d5"
+    },
+    {
+      "name": "blackwisp",
+      "gitBlob": "0a485ff070a72624a1db9d05d7c753e88d366e13",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/blackwisp.png",
+      "sha256": "67386ed656053c716951ee9e0fc74d62b1bac650b4f25d7adcc055459ddef94e"
+    },
+    {
+      "name": "heart",
+      "gitBlob": "42c0478023d454ad792dc81c18cc9c1631fcfbc7",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/heart.png",
+      "sha256": "62afb3c9c0ea6e4477114577353602711ddbcab6c5258c67be2563c901e08b2b",
+      "artist": "SailorCosmos (upstream source attribution)"
+    },
+    {
+      "name": "topbite",
+      "gitBlob": "b374a9c45a4edd190e3eda3e69046fa4d4863701",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/topbite.png",
+      "sha256": "c560ea6535e103d8983535a79f430a58f570ed5d906ac258d974c021f84fec3d"
+    },
+    {
+      "name": "bottombite",
+      "gitBlob": "7c56f7ade7ad6114b66ec91aed5e4848a0419089",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/bottombite.png",
+      "sha256": "ba4ed6edb11460067c8cad139b280e7e1e0de4afb3fc98f68a59779bd30f55ac"
+    }
+  ]
+}

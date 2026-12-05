@@ -1,0 +1,44 @@
+{
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "scope": "Level-12 Woods review Treecko opponent and supplied parties; not all Woods families or all moves",
+  "moveTable": {
+    "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+    "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+    "license": "CC0-1.0"
+  },
+  "helpers": {
+    "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+    "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+    "license": "MIT; upstream FX CC0 declaration and exceptions in lines 26–35"
+  },
+  "mappings": [
+    {"move": "detect", "source": "BattleMoveAnims.detect → BattleOtherAnims.selfstatus", "moveSourceLine": 2617, "helperSourceLine": 3989, "durationMs": 650, "timing": "Two contracting self wisps: 0–300ms and 200–500ms; existing 2D adaptation with settle interval."},
+    {"move": "rollout", "source": "BattleMoveAnims.rollout → BattleOtherAnims.fastattack", "moveSourceLine": 9671, "helperSourceLine": 3694, "durationMs": 1000, "timing": "Reuses the existing explicit fastattack adaptation: dash, native-sprite echoes at 50/100ms, target pulses at 260/310ms, disappearance and return."},
+    {"move": "soak", "source": "BattleMoveAnims.soak → BattleOtherAnims.hydroshot", "moveSourceLine": 21977, "helperSourceLine": 4449, "durationMs": 850, "timing": "Three decelerating waterwisps at 0/75/150ms; each travels 500ms and expands/fades for 200ms. Source end-time default and explode follow-through are in animateEffect. Failed native attempts omit successful bursts."},
+    {"move": "splash", "source": "BattleMoveAnims.splash", "moveSourceLine": 556, "durationMs": 1050, "timing": "Three 150ms rise/150ms fall hops. Self waterwisps start at 150/300/450ms, travel for the source default 500ms and fade for 100ms. Splash animates without implying a successful hit."}
+  ],
+  "assets": [
+    {
+      "name": "waterwisp",
+      "status": "Already shipped; unmodified bytes reused",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "gitBlob": "3f15e7d5952523e2639311e9344addd40157f1b1",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/waterwisp.png",
+      "sha256": "264d200ffb493324c3b49b0e3802fc74c2c596a75d7ed5d8512da1dc68fd5ee7"
+    },
+    {
+      "name": "wisp",
+      "status": "Already shipped; unmodified bytes reused",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/wisp.png",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c"
+    }
+  ],
+  "remainingReviewGaps": [],
+  "nativeRockResolution": {"moves":["rocktomb","rockthrow"],"provenance":"native-rocks/provenance.json","source":"Independent native FireRed scripts and exact original-game sprite frames, not a substitution into Showdown choreography"},
+  "showdownAlternativesNotImported": [
+    {"move": "rocktomb", "source": "BattleMoveAnims.rocktomb → BattleMoveAnims.rockslide", "moveSourceLine": 38432, "requiredAssets": ["rock1.png", "rock2.png", "mudwisp.png"], "reason": "rock1/rock2 are GPLv3 art by Pokémon Online user Gilad, not CC0. SOURCES.md's existing donor-rock exclusion is preserved. Native FireRed now supplies this move independently."},
+    {"move": "rockthrow", "source": "BattleMoveAnims.rockthrow", "moveSourceLine": 24870, "requiredAssets": ["rock1.png"], "reason": "The same existing GPLv3 donor-rock exclusion. Native FireRed supplies this move's own falling/rebounding sequence; no generic contact or fake rock particles."}
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "scope": "Only eight missing exact CP13-A/G06 NPC move IDs. Generic preferredMoves ignored. Existing native results own HP, targets, side start/end and failure.",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "license": "MIT engine; FX CC0 except named exclusions"
+    },
+    {
+      "path": "play.pokemonshowdown.com/style/battle.css",
+      "sha256": "423023b756fb4bc3b5c5d091411cbb1307f325643c48127e32c8af621b2a6dc9",
+      "gitBlob": "cda1373e7ef81dc2b7994b9e97e52efce489d437",
+      "license": "GPLv2; inspected palette/dimensions only, CSS not imported"
+    }
+  ],
+  "mappings": [
+    {
+      "move": "lightscreen",
+      "donor": "native side-start plane",
+      "sourceLine": 2433,
+      "durationMs": 700
+    },
+    {
+      "move": "vitalthrow",
+      "donor": "circlethrow; explicit override38455",
+      "sourceLine": 6488,
+      "durationMs": 950
+    },
+    {
+      "move": "dualchop",
+      "donor": "BattleOtherAnims.xattack",
+      "sourceLine": 7881,
+      "durationMs": 1300
+    },
+    {
+      "move": "crosschop",
+      "donor": "crosschop",
+      "sourceLine": 7103,
+      "durationMs": 1000
+    },
+    {
+      "move": "crunch",
+      "donor": "crunch",
+      "sourceLine": 5835,
+      "durationMs": 1050
+    },
+    {
+      "move": "mindreader",
+      "donor": "mindreader",
+      "sourceLine": 28263,
+      "durationMs": 700
+    },
+    {
+      "move": "brickbreak",
+      "donor": "karatechop; explicit override38451",
+      "sourceLine": 7086,
+      "durationMs": 1000
+    },
+    {
+      "move": "skyuppercut",
+      "donor": "skyuppercut",
+      "sourceLine": 8520,
+      "durationMs": 1400
+    }
+  ],
+  "adaptation": "Finite 2D canvas adaptation with existing native sprite/particle scale. Source easing/timing retained; historical HGSS animation identity is not claimed. Failed native targets omit impacts/recoil; source Crunch cast wash remains. Existing aliases intentionally share the exact source family, never a generic fallback.",
+  "assets": [
+    {
+      "name": "fist1",
+      "path": "play.pokemonshowdown.com/fx/fist1.png",
+      "gitBlob": "6485020edb667af971ae6f4ae1d4211a871cae9b",
+      "sha256": "836a2b203fcc6ebfcc713e2f73369714bc6715e253bac81b1aac0b524327db34",
+      "width": 49,
+      "height": 55,
+      "license": "CC0 FX declaration; no excluded asset"
+    }
+  ],
+  "sideCondition": {
+    "move": "lightscreen",
+    "source": "battle-animations.ts1223\u20131241 and battle.css sidecondition-lightscreen",
+    "depth": 23,
+    "fill": "#CCCC00",
+    "border": "#AAAA00",
+    "lifecycle": "400ms expansion to alpha.7 then300ms settle to.3; persists until native side-end. Spaced native Light Screen is normalized to lightscreen."
+  },
+  "captionSource": {
+    "package": "@pkmn/sim",
+    "version": "0.10.11",
+    "movesTextSha256": "a8118f1ecc42f6610c1b85adf80e5ccfbf727dd885a75ba6cc9bd99f1244b9cd",
+    "defaultTextSha256": "790b87fcf690aeced63734f89b3247dc354b81c06d648ccc4f61a9b4cf67b030",
+    "fields": [
+      "MovesText.lightscreen.end",
+      "MovesText.reflect.end",
+      "MovesText.safeguard.end",
+      "DefaultText.default.team",
+      "DefaultText.default.opposingTeam"
+    ],
+    "adaptation": "Capitalize the native team label for sentence start; preserve the native end message and side ownership."
+  }
+}

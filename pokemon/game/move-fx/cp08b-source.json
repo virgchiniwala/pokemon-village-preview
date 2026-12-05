@@ -1,0 +1,242 @@
+{
+  "sourceRepository": "smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "scope": "CP08-B exact four enemy loadouts and supplied level-30 Ivysaur/Charmeleon/Wartortle/Prinplup parties only; not an all-roster audit",
+  "moveTable": {
+    "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+    "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+    "license": "CC0-1.0"
+  },
+  "helpers": {
+    "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+    "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+    "license": "MIT; FX CC0 declaration with exceptions at lines26–35"
+  },
+  "mappings": [
+    {
+      "move": "sandtomb",
+      "source": "BattleMoveAnims.sandtomb",
+      "moveSourceLine": 21078,
+      "durationMs": 850,
+      "timing": "Target mudwisps start 0/150/300ms, each expanding 0→3 source scale over default 500ms with deceleration and alpha .6→0. Canvas XY offsets [16,0],[-16,8],[4,-8]."
+    },
+    {
+      "move": "dig",
+      "source": "BattleMoveAnims.dig + prepareAnim",
+      "moveSourceLine": 4719,
+      "durationMs": 1100,
+      "timing": "Preparation: y -80, alpha1→.2 over300ms; canvas down32px. Attack: descend100ms; teleport; emerge350ms; submerge300ms; teleport; return300ms. Wisps350–500/450–600ms, defender recoil380–780ms. Source 1ms teleport slots collapse to instantaneous jumps; final50ms settle. Prepared actors start the attack from their held pose."
+    },
+    {
+      "move": "swift",
+      "source": "BattleMoveAnims.swift",
+      "moveSourceLine": 26728,
+      "durationMs": 800,
+      "timing": "Six wisps, intentionally not invented stars. Launch0/75/150/225/300/375ms; each linear travel200ms then source explode fade200ms. Native spread targets render independently."
+    },
+    {
+      "move": "helpinghand",
+      "source": "BattleMoveAnims.helpinghand → BattleMoveAnims.painsplit",
+      "moveSourceLine": 38444,
+      "helper": "painsplit",
+      "helperSourceLine": 1884,
+      "durationMs": 650,
+      "timing": "Two expanding pulses per participant at0–300/200–500ms. This intentional upstream alias is not a damaging drain animation. Failed attempt omits target pulses."
+    },
+    {
+      "move": "followme",
+      "source": "BattleMoveAnims.followme → BattleOtherAnims.dance + pointer",
+      "moveSourceLine": 881,
+      "helper": "dance",
+      "helperSourceLine": 4314,
+      "durationMs": 700,
+      "timing": "Reuse explicit dance. Pointer at100–550ms rises source y+30→+60 (canvas -12→-24px), decelerates then fades100ms."
+    },
+    {
+      "move": "slam",
+      "source": "BattleMoveAnims.slam → BattleOtherAnims.contactattack",
+      "moveSourceLine": 6409,
+      "helper": "contactattack",
+      "helperSourceLine": 3316,
+      "durationMs": 1000,
+      "timing": "Existing explicit contact approach/contact/recoil/return adaptation, not a new unique invented effect."
+    },
+    {
+      "move": "aerialace",
+      "source": "BattleMoveAnims.aerialace",
+      "moveSourceLine": 1351,
+      "durationMs": 1000,
+      "timing": "Actor airborne200ms, cross100ms, land100ms, return500ms. Four native sprite echoes50–250/100–300/250–350/300–400ms with source100ms fade; leftslash260–560ms and wisps260–560/310–610ms. Defender recoil260–660ms."
+    },
+    {
+      "move": "agility",
+      "source": "BattleMoveAnims.agility",
+      "moveSourceLine": 453,
+      "durationMs": 1500,
+      "timing": "Actor source x-10,+10,-20,+20 at200/500/650/800ms; instant reset and disappear,550ms wait then150ms return. Two native-sprite echoes start800ms, moving source+20→-30 over500ms and0→+30 over400ms. 1ms reset collapsed."
+    },
+    {
+      "move": "assurance",
+      "source": "BattleMoveAnims.assurance → BattleOtherAnims.contactattack",
+      "moveSourceLine": 6562,
+      "helper": "contactattack",
+      "helperSourceLine": 3316,
+      "durationMs": 1000,
+      "timing": "Same explicit source helper as Slam, intentionally preserved."
+    },
+    {
+      "move": "focusenergy",
+      "source": "BattleMoveAnims.focusenergy → BattleOtherAnims.selfstatus",
+      "moveSourceLine": 2727,
+      "helper": "selfstatus",
+      "helperSourceLine": 3989,
+      "durationMs": 650,
+      "timing": "Existing two contracting self wisps at0–300/200–500ms, not an invented energy aura."
+    },
+    {
+      "move": "screech",
+      "source": "BattleMoveAnims.screech → BattleOtherAnims.sound",
+      "moveSourceLine": 14650,
+      "helper": "sound",
+      "helperSourceLine": 4494,
+      "durationMs": 900,
+      "timing": "Existing three expanding source sound wisps at0/150/300ms."
+    },
+    {
+      "move": "feintattack",
+      "source": "BattleMoveAnims.feintattack → BattleOtherAnims.sneakattack",
+      "moveSourceLine": 12888,
+      "helper": "sneakattack",
+      "helperSourceLine": 3847,
+      "durationMs": 1100,
+      "timing": "Fade/drift200ms, instant relocation, crossing emergence250ms, retreat/fade300ms, instant origin reset, return300ms; no source impact particle. Defender recoil330–730ms. Source1ms jumps collapsed."
+    },
+    {
+      "move": "uturn",
+      "source": "BattleMoveAnims.uturn → BattleOtherAnims.spinattack",
+      "moveSourceLine": 1939,
+      "helper": "spinattack",
+      "helperSourceLine": 3895,
+      "durationMs": 1500,
+      "timing": "Existing explicit ballistic spinattack approach/return; does not infer or execute a switch. Native switch result remains authoritative."
+    },
+    {
+      "move": "firefang",
+      "source": "BattleMoveAnims.firefang → BattleOtherAnims.bite + contactattack + fireballs",
+      "moveSourceLine": 10312,
+      "helper": "bite",
+      "helperSourceLine": 3641,
+      "durationMs": 1000,
+      "timing": "Reuse existing jaw/contact tracks, plus source fireballs450–800ms and550–900ms, expanding and falling source40y (canvas16px)."
+    },
+    {
+      "move": "waterpulse",
+      "source": "BattleMoveAnims.waterpulse",
+      "moveSourceLine": 22155,
+      "durationMs": 650,
+      "timing": "Paired iceball and waterwisp travel together for400ms, decelerating, followed by200ms threefold expanding fade. Not Water Gun."
+    }
+  ],
+  "adaptation": "Finite canvas-native adaptation, not historical HGSS animation recovery. Source XY offsets generally map at0.4 canvas px per source unit with inverted Y; source z/behind motion for Sneak and defender recoils flattens at0.2 canvas px per unit onto the facing axis. Aerial Ace keeps source plane coordinates, phases and exact ballistic/quad easing; perspective/depth scaling is omitted to retain unchanged80×80 native creature frames. Existing helper aliases retain their previously documented canvas adaptations.",
+  "digNativePhase": {
+    "enginePackage": "@pkmn/sim@0.10.11",
+    "evidence": [
+      "build/cjs/data/conditions.js: twoturnmove.onStart appends [still] to the move log; onMoveAborted removes the volatile",
+      "build/cjs/data/moves.js: Dig.onTryMove adds twoturnmove for charge and removes Dig on second use.",
+      "build/cjs/data/items.js: Power Herb.onChargeMove also marks [still], then emits -anim with the exact native strike target; tested against the installed native engine."
+    ],
+    "presentation": "Client reads existing native Dig [still] for charge, except a matching native -anim explicitly selects immediate attack and target (Power Herb). No adapter/protocol/engine edit in this slice; root separately added -anim to the read-only presentation whitelist in 96af44c. Charge has no target strike effects. Local held pose clears on consumed native actor move/cant/faint/same-side switch, inactive/captured/dead/end state. Mount/new epoch establishes a baseline from available facts without replay; missing history never invents preparation. Reduced motion suppresses both motion and held pose.",
+    "projectionDependencyCommit": "96af44cc47ee6608a11abf8a6916bb44e1005e08"
+  },
+  "assets": [
+    {
+      "name": "bottombite",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "7c56f7ade7ad6114b66ec91aed5e4848a0419089",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/bottombite.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "ba4ed6edb11460067c8cad139b280e7e1e0de4afb3fc98f68a59779bd30f55ac"
+    },
+    {
+      "name": "fireball",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "6c393d6b15fcdc317aaa9f135340f098779c60c3",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/fireball.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "6eb03a7bb5da44d3b8db50302593af47c0e2eda500b93ea9af4d009a4f7b6d73"
+    },
+    {
+      "name": "hitmarker",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "5a16a2892365546c487fc6f060a67b48bb9c95ef",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/hitmarker.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "ea594f5f29f78232038ea4b2e5de0f70ea96401569a6d6ad240a2189d65d2f7f"
+    },
+    {
+      "name": "iceball",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "9dd66043d7725672a5db89f628cb37cd1a2a169e",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/iceball.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "6b66ab6fc33fbd06ad16afb77c23e7cda7ebb41a5075a0903143f4f9279a29d8"
+    },
+    {
+      "name": "leftslash",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "e1d28fb8ef36ec0700d1130795947983828ed8e5",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leftslash.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "3b62427f76c08bd782d4c00da5814683d5b2192fab6895701f336296ba0873a4"
+    },
+    {
+      "name": "mudwisp",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "ef1d4a23ae1f059c079e1952e3c2d643225babcd",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/mudwisp.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "1fd09f0213c7bbd3133ef6f989ecd41a7c9269fa86c38b3676278f151ecf1538"
+    },
+    {
+      "name": "pointer",
+      "status": "New unchanged source PNG",
+      "gitBlob": "879b12a13488af938065d9d7eebbf38ecbbfa546",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/pointer.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "credit": "Pokémon Showdown user SailorCosmos",
+      "sha256": "a89ddbff81e1479cadaf09e8a77d4d4ef5beb23b87e3e8dda55e38e7d9a84448"
+    },
+    {
+      "name": "topbite",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "b374a9c45a4edd190e3eda3e69046fa4d4863701",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/topbite.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "c560ea6535e103d8983535a79f430a58f570ed5d906ac258d974c021f84fec3d"
+    },
+    {
+      "name": "waterwisp",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "3f15e7d5952523e2639311e9344addd40157f1b1",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/waterwisp.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "264d200ffb493324c3b49b0e3802fc74c2c596a75d7ed5d8512da1dc68fd5ee7"
+    },
+    {
+      "name": "wisp",
+      "status": "Existing unchanged source PNG reused",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/wisp.png",
+      "license": "CC0-1.0 under upstream FX declaration",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c"
+    }
+  ],
+  "remainingAuditedGaps": [],
+  "coverageCountBefore": 52,
+  "coverageCountAfter": 67,
+  "limits": [
+    "No all-roster or all-level coverage claim",
+    "No excluded GPLv3 Showdown rock art, new dependency, replacement art or upstream runtime code",
+    "No browser, physical-phone, audio or user acceptance verified by these offline tests"
+  ]
+}

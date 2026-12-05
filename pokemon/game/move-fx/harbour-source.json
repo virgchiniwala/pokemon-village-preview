@@ -1,0 +1,499 @@
+{
+  "sourceRepository": "smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "scope": "H06A ten actual Harbour wildlife initial loadouts at level12 only; no all-roster or all-level claim",
+  "implementationBase": "62d6d42",
+  "audit": {
+    "level": 12,
+    "explicitBefore": 67,
+    "explicitAfter": 88,
+    "missingIds": [
+      "babydolleyes",
+      "acidspray",
+      "meditate",
+      "doubleslap",
+      "encore",
+      "confusion",
+      "sonicboom",
+      "thunderwave",
+      "electroball",
+      "harden",
+      "mudslap",
+      "disable",
+      "spark",
+      "smog",
+      "clearsmog",
+      "charge",
+      "thunderpunch",
+      "lowkick",
+      "thundershock",
+      "uproar",
+      "confuseray"
+    ],
+    "loadouts": [
+      {
+        "speciesId": 133,
+        "level": 12,
+        "moves": [
+          "babydolleyes",
+          "growl",
+          "quickattack",
+          "swift"
+        ]
+      },
+      {
+        "speciesId": 431,
+        "level": 12,
+        "moves": [
+          "fakeout",
+          "scratch",
+          "growl"
+        ]
+      },
+      {
+        "speciesId": 434,
+        "level": 12,
+        "moves": [
+          "smokescreen",
+          "screech",
+          "acidspray",
+          "furyswipes"
+        ]
+      },
+      {
+        "speciesId": 439,
+        "level": 12,
+        "moves": [
+          "meditate",
+          "doubleslap",
+          "encore",
+          "confusion"
+        ]
+      },
+      {
+        "speciesId": 81,
+        "level": 12,
+        "moves": [
+          "sonicboom",
+          "supersonic",
+          "thunderwave",
+          "electroball"
+        ]
+      },
+      {
+        "speciesId": 88,
+        "level": 12,
+        "moves": [
+          "pound",
+          "harden",
+          "mudslap",
+          "disable"
+        ]
+      },
+      {
+        "speciesId": 100,
+        "level": 12,
+        "moves": [
+          "screech",
+          "sonicboom",
+          "rollout",
+          "spark"
+        ]
+      },
+      {
+        "speciesId": 109,
+        "level": 12,
+        "moves": [
+          "smog",
+          "smokescreen",
+          "assurance",
+          "clearsmog"
+        ]
+      },
+      {
+        "speciesId": 239,
+        "level": 12,
+        "moves": [
+          "charge",
+          "thunderpunch",
+          "lowkick",
+          "swift"
+        ]
+      },
+      {
+        "speciesId": 479,
+        "level": 12,
+        "moves": [
+          "thunderwave",
+          "thundershock",
+          "uproar",
+          "confuseray"
+        ]
+      }
+    ],
+    "contentWorker": "harbour-habitats worktree, working files audited before its checkpoint",
+    "contentWorkerBase": "9cb84312706a3ad90dcf5bcf822e511aa3c6d41a",
+    "contentFiles": [
+      {
+        "path": "src/server/battle/home-loadouts.ts",
+        "sha256": "ea43662195f5c361c3dd8401a921fc92e20b1578d81ad20dc91f92f9df8c7c2f"
+      },
+      {
+        "path": "src/shared/harbour-map.ts",
+        "sha256": "c5cf13b11da085280ca00db2694284db919de68341dc889d7633b7d5bd041b5c"
+      },
+      {
+        "path": "content/roster/harbour-loadouts.json",
+        "sha256": "7eed6068a9837035555e91ee3625c681be97e48322af2c60e4dca42fa4e2aa94"
+      }
+    ]
+  },
+  "moveTable": {
+    "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+    "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+    "license": "CC0-1.0"
+  },
+  "helpers": {
+    "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+    "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+    "license": "MIT; FX CC0 with exclusions at26\u201335; lightning uses separate CC-BY-SA3.0 option",
+    "effectDefaults": "animateEffect lines287\u2013337:500ms default travel,100ms fade,200ms triple-scale explode; backgroundEffect lines341\u2013352:250ms fade-in/out"
+  },
+  "adaptation": "Finite existing2D HGSS-style canvas, not recovered HGSS animations. SourceXY distances generally \u00d7.4; particle base32px per source100px; depth flattened onto battle axis. Existing alias adaptations retained intentionally. Native art bytes unchanged. Effects never decide battle outcomes.",
+  "mappings": [
+    {
+      "move": "sonicboom",
+      "source": "BattleOtherAnims.sound",
+      "moveSourceLine": 14659,
+      "sequence": "sound",
+      "durationMs": 900,
+      "timing": "Reuse existing finite sound adaptation: three source wisps, not invented sound art.",
+      "helperSourceLine": 4494
+    },
+    {
+      "move": "thunderwave",
+      "source": "BattleMoveAnims.thunderwave",
+      "moveSourceLine": 2120,
+      "sequence": "thunder-wave",
+      "durationMs": 950,
+      "timing": "User electroballs expand source1\u21928 at0\u2013600/200\u2013800ms; target1\u21924 at500\u2013800ms. Each100ms fade. Failed/immune native target omits target ring, retaining user attempt.",
+      "helperSourceLine": 2120
+    },
+    {
+      "move": "electroball",
+      "source": "BattleMoveAnims.electroball",
+      "moveSourceLine": 20034,
+      "sequence": "electro-ball",
+      "durationMs": 1050,
+      "timing": "One linear electroball travels0\u2013500ms,32px base, opacity.3\u2192.6;200ms triple-scale explode on hit. Target recoil at500\u2013700ms (source behind5\u2192canvas2px), return700\u20131000ms.",
+      "helperSourceLine": 20034
+    },
+    {
+      "move": "harden",
+      "source": "BattleOtherAnims.selfstatus",
+      "moveSourceLine": 2858,
+      "sequence": "self-status",
+      "durationMs": 650,
+      "timing": "Reuse two contracting self wisps 0\u2013300 / 200\u2013500ms.",
+      "helperSourceLine": 3989
+    },
+    {
+      "move": "mudslap",
+      "source": "BattleMoveAnims.mudshot",
+      "moveSourceLine": 38544,
+      "sequence": "mud-shot",
+      "durationMs": 900,
+      "timing": "Three decelerating mudwisps at0/75/150ms; source default500ms travel followed by200ms explode. Existing Hydroshot geometry is identical except source particle; finite32px base adaptation.",
+      "helperSourceLine": 22398
+    },
+    {
+      "move": "disable",
+      "source": "BattleMoveAnims.meanlook",
+      "moveSourceLine": 38518,
+      "sequence": "stare",
+      "durationMs": 950,
+      "timing": "Reuse existing Mean Look stare opening and background pulses. The attempted presentation never decides Disable success/duration.",
+      "helperSourceLine": 15240
+    },
+    {
+      "move": "spark",
+      "source": "BattleMoveAnims.spark",
+      "moveSourceLine": 10473,
+      "sequence": "spark",
+      "durationMs": 1000,
+      "timing": "Existing contactattack actor track plus target electroball at450\u2013800ms, source0\u21923 scale, y0\u2192-40 mapped to canvas0\u219216px, opacity1\u21920. Source contact recoil450\u2013850ms. No hitmarker.",
+      "helperSourceLine": 10473
+    },
+    {
+      "move": "smog",
+      "source": "BattleMoveAnims.smog",
+      "moveSourceLine": 13652,
+      "sequence": "smog",
+      "durationMs": 1150,
+      "timing": "Three decelerating purplewisps0/100/200\u2192400/500/600ms, each200ms explode. Three target wisps400/500/600\u2192800/900/1000ms, then100ms fade, decelerating outward paths [12\u219220,-12\u2192-20,6\u219210] canvas x; y[-12,-12,-8].",
+      "helperSourceLine": 13652
+    },
+    {
+      "move": "clearsmog",
+      "source": "BattleMoveAnims.clearsmog",
+      "moveSourceLine": 13744,
+      "sequence": "clear-smog",
+      "durationMs": 1150,
+      "timing": "Three travelling white wisps match Smog timing, but target cloud paths are LINEAR and narrower [12\u219216,-12\u2192-16,6\u21928], all y-8; no guessed stat-reset result. Failed targets omit cloud blooms.",
+      "helperSourceLine": 13744
+    },
+    {
+      "move": "babydolleyes",
+      "source": "BattleOtherAnims.dance",
+      "moveSourceLine": 746,
+      "sequence": "dance",
+      "durationMs": 600,
+      "timing": "Reuse explicit finite dance adaptation, no invented eye sprite.",
+      "helperSourceLine": 4314
+    },
+    {
+      "move": "charge",
+      "source": "BattleOtherAnims.lightstatus",
+      "moveSourceLine": 3914,
+      "sequence": "light-status",
+      "durationMs": 650,
+      "timing": "One electroball contracts source scale2\u21920 over600ms, opacity.1\u2192.5. Charge is a self-status move, not Dig preparation or a held multi-turn pose.",
+      "helperSourceLine": 4017
+    },
+    {
+      "move": "thunderpunch",
+      "source": "BattleMoveAnims.thunderpunch",
+      "moveSourceLine": 10133,
+      "sequence": "thunder-punch",
+      "durationMs": 1000,
+      "timing": "Actor ballistic2Under0\u2013400ms to target.leftof20,50ms contact,500ms ballistic2 return. Target recoil425\u2013475ms and300ms return. Electroball400\u2013700, lightning500\u2013800, fist400\u2013800ms; source leftof-20 becomes directional8px. Display lightning41\u00d7229 source descriptor despite82\u00d7229 image bytes, normalized by.32; no edit to source pixels.",
+      "helperSourceLine": 10133
+    },
+    {
+      "move": "lowkick",
+      "source": "BattleMoveAnims.lowkick",
+      "moveSourceLine": 5951,
+      "sequence": "low-kick",
+      "durationMs": 1000,
+      "timing": "Same source low approach/contact/return as Thunder Punch; target recoil425\u2013475ms6px,300ms return. Foot400\u2013650ms at target.y-40\u2192canvas+16px, sweeps source x-50\u2192canvas-20px; source scale1\u21921.7 and native50\u00d775 aspect.",
+      "helperSourceLine": 5951
+    },
+    {
+      "move": "acidspray",
+      "source": "BattleMoveAnims.sludge",
+      "moveSourceLine": 38492,
+      "sequence": "acid",
+      "durationMs": 850,
+      "timing": "Reuse existing Acid/Sludge three ballistic purplewisps at0/100/200ms. No status decision.",
+      "helperSourceLine": 17020
+    },
+    {
+      "move": "meditate",
+      "source": "BattleOtherAnims.selfstatus",
+      "moveSourceLine": 3452,
+      "sequence": "self-status",
+      "durationMs": 650,
+      "timing": "Same explicit selfstatus source helper as Harden; does not decide boosts.",
+      "helperSourceLine": 3989
+    },
+    {
+      "move": "doubleslap",
+      "source": "BattleMoveAnims.wakeupslap",
+      "moveSourceLine": 38456,
+      "sequence": "wake-up-slap",
+      "durationMs": 1000,
+      "timing": "Use FINAL table override at38456, not the earlier superseded doubleslap body at7887. Contactattack plus rightchop400\u2013512.5ms (width.6\u21920) then leftchop512.5\u2013625ms (width0\u2192.6). Original source100ms fade is invisible after width/alpha reaches0. This finite source gesture does not invent native hit count.",
+      "helperSourceLine": 6978
+    },
+    {
+      "move": "encore",
+      "source": "BattleMoveAnims.encore",
+      "moveSourceLine": 621,
+      "sequence": "encore",
+      "durationMs": 450,
+      "timing": "No particles: user x-10 at100ms,+10 at300ms,0 at400ms; canvas\u00b14px. No repeated attack is invented; native future move facts alone can repeat.",
+      "helperSourceLine": 621
+    },
+    {
+      "move": "confusion",
+      "source": "BattleMoveAnims.psychic",
+      "moveSourceLine": 38511,
+      "sequence": "psychic",
+      "durationMs": 950,
+      "timing": "Explicit final alias. Target scales1\u21921.2\u21921\u21921.4\u21921 at100/200/350/500ms, only on native hit. Two source backgroundEffect washes #AA44BB/#AA44FF start0/400ms,250ms fade-in to.6 plus250ms fade-out; effect ends900ms. No invented user motion or psychic projectile.",
+      "helperSourceLine": 15217
+    },
+    {
+      "move": "thundershock",
+      "source": "BattleMoveAnims.electroball",
+      "moveSourceLine": 38396,
+      "sequence": "electro-ball",
+      "durationMs": 1050,
+      "timing": "Explicit final alias to Electro Ball, including its single projectile and recoil; not a generic lightning substitute.",
+      "helperSourceLine": 20034
+    },
+    {
+      "move": "uproar",
+      "source": "BattleMoveAnims.hypervoice",
+      "moveSourceLine": 38484,
+      "sequence": "hyper-voice",
+      "durationMs": 850,
+      "timing": "Three user-origin iceball rings0\u2013400/150\u2013600/300\u2013800ms, scale0\u21927, opacity.5\u21920. Source behind(-50) flattened to20px toward opponent. One set per observed move, even if native targetless/spread; actor facing supplies direction without inventing a target; does not decide target or forced future turns.",
+      "helperSourceLine": 14732
+    },
+    {
+      "move": "confuseray",
+      "source": "BattleMoveAnims.confuseray",
+      "moveSourceLine": 17476,
+      "sequence": "confuse-ray",
+      "durationMs": 1150,
+      "timing": "Preserve two identical leading electroball motes0\u2013500ms with100ms fade on hit, one on source miss branch. Destination leftof40,y+15\u2192canvas directional-16,-6. Swing crossing500\u2013700ms (100ms fade), final swing700\u2013900ms to leftof10,y-15 with200ms explode; failed native target omits circling.",
+      "helperSourceLine": 17476
+    }
+  ],
+  "assets": [
+    {
+      "name": "electroball",
+      "path": "play.pokemonshowdown.com/fx/electroball.png",
+      "gitBlob": "8a901165727e6f97902c09737a90cf7d4adbf79c",
+      "sha256": "860acbe504d59f4fa7987cc926761518cd1ad77430ad12685a7f1f41d7cd12a9",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "wisp",
+      "path": "play.pokemonshowdown.com/fx/wisp.png",
+      "gitBlob": "e8d1be240b55103fd945de736b75625fd677619f",
+      "sha256": "5418f62c9134de754fa2dcda890486ea7d14b7d0c3f2fedb895587a23c1ff42c",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "iceball",
+      "path": "play.pokemonshowdown.com/fx/iceball.png",
+      "gitBlob": "9dd66043d7725672a5db89f628cb37cd1a2a169e",
+      "sha256": "6b66ab6fc33fbd06ad16afb77c23e7cda7ebb41a5075a0903143f4f9279a29d8",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "mudwisp",
+      "path": "play.pokemonshowdown.com/fx/mudwisp.png",
+      "gitBlob": "ef1d4a23ae1f059c079e1952e3c2d643225babcd",
+      "sha256": "1fd09f0213c7bbd3133ef6f989ecd41a7c9269fa86c38b3676278f151ecf1538",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "purplewisp",
+      "path": "play.pokemonshowdown.com/fx/purplewisp.png",
+      "gitBlob": "89abd8748f4243a0fec6fa61eb4e933bf70fafda",
+      "sha256": "eeff3b5c5fa35796e272f94aa066355a5c57bcd639131dd2b3dad6e671722a90",
+      "dimensions": [
+        100,
+        100
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "stare",
+      "path": "play.pokemonshowdown.com/fx/stare.png",
+      "gitBlob": "476b1270afcf7237b56fee08fed845022b8295b6",
+      "sha256": "1e5824f30205d4c89bb8907fd04647335ba441c518d2e2c4b4a5564f008edb99",
+      "dimensions": [
+        100,
+        35
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "leftchop",
+      "path": "play.pokemonshowdown.com/fx/leftchop.png",
+      "gitBlob": "b4110b32f955b5d29bd231d0b45da5d85daf52c5",
+      "sha256": "b1cd8c5dea9c977b2de61cf8aa25763ed06e5555c9a860dba5eaf0e64496458a",
+      "dimensions": [
+        100,
+        130
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "rightchop",
+      "path": "play.pokemonshowdown.com/fx/rightchop.png",
+      "gitBlob": "0fac44436042a36a34299d81dcccb17d4c0aedd9",
+      "sha256": "cce9fd8c4debf3f4bab2c9c4f498264eebbd4dc6cb105bcf5af21098ae24abdc",
+      "dimensions": [
+        100,
+        130
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "foot",
+      "path": "play.pokemonshowdown.com/fx/foot.png",
+      "gitBlob": "bd6ca909c5b3fbaa8e5df649dab467fa57b71bfc",
+      "sha256": "478e0c97418137fa9290d468cd990bbd724214e88d83ec3df681662bf114667e",
+      "dimensions": [
+        50,
+        75
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "fist",
+      "path": "play.pokemonshowdown.com/fx/fist.png",
+      "gitBlob": "b9fff2e6063140c8acffa44761f6587879b2d294",
+      "sha256": "6f4d45f65e3ad9c3667a79b3bd9f5b2af837647de4e1479386886c88c150050a",
+      "dimensions": [
+        55,
+        49
+      ],
+      "license": "CC0-1.0",
+      "new": false
+    },
+    {
+      "name": "lightning",
+      "path": "play.pokemonshowdown.com/fx/lightning.png",
+      "gitBlob": "268efa45d072e415a8412f0a0c34b06566683494",
+      "sha256": "77593a8096a906698719ee5003d39ba6cfb39133952ffebeafcd4b8059adad50",
+      "dimensions": [
+        82,
+        229
+      ],
+      "license": "CC-BY-SA-3.0",
+      "new": true,
+      "credit": "Clint Bellanger (pinned file license block); SailorCosmos (pinned BattleEffects.lightning entry)",
+      "title": "Lightning Shock Spell / Pok\u00e9mon Showdown lightning effect",
+      "originalWork": "https://opengameart.org/content/lightning-shock-spell",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "None: identical pinned PNG bytes. Canvas scaling follows the pinned41\u00d7229 display descriptor, not a new image file. The present-day original-work page lists CC-BY3.0; this distribution conservatively retains the pinned Showdown CC-BY-SA3.0 option."
+    }
+  ],
+  "limits": [
+    "No browser/deployment/audio/physical-device acceptance in this lane.",
+    "Native Double Slap hit count and Uproar/Encore/Disable durations remain engine facts; this work does not invent repeated commands or future turn animations.",
+    "Protect impact suppression requires root-owned adapter projection of exact native -activate facts (provided separately by bfc3717).",
+    "Existing original FireRed rock tracks and asset provenance unchanged; no GPL donor rocks."
+  ]
+}

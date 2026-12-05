@@ -1,0 +1,131 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87"
+    },
+    {
+      "path": "play.pokemonshowdown.com/style/battle.css",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/style/battle.css",
+      "sha256": "423023b756fb4bc3b5c5d091411cbb1307f325643c48127e32c8af621b2a6dc9",
+      "gitBlob": "cda1373e7ef81dc2b7994b9e97e52efce489d437"
+    }
+  ],
+  "assets": [
+    {
+      "name": "flareball.png",
+      "gitBlob": "0ecb061b959fe6206694a4ad2b915a04faf9f104",
+      "sha256": "bb713056ebb2d6d9eee563d5d8a3ec7a33617c58f06a92a89efc19a86c192a06",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/flareball.png"
+    },
+    {
+      "name": "fireball.png",
+      "gitBlob": "6c393d6b15fcdc317aaa9f135340f098779c60c3",
+      "sha256": "6eb03a7bb5da44d3b8db50302593af47c0e2eda500b93ea9af4d009a4f7b6d73",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/fireball.png"
+    },
+    {
+      "name": "energyball.png",
+      "gitBlob": "f0886e2b46e554b8fa7a947b97d2662e149eeb9c",
+      "sha256": "3e69c9ef298a14a124242ae56ac4f54351b62e05269dcbc096df676c45744156",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/energyball.png"
+    },
+    {
+      "name": "electroball.png",
+      "gitBlob": "8a901165727e6f97902c09737a90cf7d4adbf79c",
+      "sha256": "860acbe504d59f4fa7987cc926761518cd1ad77430ad12685a7f1f41d7cd12a9",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/electroball.png"
+    },
+    {
+      "name": "shell.png",
+      "gitBlob": "bbeeeda9119047a05aa9fe01ca851e0d79d46044",
+      "sha256": "69cf5ebc38af7365f5246e14250628d51db2afcc0cbd0ab34d08d065ebcd56be",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/shell.png"
+    },
+    {
+      "name": "impact.png",
+      "gitBlob": "7b38758c58a1c7d14968ef9ad9a045bfd9fd4b1e",
+      "sha256": "efb5d795733d223456e023c21e5eab866bcf2ec417bf3903c10d30893e1ba3f8",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/impact.png"
+    },
+    {
+      "name": "waterwisp.png",
+      "gitBlob": "3f15e7d5952523e2639311e9344addd40157f1b1",
+      "sha256": "264d200ffb493324c3b49b0e3802fc74c2c596a75d7ed5d8512da1dc68fd5ee7",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/waterwisp.png"
+    }
+  ],
+  "scope": "Exact generated initialPokemonMoves for species2,5,8,394 at36; existing loadouts unchanged.",
+  "mappings": [
+    {
+      "move": "doubleedge",
+      "source": "explicit gigaimpact alias line38429",
+      "sequence": "heavy-charge",
+      "durationMs": 1000
+    },
+    {
+      "move": "brine",
+      "source": "hydroshot alias lines21926\u201321928",
+      "sequence": "hydroshot",
+      "durationMs": 850
+    },
+    {
+      "move": "synthesis",
+      "source": "recover alias line38572; recover lines4482\u20134484; chargestatus helper lines4033\u20134120",
+      "sequence": "charge-status",
+      "durationMs": 600,
+      "adaptation": "Five electroball tracks with starts0/100/100/100/200 and ends300/300/400/400/500,100ms fade. x/y projection0.2,32px image basis."
+    },
+    {
+      "move": "worryseed",
+      "source": "lines24852\u201324871",
+      "sequence": "worry-seed",
+      "durationMs": 600,
+      "adaptation": "400ms pinned ballistic helper, scale.1\u2192.4 alpha0\u21921,200ms triple-size burst; failed native target skips landing burst."
+    },
+    {
+      "move": "flameburst",
+      "source": "shelltrap alias line38361, lines11229\u201311306",
+      "sequence": "flame-burst",
+      "durationMs": 850,
+      "adaptation": "Eight600ms decelerating flareball tracks; x\u00d7.2,z\u00d7.1; center300ms linear fireball+200ms explode;600ms black wash with250ms in/out;280ms defender recoil. Flattened initial5depth offset omitted; no invented splash damage or target."
+    },
+    {
+      "move": "shellsmash",
+      "source": "lines3224\u20133294",
+      "sequence": "shell-smash",
+      "durationMs": 1125,
+      "adaptation": "Shell400ms contraction+200ms explode; three native impact tracks;400ms sprite contraction/fade,75ms hold,75ms recovery/left then five100ms alternations and75ms settle. Original100\u00d791.5shell and127\u00d7119impact aspects retained."
+    },
+    {
+      "move": "skullbash",
+      "source": "lines4902\u20134910",
+      "sequence": "contact",
+      "durationMs": 1000,
+      "adaptation": "Separate300ms opacity1\u2192.8 prepare track only for native move[still], unless native -anim immediate strike exists. No impact or target travel on prepare. No new saved state or charge mechanics."
+    }
+  ],
+  "narration": {
+    "package": "@pkmn/sim@0.10.11",
+    "path": "build/esm/data/text/moves.mjs",
+    "sha256": "e73c22b49b7a0fae9ded1f89a78c0a1181fa1a8b9ae466b2b165a0a9aec8d6f9",
+    "key": "skullbash.prepare",
+    "text": "[POKEMON] tucked in its head!",
+    "fact": "Only raw native -prepare Skull Bash speaks this caption."
+  },
+  "limits": [
+    "Explicit donor aliases are not unique invented per-ID effects.",
+    "Native damage, healing, boost, ability and weather remain authoritative.",
+    "Offline render fixtures are not actual battle/browser/device/audio acceptance."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/pret/pokefirered",
+  "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "sources": [
+    {
+      "path": "graphics/interface/ball/poke.png",
+      "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/interface/ball/poke.png",
+      "sha256": "7e8e78babd958f24d282a647f0ea9dfe41b20b6cd49800c7a7b2cffa8bd01450"
+    },
+    {
+      "path": "graphics/interface/ball_open.png",
+      "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/interface/ball_open.png",
+      "sha256": "b987127a398492a7a19bcda5b11dcd26c7cb89086cfce4fdadefd1f7cd511cd0"
+    },
+    {
+      "path": "graphics/battle_anims/sprites/particles.png",
+      "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/battle_anims/sprites/particles.png",
+      "sha256": "5a9aa7143de93fd5a55bc6efeb47afee3707e4b4b1052cc81693429433bf2427"
+    },
+    {
+      "path": "graphics/battle_anims/sprites/circle_impact.png",
+      "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/battle_anims/sprites/circle_impact.png",
+      "sha256": "be74aa90719571aeec45d1ca6bbbcda44f2277c8739d470b1d05075664f5dc57"
+    }
+  ],
+  "method": "Native indexed pixels; palette index 0 transparent. LoadBallGfx frame-2 overlay; regular-ball and success-star particles use CircleImpact palette exactly as gBallParticlePalettes specifies. No recoloring.",
+  "adaptation": "Native 16px ball in HGSS 256\u00d7160 arena, local source-led phase timing; not a frame-exact port. Reduced motion removes translation/rocking/particles.",
+  "outputs": {
+    "particles.png": "31a2c5e89d2aed324bb67f2a92f003d6e44c2e31ac229a2265b16aa0cb3d1dbf",
+    "poke-ball.png": "e05acc1bd78528f3eb8576cb69bd5e9080b8eeecfe96ddb4d4eebe16b910c69e"
+  }
+}

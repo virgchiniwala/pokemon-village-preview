@@ -1,0 +1,159 @@
+{
+  "repository": "pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "transferCommit": "2548b478b533084186703b6800228f8a26c6b6cb",
+  "archiveSha256": {
+    "files--a--0--0--7": "ad5e72e1124bc8c8ec267064f42287223c1b6d309055f5634774a8c8e4a925f4",
+    "files--a--0--0--8": "d8ebf4d2963737ed3c8bd69823eb791429216785fad627a7d23dac624d640fdb"
+  },
+  "files": [
+    {
+      "file": "bg-general.png",
+      "original": "backgrounds/hgss-bg-general-time0-source-region.png",
+      "sha256": "05621d01f325e9ad6b8f258fe204a83b18f263ca4fc89808475b9c94fe605233",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-ocean.png",
+      "original": "backgrounds/hgss-bg-ocean-time0-source-region.png",
+      "sha256": "bbe05b406ace5e3dbd489f184ba024a29e03b4f694f283e535609757da96fe0b",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-building-1.png",
+      "original": "backgrounds/hgss-bg-building-1-time0-source-region.png",
+      "sha256": "63215d5c5ad42397112b691e3b54bdb98f8cab72a0e17129d0a756e234e199d2",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "plain-near.png",
+      "original": "discs/hgss-disc-plain-near-time0.png",
+      "sha256": "79dbbb3c21de2ebfbb3d42792944d452b4cd1a5503ce2981da7fd20113aa2c2d",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "plain-far.png",
+      "original": "discs/hgss-disc-plain-far-time0.png",
+      "sha256": "c1439a5c12b92b792dbeec42696c71f597a717c6638a1834dbcd761cffb82d5f",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "sand-near.png",
+      "original": "discs/hgss-disc-sand-near-time0.png",
+      "sha256": "ec3d1d5d8960c931ecc1db81224b037f2fedc26b7dcbc66f9602b99b756296bf",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "sand-far.png",
+      "original": "discs/hgss-disc-sand-far-time0.png",
+      "sha256": "73eb1cd9345963b997dfae1cb45f793d20a0c1fc102863205f89168f4d21fb46",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "grass-near.png",
+      "original": "discs/hgss-disc-grass-near-time0.png",
+      "sha256": "d20ee1b54849e0a731c8cc8ee41f3c6f0d62d67c44b94a7cef1be07b61ea1569",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "grass-far.png",
+      "original": "discs/hgss-disc-grass-far-time0.png",
+      "sha256": "5692e73bf4065ab507f992207119b4df7aa1f029af00189574abb969638d018b",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "water-near.png",
+      "original": "discs/hgss-disc-water-near-time0.png",
+      "sha256": "b4820a5b8c441b9926dcc9bed8a7a4f2fcbc3dd46fdc62c31ed9a52a434d7767",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "water-far.png",
+      "original": "discs/hgss-disc-water-far-time0.png",
+      "sha256": "6eff09064935f4047cb66dbd6c9acc75c2e6ef4505c56c9809b1ac9343203886",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "building-near.png",
+      "original": "discs/hgss-disc-building-near-time0.png",
+      "sha256": "cb8fcac7f4f3125873a3955ae0042b59e78a79e43f293ba949e2754ba0879118",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "building-far.png",
+      "original": "discs/hgss-disc-building-far-time0.png",
+      "sha256": "9c4df1e533594f98bd2298284aeafa135594d67ff5bcd35e2309229076b8c148",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-forest.png",
+      "original": "backgrounds/hgss-bg-forest-time0-source-region.png",
+      "sha256": "c7f7f185d4393defde0291463f5353760d9a32e5b3cb40f81c7b8b4e78d1ab56",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-mountain.png",
+      "original": "backgrounds/hgss-bg-mountain-time0-source-region.png",
+      "sha256": "5b7e5f17c9c5d3885cf1c7db4a57d06f90c2b98a5e7eb4871bef13f69f6f4df6",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-cave-1.png",
+      "original": "backgrounds/hgss-bg-cave-1-time0-source-region.png",
+      "sha256": "0033a7a0e70557d05998549b94820dd1550be64890f1c9f0987d17f41dbf3f1a",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    },
+    {
+      "file": "mountain-near.png",
+      "original": "discs/hgss-disc-mountain-near-time0.png",
+      "sha256": "0759aa604dca1389ff1c6b677c3d075e3aec4fba097effe96a9f0220e26291e4",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "mountain-far.png",
+      "original": "discs/hgss-disc-mountain-far-time0.png",
+      "sha256": "313bd6e61d2ab24c1b562a56b22bb6651092ecbd05b34ec8c5f6569134f72f78",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "cave-near.png",
+      "original": "discs/hgss-disc-cave-near-time0.png",
+      "sha256": "22899d3f5d6980a6e4df858480e744f3e6fd322902ed8708b0cf221e5c5a248b",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "cave-far.png",
+      "original": "discs/hgss-disc-cave-far-time0.png",
+      "sha256": "9dd67d14122e492d349010239174c2fd689cae190f035f8adce3023b0e609f20",
+      "terrainArchive": "files/a/0/0/8",
+      "timeBucket": 0
+    },
+    {
+      "file": "bg-city.png",
+      "original": "backgrounds/hgss-bg-city-time0-source-region.png",
+      "sha256": "5afabf19456d013f840dd1a1271b9f1997a7debee9f5e26f81cfe98d34e40e6c",
+      "backgroundArchive": "files/a/0/0/7",
+      "timeBucket": 0
+    }
+  ],
+  "originalBytesUnchanged": true
+}

@@ -1,0 +1,47 @@
+{
+  "sourceRepository": "https://github.com/smogon/pokemon-showdown-client",
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "sources": [
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations-moves.ts",
+      "sha256": "f35d025fbbe843336fdcb8f38c33d937a3d6ec66ca2d1a8a35515a80ca0e82ad",
+      "gitBlob": "1c13614f1604fc4044a0e8b75b8f78202d321279",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "play.pokemonshowdown.com/src/battle-animations.ts",
+      "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown-client/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/src/battle-animations.ts",
+      "sha256": "e34730e121bbaee265874c892602252551da0f2e2f20b1bb549861befe08b315",
+      "gitBlob": "ea27480a376b060ba7c782c784edd01b77234a87",
+      "license": "MIT; FX declaration CC0 except named exclusions"
+    }
+  ],
+  "scope": "Only missing exact G04 NPC move: Haze in Murkrow198 warmup27 and leader30; six exact cp08a-source.json loadouts audited. Preferred but unselected Roar is excluded.",
+  "mappings": [
+    {
+      "move": "haze",
+      "sequence": "haze",
+      "moveSourceLines": [
+        4998,
+        5074
+      ],
+      "durationMs": 1250,
+      "timing": "Four diagonal and four cardinal blackwisp paths each duplicated (16 draws). Source x/z diagonal\u00b1120/\u00b168 and cardinal\u00b1113/\u00b197; 0\u2013800ms scale.5\u21921 and linear alpha1\u21920, decelerating position/size; appended100ms fade is already transparent. Separate black wash alpha.3,250ms in, held to1000ms,250ms out.",
+      "adaptation": "Existing flattened field projection x\u00d7.2,z\u00d7.1;100px FX basis\u00d7.32. Actor-origin cast does not invent a hit, stat reset, damage or target. Failed native move retains only its source cast; reduced motion suppresses it. Background follows existing finite canvas wash adaptation, not donor DOM layering or historical HGSS timing."
+    }
+  ],
+  "assets": [
+    {
+      "name": "blackwisp",
+      "gitBlob": "0a485ff070a72624a1db9d05d7c753e88d366e13",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/blackwisp.png",
+      "sha256": "67386ed656053c716951ee9e0fc74d62b1bac650b4f25d7adcc055459ddef94e"
+    }
+  ],
+  "limits": [
+    "All exact G04 NPC IDs mapped; no all-roster claim.",
+    "Native mechanics, audio and loadouts unchanged.",
+    "Offline native canvas replay is not browser/device evidence or user acceptance."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "sourceCommit": "f49fca99f83d7b61495c45274092de0dfe7de071",
+  "license": "Upstream FX CC0 declaration; see SOURCES.md",
+  "assets": [
+    {
+      "name": "mudwisp",
+      "gitBlob": "ef1d4a23ae1f059c079e1952e3c2d643225babcd",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/mudwisp.png",
+      "sha256": "1fd09f0213c7bbd3133ef6f989ecd41a7c9269fa86c38b3676278f151ecf1538"
+    },
+    {
+      "name": "leftslash",
+      "gitBlob": "e1d28fb8ef36ec0700d1130795947983828ed8e5",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leftslash.png",
+      "sha256": "3b62427f76c08bd782d4c00da5814683d5b2192fab6895701f336296ba0873a4"
+    },
+    {
+      "name": "rightchop",
+      "gitBlob": "0fac44436042a36a34299d81dcccb17d4c0aedd9",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/rightchop.png",
+      "sha256": "cce9fd8c4debf3f4bab2c9c4f498264eebbd4dc6cb105bcf5af21098ae24abdc"
+    },
+    {
+      "name": "leftchop",
+      "gitBlob": "b4110b32f955b5d29bd231d0b45da5d85daf52c5",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leftchop.png",
+      "sha256": "b1cd8c5dea9c977b2de61cf8aa25763ed06e5555c9a860dba5eaf0e64496458a"
+    },
+    {
+      "name": "leaf1",
+      "gitBlob": "3c5df489796bf8b3a94cf221957288b1d91d9ba1",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leaf1.png",
+      "sha256": "608a387738675f34f9228be3e4f5a10089360c18a43f7df2809975657f34f15e"
+    },
+    {
+      "name": "leaf2",
+      "gitBlob": "7ca2edb88594caa246f192e276679f9957e1e50a",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/leaf2.png",
+      "sha256": "82a732a9e732f20e53578c34f1fb1dc3a1e6214c0c2e36c4598a4ef7a0b20057"
+    },
+    {
+      "name": "impact",
+      "gitBlob": "7b38758c58a1c7d14968ef9ad9a045bfd9fd4b1e",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/impact.png",
+      "sha256": "efb5d795733d223456e023c21e5eab866bcf2ec417bf3903c10d30893e1ba3f8"
+    },
+    {
+      "name": "angry",
+      "gitBlob": "f175351e140ac9e2e548b88f080d81697aa77e64",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/angry.png",
+      "sha256": "5ea8b4f3f01f9461870d545c4c34f3fd8e448daa53d7ec9994a5d22ade6afc3d"
+    },
+    {
+      "name": "stare",
+      "gitBlob": "476b1270afcf7237b56fee08fed845022b8295b6",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/stare.png",
+      "sha256": "1e5824f30205d4c89bb8907fd04647335ba441c518d2e2c4b4a5564f008edb99"
+    },
+    {
+      "name": "foot",
+      "gitBlob": "bd6ca909c5b3fbaa8e5df649dab467fa57b71bfc",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/foot.png",
+      "sha256": "478e0c97418137fa9290d468cd990bbd724214e88d83ec3df681662bf114667e"
+    },
+    {
+      "name": "fist",
+      "gitBlob": "b9fff2e6063140c8acffa44761f6587879b2d294",
+      "source": "https://github.com/smogon/pokemon-showdown-client/blob/f49fca99f83d7b61495c45274092de0dfe7de071/play.pokemonshowdown.com/fx/fist.png",
+      "sha256": "6f4d45f65e3ad9c3667a79b3bd9f5b2af837647de4e1479386886c88c150050a"
+    }
+  ]
+}
