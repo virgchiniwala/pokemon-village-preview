@@ -1,0 +1,135 @@
+{
+  "repository": "pret/pokefirered",
+  "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+  "method": "Original 24\u00d724 item palette indices; transparent index 0; source-bound Ice/Normal/Electric/Fire palettes. No recoloring, resampling or CSS replacement.",
+  "files": [
+    {
+      "file": "potion.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "f0c817595bbdfe2c8e92f2f40cf28bc9f83be0f38c2973fb2ece5b68eb0254d0",
+      "sourceRender": "potion-native.png"
+    },
+    {
+      "file": "poke-ball.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "bacbfdad4f6e1a0078371dd4e865a785a7044dfd8040a8e59e546016c2c2324e",
+      "sourceRender": "poke-ball-native.png"
+    },
+    {
+      "file": "tm14-blizzard.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "79bef384cd3b26d934b7d6b10b1e69139f1288accb9f6d67bcb25bd2353d2aba",
+      "sourceRender": "tm14-blizzard-native.png"
+    },
+    {
+      "file": "tm17-protect.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "176ab433bfae10b9c2e53ecf1f523c36dcf582e5eec4e366b049da4f7258895c",
+      "sourceRender": "tm17-protect-native.png"
+    },
+    {
+      "file": "tm25-thunder.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "3a2a26516619b196254957c6cac9cd783c73f5a5f88e4a3bac5ddabb4760650e",
+      "sourceRender": "tm25-thunder-native.png"
+    },
+    {
+      "file": "tm38-fire-blast.png",
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "2c372bd771e45cf2348e42f5f4f555b9ba90b8d5ad4bd2a4d247c81bfa136f9a",
+      "sourceRender": "tm38-fire-blast-native.png"
+    }
+  ],
+  "sources": [
+    {
+      "path": "graphics/items/icon_palettes/potion.pal",
+      "sha": "d1c83395c458b4e8e320f5a44a82c3dc099a7d2a",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/potion.pal",
+      "bytes": 178,
+      "sha256": "22a6d898c8f5324bf5536c27574e6db7352f8ffacc53792ab11546a90dfbd4dd"
+    },
+    {
+      "path": "graphics/items/icon_palettes/poke_ball.pal",
+      "sha": "89182c21093a853e085ce0dcc49f7e76a7dc1620",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/poke_ball.pal",
+      "bytes": 187,
+      "sha256": "d8d938676e0444334da099292969d8e347454cde528e84fd065ab7b073188a05"
+    },
+    {
+      "path": "graphics/items/icon_palettes/ice_tm_hm.pal",
+      "sha": "83192ed29bb4d51701736f52d9c51224f50cc593",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/ice_tm_hm.pal",
+      "bytes": 198,
+      "sha256": "f74f06ec10b6b56f189ab5c337e2d7fdf65629ea9028b948f117e853a879b018"
+    },
+    {
+      "path": "graphics/items/icon_palettes/normal_tm_hm.pal",
+      "sha": "a5bd9da1c79e9489f785b964c962ab50da39f247",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/normal_tm_hm.pal",
+      "bytes": 198,
+      "sha256": "6a18911b91817e9b86068c1e485420dd99751da04603f6241ee783339bed69d4"
+    },
+    {
+      "path": "graphics/items/icon_palettes/electric_tm_hm.pal",
+      "sha": "f4ce9febe3b0f976bd8f7adb1284b9abebf4e5c9",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/electric_tm_hm.pal",
+      "bytes": 193,
+      "sha256": "1f23275340a37d78164095a72a2e9628467992c27f29256369b7d3b4fc193d04"
+    },
+    {
+      "path": "graphics/items/icon_palettes/fire_tm_hm.pal",
+      "sha": "1f0ba5049d9c8d1d75666ea26fe23ff9d88b18ce",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icon_palettes/fire_tm_hm.pal",
+      "bytes": 194,
+      "sha256": "abf93622b18caf0ddd7fbf4d7dcc74ce3280d4a18e84fe99032d11afcf5a25cc"
+    },
+    {
+      "path": "graphics/items/icons/potion.png",
+      "sha": "c985ee5701682a37114ff0a85a51e7a5861c72cd",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icons/potion.png",
+      "bytes": 289,
+      "sha256": "dbea4bcb4accef436ce65e618807bf01c83e4f8d47e8424653561c4465bf80c5"
+    },
+    {
+      "path": "graphics/items/icons/poke_ball.png",
+      "sha": "fa039f9167981acc19a6c3e01b84c8233c79dbaa",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icons/poke_ball.png",
+      "bytes": 262,
+      "sha256": "d2676faca26163d59bab3580b4135735007fd45be26585610d3e0f12d967f0e8"
+    },
+    {
+      "path": "graphics/items/icons/tm_hm.png",
+      "sha": "c4e6d1df78a0498443ae3567ec7c9f3839e7713a",
+      "url": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/graphics/items/icons/tm_hm.png",
+      "bytes": 344,
+      "sha256": "ad43897b481aa49e13dd85f205fe5fe9496212e47266eb3e9359113ad03d77bf"
+    }
+  ],
+  "bindingTable": "https://github.com/pret/pokefirered/blob/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/src/data/item_icon_table.h",
+  "bindings": {
+    "potion.png": "potion.pal",
+    "poke-ball.png": "poke_ball.pal",
+    "tm14-blizzard.png": "ice_tm_hm.pal",
+    "tm17-protect.png": "normal_tm_hm.pal",
+    "tm25-thunder.png": "electric_tm_hm.pal",
+    "tm38-fire-blast.png": "fire_tm_hm.pal"
+  }
+}

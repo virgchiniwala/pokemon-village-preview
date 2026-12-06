@@ -18,15 +18,14 @@
   }
 
   :root {
-    --b2-bg: #11161f;
+    --b2-bg: #10151e;
     --b2-panel: #18202c;
     --b2-panel-2: #212c3c;
-    --b2-border: #3a495e;
-    --b2-hi: #7088a6;
+    --b2-border: #3a4a60;
     --b2-cyan: #38bdf8;
     --b2-gold: #fbbf24;
     --b2-ink: #f4f7fb;
-    --b2-muted: #94a6be;
+    --b2-muted: #93a6be;
     --font-game: 'PokemonPixel', 'SF Mono', ui-monospace, Menlo, monospace;
   }
 
@@ -62,6 +61,18 @@
   #curtain.dark { opacity: 1; }
   #curtain.flash { background: #ffffff; opacity: 0.94; transition: opacity 80ms ease; }
 
+  /* Gen 5 Carbon-Hex Texture */
+  .carbon-bg {
+    background-color: #121822;
+    background-image:
+      linear-gradient(135deg, rgba(255,255,255,0.03) 25%, transparent 25%),
+      linear-gradient(225deg, rgba(255,255,255,0.03) 25%, transparent 25%),
+      linear-gradient(45deg, rgba(255,255,255,0.03) 25%, transparent 25%),
+      linear-gradient(315deg, rgba(255,255,255,0.03) 25%, #121822 25%);
+    background-position: 8px 0, 8px 0, 0 0, 0 0;
+    background-size: 16px 16px;
+  }
+
   /* =========================================================
      OVERWORLD HUD (CLEAN GEN 5 / SCARLET-VIOLET STYLE)
      ========================================================= */
@@ -75,7 +86,7 @@
 
   #mode-chip {
     display: none; pointer-events: auto;
-    background: rgba(14, 20, 30, 0.84);
+    background: rgba(14, 20, 30, 0.86);
     border: 1.5px solid rgba(148, 163, 184, 0.45);
     border-left: 4px solid var(--b2-cyan);
     padding: 4px 10px; font-size: 14px; letter-spacing: 0.03em; color: #e2ecf8;
@@ -85,7 +96,6 @@
   #mode-chip.mode-ride { border-left-color: #f59e0b; color: #fde68a; }
   #mode-chip.mode-fly { border-left-color: #a855f7; color: #e9d5ff; }
 
-  /* Scarlet/Violet + B2W2 Sleek Area Banner */
   #area-banner {
     background: linear-gradient(90deg, rgba(12, 18, 28, 0.92) 0%, rgba(20, 30, 44, 0.84) 80%, rgba(20, 30, 44, 0) 100%);
     border-left: 4px solid var(--b2-cyan);
@@ -98,14 +108,13 @@
   #area-banner .sub { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--b2-cyan); }
   #area-banner .title { font-size: 19px; color: #ffffff; margin-top: 1px; text-shadow: 1px 1px 0 #000; }
 
-  /* Corner Town Map Radar */
   #minimap-btn {
     pointer-events: auto; cursor: pointer; padding: 3px;
-    background: rgba(14, 20, 30, 0.88); border: 2px solid #4a5e78;
+    background: rgba(14, 20, 30, 0.9); border: 2px solid #4a5e78;
     box-shadow: 0 5px 14px rgba(0, 0, 0, 0.46), inset 0 0 0 1px rgba(255,255,255,0.1);
     display: flex; flex-direction: column; align-items: center; gap: 2px;
   }
-  #minimap-canvas { width: 84px; height: 60px; display: block; background: #1c4b75; }
+  #minimap-canvas { width: 88px; height: 56px; display: block; image-rendering: pixelated; background: #194f82; }
   .minimap-cap { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #b8cae0; }
 
   /* Sleek B2W2 Translucent Dark-Glass Dialogue Box */
@@ -113,7 +122,7 @@
     position: absolute; left: 10px; right: 10px;
     bottom: max(154px, calc(env(safe-area-inset-bottom, 12px) + 142px));
     max-width: 540px; margin: 0 auto; z-index: 14;
-    background: linear-gradient(180deg, rgba(16, 22, 32, 0.92), rgba(10, 14, 22, 0.96));
+    background: linear-gradient(180deg, rgba(16, 22, 32, 0.93), rgba(10, 14, 22, 0.97));
     color: #ffffff;
     border: 2px solid #6e86a4; border-top: 3px solid var(--b2-cyan);
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255,255,255,0.14);
@@ -137,19 +146,17 @@
   }
   @keyframes bobCaret { 0% { transform: translateY(0); } 100% { transform: translateY(3px); } }
 
-  /* Save / Notification Toast */
   #toast {
     position: absolute; left: 50%; top: max(62px, env(safe-area-inset-top, 62px));
     transform: translate(-50%, -10px); opacity: 0; pointer-events: none; z-index: 25;
-    background: rgba(14, 20, 30, 0.95); color: #ffffff;
-    border: 2px solid var(--b2-cyan);
-    box-shadow: 0 8px 22px rgba(0,0,0,0.52);
+    background: rgba(14, 20, 30, 0.96); color: #ffffff;
+    border: 2px solid var(--b2-cyan); box-shadow: 0 8px 22px rgba(0,0,0,0.55);
     padding: 6px 14px; font-size: 16px; white-space: nowrap;
     transition: opacity 180ms ease, transform 180ms ease;
   }
   #toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-  /* Handheld Touch Controls (Minimal, Crisp, Zero iOS Selection) */
+  /* Handheld Touch Controls */
   .controls {
     position: absolute; left: 0; right: 0;
     bottom: max(12px, env(safe-area-inset-bottom, 12px));
@@ -217,50 +224,20 @@
   .act-btn svg { width: 22px; height: 22px; pointer-events: none; }
 
   /* =========================================================
-     BOUNDLESS BLACK 2 (GEN 5) + SCARLET/VIOLET MENUS
+     X-MENU PAUSE DRAWER (SLEEK RIGHT-SIDE OVERLAY)
      ========================================================= */
-  .b2-overlay {
+  #wheel-overlay {
     position: absolute; inset: 0; z-index: 16; display: none;
-    background: rgba(6, 10, 16, 0.68);
-    place-items: center;
+    background: rgba(6, 10, 16, 0.56);
+    justify-items: end; align-items: center;
     padding: max(12px, env(safe-area-inset-top, 12px)) 10px max(12px, env(safe-area-inset-bottom, 12px));
   }
-  .b2-overlay.open { display: grid; }
-
-  /* Gen 5 Carbon-Hex Texture Utility */
-  .carbon-bg {
-    background-color: #131923;
-    background-image:
-      linear-gradient(135deg, rgba(255,255,255,0.03) 25%, transparent 25%),
-      linear-gradient(225deg, rgba(255,255,255,0.03) 25%, transparent 25%),
-      linear-gradient(45deg, rgba(255,255,255,0.03) 25%, transparent 25%),
-      linear-gradient(315deg, rgba(255,255,255,0.03) 25%, #131923 25%);
-    background-position: 8px 0, 8px 0, 0 0, 0 0;
-    background-size: 16px 16px;
-  }
-
-  /* X-Menu Right-Side Rail (Gen 5 C-Gear / Scarlet-Violet style) */
-  #wheel-overlay { justify-items: end; align-items: center; padding-right: 10px; }
+  #wheel-overlay.open { display: grid; }
   .xmenu-shell {
-    width: min(306px, calc(100vw - 20px));
+    width: min(308px, calc(100vw - 20px));
     border: 2px solid #586f8c; border-left: 4px solid var(--b2-cyan);
-    box-shadow: 0 18px 46px rgba(0,0,0,0.68);
+    box-shadow: 0 18px 46px rgba(0,0,0,0.7);
     overflow: hidden;
-  }
-  .b2-header {
-    display: flex; align-items: center; justify-content: space-between;
-    background: linear-gradient(180deg, #253346, #182230);
-    border-bottom: 2px solid #3c506a;
-    padding: 8px 12px;
-  }
-  .b2-header-title {
-    font-size: 18px; letter-spacing: 0.06em; text-transform: uppercase;
-    color: #ffffff; text-shadow: 1px 1px 0 #000;
-  }
-  .b2-close {
-    background: linear-gradient(180deg, #dc434e, #a52430); color: #fff;
-    border: 2px solid #f59fa6; padding: 2px 10px; font-size: 14px; cursor: pointer;
-    text-shadow: 1px 1px 0 rgba(0,0,0,0.5);
   }
   .xmenu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; padding: 10px; }
   .x-tile {
@@ -286,7 +263,6 @@
   .x-icon.save { background: linear-gradient(180deg, #0ea5e9, #0369a1); }
   .x-label { font-size: 16px; line-height: 1.05; text-shadow: 1px 1px 0 #000; }
   .x-label small { display: block; font-size: 12px; color: var(--b2-muted); margin-top: 2px; text-shadow: none; }
-
   .xmenu-bar { display: flex; gap: 5px; padding: 0 10px 9px; }
   .b2-pill {
     flex: 1; background: #1c2534; color: #cbd8ea; border: 1.5px solid #3c4f68;
@@ -294,25 +270,68 @@
   }
   .b2-pill.active { background: #0c4a6e; border-color: var(--b2-cyan); color: #ffffff; }
 
-  /* Gen 5 Window Shell (Party / Summary / Bag / Town Map) */
-  .b2-window {
-    width: min(470px, 100%); max-height: 92dvh;
+  /* =========================================================
+     FULL-SCREEN GEN 5 / SCARLET-VIOLET GAME SUBMENUS
+     (Party, Summary, Bag, Town Map — TRUE FULL-SCREEN!)
+     ========================================================= */
+  .game-screen {
+    position: absolute; inset: 0; z-index: 18; display: none;
+    flex-direction: column;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .game-screen.open { display: flex; }
+
+  .screen-inner {
+    flex: 1; min-height: 0; width: 100%; max-width: 720px; margin: 0 auto;
     display: flex; flex-direction: column; overflow: hidden;
-    border: 2px solid #5c7492; box-shadow: 0 20px 50px rgba(0,0,0,0.72);
   }
 
-  /* Gen 5 Dark Metallic Party Screen */
-  .b2-party-body { flex: 1; overflow-y: auto; padding: 10px; }
-  .b2-party-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .b2-header {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: linear-gradient(180deg, #243246, #16202e);
+    border-bottom: 3px solid var(--screen-accent, var(--b2-cyan));
+    padding: 10px 14px; flex: none;
+  }
+  .b2-header-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .b2-header-title {
+    font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: #ffffff; text-shadow: 1px 1px 0 #000;
+  }
+  .b2-header-sub {
+    font-size: 13px; color: var(--b2-muted); white-space: nowrap;
+  }
+  .b2-header-right { display: flex; align-items: center; gap: 6px; }
+  .b2-close {
+    background: linear-gradient(180deg, #dc434e, #a52430); color: #fff;
+    border: 2px solid #f59fa6; padding: 3px 12px; font-size: 15px; cursor: pointer;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.5);
+  }
+  .b2-nav-btn {
+    background: #1e2c3e; color: #e2edf8; border: 2px solid #526987;
+    width: 34px; height: 30px; font-size: 16px; cursor: pointer;
+    display: grid; place-items: center;
+  }
+
+  /* --- FULL-SCREEN PARTY SCREEN --- */
+  #party-modal { --screen-accent: #22c55e; }
+  .b2-party-body {
+    flex: 1; min-height: 0; overflow-y: auto; padding: 14px 12px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .b2-party-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+  }
   .b2-slot {
-    position: relative; display: grid; grid-template-columns: 42px minmax(0, 1fr);
-    column-gap: 6px; row-gap: 2px; align-items: center;
-    padding: 7px 8px; text-align: left; cursor: pointer; color: #ffffff;
-    background: linear-gradient(180deg, #1b5a46, #113b2f);
-    border: 2px solid #358c6d; box-shadow: inset 0 1px 0 rgba(255,255,255,0.16);
+    position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 8px; row-gap: 3px; align-items: center;
+    padding: 10px 10px 9px; text-align: left; cursor: pointer; color: #ffffff;
+    background: linear-gradient(180deg, #1b5a46, #113a2e);
+    border: 2px solid #358c6d;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), 0 4px 10px rgba(0,0,0,0.38);
   }
   .b2-slot.lead {
-    background: linear-gradient(180deg, #194d78, #103252);
+    background: linear-gradient(180deg, #1a5482, #103454);
     border-color: #38bdf8;
   }
   .b2-slot.fainted {
@@ -321,19 +340,25 @@
   }
   .b2-slot.selected {
     border-color: #fde047;
-    box-shadow: inset 0 0 0 1.5px #fde047, 0 0 12px rgba(253, 224, 71, 0.32);
+    box-shadow: inset 0 0 0 2px #fde047, 0 0 16px rgba(253, 224, 71, 0.36);
   }
-  .b2-slot-icon {
-    grid-row: 1 / 3; width: 40px; height: 40px; image-rendering: pixelated;
-    filter: drop-shadow(0 2px 0 rgba(0,0,0,0.4));
+  .sprite-pedestal {
+    grid-row: 1 / 3; width: 46px; height: 46px; overflow: hidden;
+    display: grid; place-items: center;
+    background: radial-gradient(circle, rgba(255,255,255,0.14), rgba(0,0,0,0.22));
+    border: 1.5px solid rgba(255,255,255,0.22);
+  }
+  .sprite-frame {
+    width: 32px; height: 32px; background-repeat: no-repeat; background-position: 0 0;
+    image-rendering: pixelated; transform: scale(1.25);
   }
   .b2-slot-head {
-    display: flex; justify-content: space-between; gap: 4px; font-size: 15px;
+    display: flex; justify-content: space-between; align-items: baseline; gap: 4px; font-size: 14px;
     text-shadow: 1px 1px 0 #000;
   }
   .b2-slot-head span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .b2-slot-head span:last-child { color: var(--b2-gold); }
-  .b2-slot-tags { display: flex; gap: 3px; flex-wrap: wrap; }
+  .b2-slot-head span:last-child { color: var(--b2-gold); flex-shrink: 0; }
+  .b2-slot-tags { display: flex; gap: 3px; flex-wrap: wrap; min-height: 16px; }
   .tag-pill {
     font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase;
     padding: 0 5px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.22);
@@ -346,93 +371,159 @@
 
   .slot-hp-row { grid-column: 1 / -1; display: flex; align-items: center; gap: 5px; margin-top: 3px; }
   .slot-hp-tag { font-size: 11px; color: var(--b2-gold); }
-  .slot-hp-well { flex: 1; height: 7px; background: #0a1017; border: 1px solid #4d6078; overflow: hidden; }
+  .slot-hp-well { flex: 1; height: 8px; background: #0a1017; border: 1px solid #4d6078; overflow: hidden; }
   .slot-hp-fill { height: 100%; background: linear-gradient(180deg, #86efac, #22c55e 55%, #15803d); transition: width 300ms linear; }
   .slot-hp-fill.mid { background: linear-gradient(180deg, #fef08a, #eab308 55%, #a16207); }
   .slot-hp-fill.low { background: linear-gradient(180deg, #fca5a5, #ef4444 55%, #b91c1c); }
   .slot-hp-num { font-size: 13px; color: #e2edf8; }
+  .slot-exp-strip {
+    grid-column: 1 / -1; height: 3px; background: rgba(0,0,0,0.45); overflow: hidden; margin-top: 1px;
+  }
+  .slot-exp-strip > i { display: block; height: 100%; background: #38bdf8; }
 
   .b2-slot-empty {
-    min-height: 78px; border: 1.5px dashed #3a4c64; background: rgba(15, 22, 32, 0.55);
-    display: grid; place-items: center; color: #647994; font-size: 14px;
+    min-height: 98px; border: 1.5px dashed #3a4c64; background: rgba(15, 22, 32, 0.55);
+    display: grid; place-items: center; color: #647994; font-size: 15px;
   }
 
   .b2-footer {
-    background: #141b26; border-top: 2px solid #3c4f68;
-    padding: 8px 10px; display: flex; align-items: center; justify-content: space-between;
-    gap: 6px; flex-wrap: wrap;
+    background: #141c27; border-top: 2px solid #3c4f68;
+    padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; flex: none;
   }
-  .b2-footer-msg { font-size: 15px; color: #e2ecf8; flex: 1; min-width: 140px; }
-  .b2-ctx-actions { display: flex; gap: 5px; flex-wrap: wrap; }
+  .b2-footer-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .b2-footer-msg { font-size: 16px; color: #e2ecf8; }
+  .b2-ctx-actions { display: flex; gap: 6px; flex-wrap: wrap; }
   .b2-act {
+    flex: 1; min-width: 78px;
     background: linear-gradient(180deg, #2b3a4f, #1d2736); color: #f4f7fb;
-    border: 1.5px solid #59708e; padding: 5px 10px; font-size: 14px; cursor: pointer;
+    border: 2px solid #59708e; padding: 8px 10px; font-size: 15px; cursor: pointer;
+    text-align: center;
   }
   .b2-act.primary { background: linear-gradient(180deg, #0284c7, #0369a1); border-color: #7dd3fc; }
   .b2-act.heal { background: linear-gradient(180deg, #16a34a, #15803d); border-color: #86efac; }
 
-  /* Gen 5 Summary Screen */
-  .summary-body { padding: 10px; overflow-y: auto; flex: 1; }
-  .summary-top { display: grid; grid-template-columns: 112px 1fr; gap: 10px; margin-bottom: 10px; }
-  .summary-art {
-    background: radial-gradient(circle at 50% 60%, #24364e, #121a26);
+  /* --- FULL-SCREEN SUMMARY SCREEN (2-TAB STATS + MOVES) --- */
+  #summary-modal { --screen-accent: #ef4444; z-index: 19; }
+  .summary-hero {
+    display: grid; grid-template-columns: 122px 1fr; gap: 12px;
+    padding: 12px; background: linear-gradient(180deg, #1b2636, #131b26);
+    border-bottom: 2px solid #35475e; flex: none;
+  }
+  .summary-podium {
+    background: radial-gradient(circle at 50% 62%, rgba(56, 189, 248, 0.25), #0e141e 74%);
     border: 2px solid #4a607c; padding: 6px;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   }
-  .summary-art canvas { width: 92px; height: 92px; image-rendering: pixelated; }
-  .summary-facts {
-    background: #182230; border: 2px solid #4a607c; padding: 8px 10px;
-  }
-  .summary-title { display: flex; justify-content: space-between; font-size: 18px; margin-bottom: 4px; }
-  .type-row { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 6px; }
+  .summary-podium canvas { width: 96px; height: 96px; image-rendering: pixelated; }
+  .summary-meta { display: flex; flex-direction: column; justify-content: center; gap: 5px; }
+  .summary-title { display: flex; justify-content: space-between; align-items: baseline; font-size: 21px; text-shadow: 1px 1px 0 #000; }
+  .summary-dex { font-size: 13px; color: var(--b2-muted); }
+  .type-row { display: flex; gap: 5px; flex-wrap: wrap; }
   .type-badge {
-    display: inline-block; padding: 1px 7px; font-size: 12px; letter-spacing: 0.05em;
-    text-transform: uppercase; color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    display: inline-block; padding: 1px 8px; font-size: 12px; letter-spacing: 0.05em;
+    text-transform: uppercase; color: #fff; border: 1px solid rgba(255,255,255,0.32);
     text-shadow: 1px 1px 0 rgba(0,0,0,0.45);
   }
-  .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3px 10px; font-size: 14px; }
-  .stat-grid div { display: flex; justify-content: space-between; border-bottom: 1px solid #283649; padding-bottom: 2px; }
-  .stat-grid span { color: var(--b2-muted); }
-  .summary-moves { display: grid; gap: 5px; }
-  .summary-move-row {
-    display: grid; grid-template-columns: 72px 1fr auto; align-items: center; gap: 8px;
-    background: #1a2434; border: 1.5px solid #3f526b; padding: 6px 8px; font-size: 15px;
+  .sum-tabs {
+    display: flex; gap: 6px; padding: 10px 12px 0; flex: none;
   }
-  .summary-move-row small { font-size: 12px; color: var(--b2-muted); }
+  .sum-tab {
+    flex: 1; padding: 8px; border: 2px solid #445872;
+    background: #1a2332; color: #9db2cc; font-size: 16px; cursor: pointer;
+  }
+  .sum-tab.active { background: #1c3954; border-color: var(--b2-cyan); color: #ffffff; }
+  .summary-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; }
+  .stat-bars { display: flex; flex-direction: column; gap: 9px; }
+  .stat-bar-row {
+    display: grid; grid-template-columns: 74px 44px 1fr; align-items: center; gap: 8px;
+    background: #182230; border: 1.5px solid #35465c; padding: 7px 10px;
+  }
+  .stat-lbl { font-size: 14px; color: var(--b2-muted); }
+  .stat-val { font-size: 17px; color: #ffffff; text-align: right; }
+  .stat-track { height: 10px; background: #0c121a; border: 1px solid #334358; overflow: hidden; }
+  .stat-fill { height: 100%; }
+  .summary-moves { display: flex; flex-direction: column; gap: 8px; }
+  .summary-move-card {
+    padding: 9px 11px; border: 2px solid rgba(255,255,255,0.32); color: #fff;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.22);
+  }
+  .summary-move-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 17px; text-shadow: 1px 1px 0 rgba(0,0,0,0.55); }
+  .summary-move-sub {
+    display: flex; gap: 10px; font-size: 13px; background: rgba(0,0,0,0.28);
+    padding: 2px 7px; margin-top: 4px; color: rgba(255,255,255,0.92);
+  }
+  .summary-move-desc { font-size: 13px; color: rgba(255,255,255,0.88); margin-top: 4px; }
 
-  /* Gen 5 Bag Screen */
-  .bag-body { padding: 10px; overflow-y: auto; flex: 1; }
-  .bag-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  /* --- FULL-SCREEN BAG SCREEN --- */
+  #bag-modal { --screen-accent: #f59e0b; }
+  .bag-tabs { display: flex; gap: 8px; padding: 12px 12px 0; flex: none; }
   .bag-tab {
-    flex: 1; padding: 6px; border: 2px solid #4a5d76;
-    background: #1c2534; color: #b6c8de; font-size: 15px; cursor: pointer;
+    flex: 1; padding: 9px; border: 2px solid #4a5d76;
+    background: #1b2433; color: #a7bcd4; font-size: 16px; cursor: pointer;
   }
-  .bag-tab.active { background: #173752; border-color: var(--b2-cyan); color: #ffffff; }
-  .bag-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .bag-item {
-    background: #1b2535; border: 2px solid #3f536e; padding: 9px 10px; text-align: left;
-    cursor: pointer; color: #f4f7fb; display: flex; justify-content: space-between; align-items: center; gap: 6px;
+  .bag-tab.active { background: #3d2c12; border-color: var(--b2-gold); color: #fef08a; }
+  .bag-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .bag-row {
+    background: #1a2332; border: 2px solid #3c4f68; padding: 10px 12px; text-align: left;
+    cursor: pointer; color: #f4f7fb; display: flex; align-items: center; justify-content: space-between; gap: 10px;
   }
-  .bag-item strong { display: block; font-size: 16px; }
-  .bag-item small { display: block; font-size: 12px; color: var(--b2-muted); margin-top: 2px; }
-  .bag-qty { font-size: 17px; color: var(--b2-cyan); }
+  .bag-row.selected { background: #1c344d; border-color: var(--b2-gold); }
+  .bag-row-left { display: flex; align-items: center; gap: 10px; }
+  .item-icon { width: 28px; height: 28px; image-rendering: pixelated; flex-shrink: 0; display: grid; place-items: center; }
+  .item-icon img { width: 28px; height: 28px; image-rendering: pixelated; }
+  .item-icon svg { width: 24px; height: 24px; }
+  .bag-row-name { font-size: 18px; }
+  .bag-qty { font-size: 18px; color: var(--b2-gold); }
+  .bag-inspect {
+    background: #141c28; border-top: 2px solid #445a74; padding: 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex: none;
+  }
+  .bag-inspect-left { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+  .bag-inspect-desc { font-size: 15px; line-height: 1.3; color: #dbe7f5; }
 
-  /* Topographic World Map */
-  .map-body { padding: 10px; overflow-y: auto; flex: 1; }
+  /* --- FULL-SCREEN HAND-CRAFTED TOWN MAP --- */
+  #map-modal { --screen-accent: #38bdf8; }
+  .map-body {
+    flex: 1; min-height: 0; overflow-y: auto; padding: 10px 12px 12px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .map-canvas-frame {
+    position: relative; border: 2.5px solid #5684b0; background: #154572;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.48), inset 0 0 0 1px rgba(255,255,255,0.16);
+  }
   #worldmap-canvas {
-    width: 100%; height: 224px; display: block;
-    background: #1b507e; border: 2px solid #52779c; margin-bottom: 8px;
+    width: 100%; aspect-ratio: 420 / 236; display: block;
+    image-rendering: pixelated; cursor: pointer;
   }
-  .map-info {
-    background: #182332; border: 2px solid #435a78; padding: 8px 10px; margin-bottom: 8px;
-    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  .map-drawer {
+    background: #182231; border: 2px solid #415875; padding: 10px 12px;
+    display: flex; flex-direction: column; gap: 8px;
   }
-  .map-info strong { font-size: 17px; display: block; color: #ffffff; }
-  .map-info small { font-size: 13px; color: var(--b2-muted); }
-  .region-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+  .map-drawer-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .map-drawer-title { display: flex; align-items: center; gap: 6px; font-size: 20px; color: #ffffff; }
+  .map-kind-tag {
+    font-size: 11px; padding: 1px 6px; text-transform: uppercase;
+    background: #0c4a6e; border: 1px solid var(--b2-cyan); color: #bae6fd;
+  }
+  .map-kind-tag.city { background: #7f1d1d; border-color: #f87171; color: #fecaca; }
+  .map-tagline { font-size: 14px; color: var(--b2-muted); margin-top: 2px; }
+  .map-wild-strip { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .wild-chip {
+    display: flex; align-items: center; gap: 4px;
+    background: #111824; border: 1.5px solid #33465e; padding: 2px 7px 2px 4px;
+    font-size: 13px; color: #dce8f5;
+  }
+  .wild-mini {
+    width: 24px; height: 24px; overflow: hidden; display: block; flex-shrink: 0;
+  }
+  .wild-mini > i {
+    display: block; width: 24px; height: 24px; background-repeat: no-repeat; background-position: 0 0;
+    background-size: 200% 400%; image-rendering: pixelated;
+  }
+  .region-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
   .region-grid button {
     background: #1b2534; color: #dce7f5; border: 1.5px solid #3f536d;
-    padding: 6px 4px; font-size: 14px; cursor: pointer;
+    padding: 7px 4px; font-size: 14px; cursor: pointer;
   }
   .region-grid button.selected { background: #1e3f5c; border-color: var(--b2-gold); color: #ffffff; }
   .region-grid button.here { background: #0e7490; border-color: var(--b2-cyan); color: #ffffff; }
@@ -453,18 +544,14 @@
     aspect-ratio: 320 / 200; flex: 0 0 auto; background: #16304c; overflow: hidden;
     border-bottom: 2px solid #4e6480;
   }
-  #battle-canvas {
-    width: 100%; height: 100%; display: block; image-rendering: pixelated;
-  }
+  #battle-canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
 
-  /* Authentic Boundless Black 2 Carbon-Dot Angled HP Plates (Ref: boundless-b2/02.png, 03.png) */
   .b2-plate {
     position: absolute; z-index: 4; min-width: 176px; max-width: 52%;
     background-color: #191d23;
     background-image: radial-gradient(rgba(255,255,255,0.09) 1px, transparent 0);
     background-size: 4px 4px;
-    color: #ffffff;
-    border: 2px solid #0a0d11;
+    color: #ffffff; border: 2px solid #0a0d11;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.22), 0 3px 0 rgba(0, 0, 0, 0.52);
     padding: 4px 10px 5px; pointer-events: none;
   }
@@ -479,10 +566,7 @@
     padding-left: 16px; border-right: 0;
   }
   .b2-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
-  .b2-name {
-    font-size: 16px; letter-spacing: 0.02em;
-    text-shadow: 1px 1px 0 #000, -1px 0 0 #000, 0 -1px 0 #000;
-  }
+  .b2-name { font-size: 16px; letter-spacing: 0.02em; text-shadow: 1px 1px 0 #000, -1px 0 0 #000, 0 -1px 0 #000; }
   .b2-gender { font-size: 14px; margin-left: 2px; }
   .b2-gender.m { color: #38bdf8; }
   .b2-gender.f { color: #fb7185; }
@@ -497,43 +581,27 @@
   .b2-ball.fainted { opacity: 0.25; filter: grayscale(1); }
   .b2-hp-row { display: flex; align-items: center; gap: 5px; margin-top: 2px; }
   .b2-hp-tag { font-size: 12px; color: #f8fafc; font-style: italic; text-shadow: 1px 1px 0 #000; }
-  .b2-hp-track {
-    flex: 1; height: 7px; background: #090c10; border: 1.5px solid #475569; overflow: hidden;
-  }
-  .b2-hp-fill {
-    height: 100%; background: linear-gradient(180deg, #86efac 0 40%, #22c55e 40% 78%, #15803d 78%);
-    transition: width 360ms linear;
-  }
+  .b2-hp-track { flex: 1; height: 7px; background: #090c10; border: 1.5px solid #475569; overflow: hidden; }
+  .b2-hp-fill { height: 100%; background: linear-gradient(180deg, #86efac 0 40%, #22c55e 40% 78%, #15803d 78%); transition: width 360ms linear; }
   .b2-hp-fill.mid { background: linear-gradient(180deg, #fef08a 0 40%, #eab308 40% 78%, #a16207 78%); }
   .b2-hp-fill.low { background: linear-gradient(180deg, #fca5a5 0 40%, #ef4444 40% 78%, #b91c1c 78%); }
-  .b2-hp-num {
-    font-size: 15px; color: #ffffff; text-align: right; margin-top: 1px;
-    text-shadow: 1px 1px 0 #000;
-  }
+  .b2-hp-num { font-size: 15px; color: #ffffff; text-align: right; margin-top: 1px; text-shadow: 1px 1px 0 #000; }
   .b2-exp-row { display: flex; align-items: center; gap: 5px; margin-top: 2px; }
   .b2-exp-tag { font-size: 11px; color: #38bdf8; text-shadow: 1px 1px 0 #000; }
   .b2-exp-track {
     flex: 1; height: 5px; background: #0c1118; border: 1px solid #334155; overflow: hidden;
     background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.16) 0 1px, transparent 1px 5px);
   }
-  .b2-exp-fill {
-    height: 100%; background: linear-gradient(90deg, #38bdf8, #93c5fd);
-    transition: width 480ms ease;
-  }
+  .b2-exp-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #93c5fd); transition: width 480ms ease; }
 
-  /* Boundless Black 2 Translucent Glass Battle Narration Bar Overlaid on Arena */
   .battle-msg-overlay {
     position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
-    background: linear-gradient(180deg, rgba(14, 20, 28, 0.72), rgba(8, 12, 18, 0.9));
+    background: linear-gradient(180deg, rgba(14, 20, 28, 0.72), rgba(8, 12, 18, 0.92));
     border-top: 2px solid rgba(196, 214, 232, 0.45);
     padding: 7px 14px 8px; min-height: 40px; display: flex; align-items: center;
   }
-  #battle-log {
-    font-size: 18px; line-height: 1.22; color: #ffffff;
-    text-shadow: 1px 1px 0 #000, 0 2px 3px rgba(0,0,0,0.65);
-  }
+  #battle-log { font-size: 18px; line-height: 1.22; color: #ffffff; text-shadow: 1px 1px 0 #000, 0 2px 3px rgba(0,0,0,0.65); }
 
-  /* Gen 5 Carbon Battle Touch Subscreen (with iconic subtle B2W2 Poké Ball watermark) */
   .battle-deck {
     flex: 1; min-height: 0; width: 100%; max-width: 680px; margin: 0 auto;
     padding: 14px 12px; overflow-y: auto; display: flex; flex-direction: column; justify-content: center;
@@ -569,28 +637,31 @@
   .b-party { background: linear-gradient(180deg, #27b467 0%, #158247 65%, #0f6234 100%); border-color: #86efac; }
   .b-run { background: linear-gradient(180deg, #2b89d9 0%, #195fa3 65%, #11457a 100%); border-color: #93c5fd; }
 
-  /* Full Type-Tinted Glossy Gen 5 Move Cards */
-  .b-move {
-    padding: 9px 10px; min-height: 68px; justify-content: space-between;
-    border-color: rgba(255,255,255,0.42);
-  }
+  .b-move { padding: 9px 10px; min-height: 74px; justify-content: space-between; border-color: rgba(255,255,255,0.42); }
   .b-move-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; width: 100%; font-size: 17px; }
+  .b-move-eff { font-size: 11px; color: #fef08a; text-shadow: 1px 1px 0 #000; }
+  .b-move-eff.weak { color: #cbd5e1; }
+  .b-move-eff.none { color: #fca5a5; }
   .b-move-meta {
     display: flex; align-items: center; justify-content: space-between; width: 100%;
     font-size: 13px; color: rgba(255,255,255,0.92); background: rgba(0,0,0,0.28);
-    padding: 2px 6px; margin-top: 3px;
+    padding: 2px 6px; margin-top: 2px;
   }
   .cat-chip { font-size: 11px; padding: 0 5px; color: #fff; letter-spacing: 0.04em; }
   .cat-physical { background: #c2410c; }
   .cat-special { background: #2563eb; }
   .cat-status { background: #475569; }
+  .b-bag-row { display: flex; align-items: center; gap: 8px; width: 100%; }
+  .b-party-card {
+    display: grid; grid-template-columns: 36px 1fr; column-gap: 7px; row-gap: 3px; align-items: center; width: 100%;
+  }
   .b-back {
     grid-column: 1 / -1; align-items: center; justify-content: center; padding: 9px;
     background: linear-gradient(180deg, #3a4a60, #232e3e); border-color: #7c93b0;
   }
   .b-btn:disabled { opacity: 0.42; cursor: not-allowed; }
 
-  /* Type colors (used for badges & move cards) */
+  /* Type colors */
   .t-normal { background: linear-gradient(180deg, #8b8f7e, #666a5c); }
   .t-fire { background: linear-gradient(180deg, #e05a28, #b03812); }
   .t-water { background: linear-gradient(180deg, #2d84d6, #1a5ba3); }
@@ -637,7 +708,7 @@
         </div>
       </div>
       <button id="minimap-btn" type="button" aria-label="Open Town Map">
-        <canvas id="minimap-canvas" width="168" height="120"></canvas>
+        <canvas id="minimap-canvas" width="176" height="112"></canvas>
         <span class="minimap-cap">Town Map</span>
       </button>
     </div>
@@ -683,8 +754,8 @@
       </div>
     </div>
 
-    <!-- Gen 5 / Scarlet-Violet X-Menu -->
-    <div id="wheel-overlay" class="b2-overlay">
+    <!-- X-Menu Pause Drawer -->
+    <div id="wheel-overlay">
       <div class="xmenu-shell carbon-bg">
         <div class="b2-header">
           <span class="b2-header-title">Menu</span>
@@ -729,82 +800,124 @@
       </div>
     </div>
 
-    <!-- Gen 5 Party Screen -->
-    <div id="party-modal" class="b2-overlay">
-      <div class="b2-window carbon-bg">
+    <!-- Full-Screen Party Screen -->
+    <div id="party-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
         <div class="b2-header">
-          <span class="b2-header-title">Pokémon Party</span>
-          <button id="party-close" class="b2-close" type="button">Back</button>
+          <div class="b2-header-left">
+            <span class="b2-header-title">Pokémon Party</span>
+          </div>
+          <div class="b2-header-right">
+            <button id="party-heal-top" class="b2-act heal" style="flex:none;min-width:auto;padding:3px 10px;" type="button">Heal All</button>
+            <button id="party-close" class="b2-close" type="button">Back</button>
+          </div>
         </div>
         <div class="b2-party-body">
           <div id="party-list" class="b2-party-grid"></div>
         </div>
         <div class="b2-footer">
-          <span class="b2-footer-msg" id="party-footer-msg">Choose a Pokémon.</span>
+          <div class="b2-footer-top">
+            <span class="b2-footer-msg" id="party-footer-msg">Choose a Pokémon.</span>
+          </div>
           <div class="b2-ctx-actions" id="party-ctx-actions"></div>
         </div>
       </div>
     </div>
 
-    <!-- Gen 5 Summary Screen -->
-    <div id="summary-modal" class="b2-overlay">
-      <div class="b2-window carbon-bg">
+    <!-- Full-Screen Pokémon Summary Screen (Stats + Moves Tabs + Pager) -->
+    <div id="summary-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
         <div class="b2-header">
-          <span class="b2-header-title" id="sum-header">Summary</span>
+          <div class="b2-header-left">
+            <button id="sum-prev" class="b2-nav-btn" type="button" aria-label="Previous Pokémon">◀</button>
+            <span class="b2-header-title" id="sum-header">Summary</span>
+            <button id="sum-next" class="b2-nav-btn" type="button" aria-label="Next Pokémon">▶</button>
+          </div>
           <button id="sum-close" class="b2-close" type="button">Back</button>
         </div>
-        <div class="summary-body">
-          <div class="summary-top">
-            <div class="summary-art">
-              <canvas id="sum-sprite" width="80" height="80"></canvas>
-              <strong id="sum-lv" style="font-size:15px;color:#facc15;">Lv.18</strong>
+        <div class="summary-hero">
+          <div class="summary-podium">
+            <canvas id="sum-sprite" width="80" height="80"></canvas>
+            <span class="summary-dex" id="sum-dex">#025</span>
+          </div>
+          <div class="summary-meta">
+            <div class="summary-title">
+              <span><span id="sum-name">Pikachu</span> <span id="sum-gender" class="b2-gender m">♂</span></span>
+              <span style="color:#facc15;" id="sum-lv">Lv.18</span>
             </div>
-            <div class="summary-facts">
-              <div class="summary-title"><span id="sum-name">Pikachu</span><span id="sum-status"></span></div>
-              <div class="type-row" id="sum-types"></div>
-              <div class="stat-grid" id="sum-stats"></div>
+            <div class="type-row" id="sum-types"></div>
+            <div id="sum-status"></div>
+            <div class="slot-hp-row" style="margin-top:2px;">
+              <span class="slot-hp-tag">HP</span>
+              <div class="slot-hp-well"><div class="slot-hp-fill" id="sum-hp-bar" style="width:100%"></div></div>
+              <span class="slot-hp-num" id="sum-hp-num">40/40</span>
+            </div>
+            <div class="b2-exp-row">
+              <span class="b2-exp-tag">EXP</span>
+              <div class="b2-exp-track"><div class="b2-exp-fill" id="sum-exp-bar" style="width:0%"></div></div>
+              <span style="font-size:12px;color:#93a6be;" id="sum-exp-num">0/100</span>
             </div>
           </div>
-          <div class="summary-moves" id="sum-moves"></div>
+        </div>
+        <div class="sum-tabs">
+          <button id="sum-tab-stats" class="sum-tab active" type="button">STATS</button>
+          <button id="sum-tab-moves" class="sum-tab" type="button">MOVES</button>
+        </div>
+        <div class="summary-body">
+          <div id="sum-stats" class="stat-bars"></div>
+          <div id="sum-moves" class="summary-moves" style="display:none;"></div>
         </div>
       </div>
     </div>
 
-    <!-- Gen 5 Bag Screen -->
-    <div id="bag-modal" class="b2-overlay">
-      <div class="b2-window carbon-bg">
+    <!-- Full-Screen Bag Screen -->
+    <div id="bag-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
         <div class="b2-header">
           <span class="b2-header-title">Bag</span>
           <button id="bag-close" class="b2-close" type="button">Back</button>
         </div>
-        <div class="bag-body">
-          <div class="bag-tabs">
-            <button id="bag-tab-balls" class="bag-tab active" type="button">Poké Balls</button>
-            <button id="bag-tab-meds" class="bag-tab" type="button">Medicine</button>
-          </div>
-          <div id="bag-list" class="bag-grid"></div>
+        <div class="bag-tabs">
+          <button id="bag-tab-balls" class="bag-tab active" type="button">POKÉ BALLS</button>
+          <button id="bag-tab-meds" class="bag-tab" type="button">MEDICINE</button>
         </div>
-        <div class="b2-footer">
-          <span class="b2-footer-msg" id="bag-desc">Select an item.</span>
+        <div id="bag-list" class="bag-body"></div>
+        <div class="bag-inspect">
+          <div class="bag-inspect-left">
+            <span class="item-icon" id="bag-inspect-icon"></span>
+            <span class="bag-inspect-desc" id="bag-desc">Select an item.</span>
+          </div>
+          <button id="bag-use-btn" class="b2-act primary" style="flex:none;display:none;" type="button">Use</button>
         </div>
       </div>
     </div>
 
-    <!-- Topographic Town Map -->
-    <div id="map-modal" class="b2-overlay">
-      <div class="b2-window carbon-bg">
+    <!-- Full-Screen Hand-Crafted Town Map -->
+    <div id="map-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
         <div class="b2-header">
-          <span class="b2-header-title">Town Map</span>
+          <div class="b2-header-left">
+            <span class="b2-header-title">Town Map</span>
+            <span class="b2-header-sub" id="map-here-badge">Harbour City</span>
+          </div>
           <button id="map-close" class="b2-close" type="button">Back</button>
         </div>
         <div class="map-body">
-          <canvas id="worldmap-canvas" width="420" height="224"></canvas>
-          <div class="map-info">
-            <div>
-              <strong id="map-sel-name">Harbour City</strong>
-              <small id="map-sel-wild">Wild: Meowth, Magnemite, Wingull</small>
+          <div class="map-canvas-frame">
+            <canvas id="worldmap-canvas" width="420" height="236"></canvas>
+          </div>
+          <div class="map-drawer">
+            <div class="map-drawer-top">
+              <div>
+                <div class="map-drawer-title">
+                  <span id="map-sel-name">Harbour City</span>
+                  <span id="map-sel-kind" class="map-kind-tag city">City</span>
+                </div>
+                <div class="map-tagline" id="map-sel-tag">Port city, docks, shops, and Battle Court</div>
+              </div>
+              <button id="map-fly-btn" class="b2-act primary" style="flex:none;" type="button">Fly Here</button>
             </div>
-            <button id="map-fly-btn" class="b2-act primary" type="button">Fly Here</button>
+            <div class="map-wild-strip" id="map-wild-strip"></div>
           </div>
           <div id="region-grid" class="region-grid"></div>
         </div>
