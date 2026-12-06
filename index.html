@@ -316,8 +316,8 @@
   /* --- FULL-SCREEN PARTY SCREEN --- */
   #party-modal { --screen-accent: #22c55e; }
   .b2-party-body {
-    flex: 1; min-height: 0; overflow-y: auto; padding: 14px 12px;
-    display: flex; flex-direction: column; justify-content: center;
+    flex: 1; min-height: 0; overflow-y: auto; padding: 16px 12px;
+    display: flex; flex-direction: column; justify-content: flex-start;
   }
   .b2-party-grid {
     display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
@@ -604,59 +604,64 @@
 
   .battle-deck {
     flex: 1; min-height: 0; width: 100%; max-width: 680px; margin: 0 auto;
-    padding: 14px 12px; overflow-y: auto; display: flex; flex-direction: column; justify-content: center;
+    padding: 18px 14px 20px; overflow-y: auto; display: flex; flex-direction: column; justify-content: flex-start;
     position: relative;
   }
   .battle-deck::before {
-    content: ''; position: absolute; left: 50%; top: 50%;
+    content: ''; position: absolute; left: 50%; top: 44%;
     width: 170px; height: 170px; transform: translate(-50%, -50%);
-    border-radius: 50%; border: 14px solid rgba(255, 255, 255, 0.035);
+    border-radius: 50%; border: 14px solid rgba(255, 255, 255, 0.03);
     background:
-      radial-gradient(circle, rgba(255,255,255,0.045) 0 18px, transparent 19px),
-      linear-gradient(180deg, transparent 44%, rgba(255,255,255,0.035) 44% 56%, transparent 56%);
+      radial-gradient(circle, rgba(255,255,255,0.04) 0 18px, transparent 19px),
+      linear-gradient(180deg, transparent 44%, rgba(255,255,255,0.03) 44% 56%, transparent 56%);
     pointer-events: none;
   }
-  .battle-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
-  .battle-grid.root-layout { grid-template-columns: repeat(3, 1fr); }
-  .battle-grid.root-layout .b-fight { grid-column: 1 / -1; min-height: 76px; align-items: center; justify-content: center; text-align: center; font-size: 24px; }
+  .battle-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .battle-grid.root-layout { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .battle-grid.root-layout .b-fight {
+    grid-column: 1 / -1; min-height: 82px;
+    align-items: center; justify-content: center; text-align: center;
+    font-size: 26px; letter-spacing: 0.08em;
+  }
   .battle-grid.root-layout .b-bag,
   .battle-grid.root-layout .b-party,
-  .battle-grid.root-layout .b-run { min-height: 62px; align-items: center; justify-content: center; text-align: center; font-size: 18px; }
+  .battle-grid.root-layout .b-run {
+    min-height: 64px; align-items: center; justify-content: center; text-align: center;
+    font-size: 18px; letter-spacing: 0.04em;
+  }
 
   .b-btn {
-    padding: 11px 11px; font-size: 17px; color: #ffffff; cursor: pointer; text-align: left;
-    display: flex; flex-direction: column; gap: 3px;
+    padding: 11px 12px; font-size: 17px; color: #ffffff; cursor: pointer; text-align: left;
+    display: flex; flex-direction: column; gap: 4px;
     border: 2px solid rgba(255,255,255,0.34);
     box-shadow: inset 0 2px 0 rgba(255,255,255,0.22), inset 0 -3px 0 rgba(0,0,0,0.34), 0 4px 10px rgba(0,0,0,0.42);
     text-shadow: 1px 1px 0 rgba(0,0,0,0.65);
   }
   .b-btn:active { transform: translateY(1px); }
-  .b-btn small { font-size: 12px; opacity: 0.9; text-shadow: none; }
   .b-fight { background: linear-gradient(180deg, #e0424f 0%, #b52030 60%, #8f1624 100%); border-color: #fca5a5; }
   .b-bag { background: linear-gradient(180deg, #e39524 0%, #b86a12 65%, #8f4e0a 100%); border-color: #fde68a; }
   .b-party { background: linear-gradient(180deg, #27b467 0%, #158247 65%, #0f6234 100%); border-color: #86efac; }
   .b-run { background: linear-gradient(180deg, #2b89d9 0%, #195fa3 65%, #11457a 100%); border-color: #93c5fd; }
 
-  .b-move { padding: 9px 10px; min-height: 74px; justify-content: space-between; border-color: rgba(255,255,255,0.42); }
-  .b-move-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; width: 100%; font-size: 17px; }
-  .b-move-eff { font-size: 11px; color: #fef08a; text-shadow: 1px 1px 0 #000; }
+  .b-move { padding: 10px 11px; min-height: 76px; justify-content: space-between; border-color: rgba(255,255,255,0.42); }
+  .b-move-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; font-size: 17px; }
+  .b-move-meta {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;
+    font-size: 13px; color: rgba(255,255,255,0.94); background: rgba(0,0,0,0.3);
+    padding: 3px 7px;
+  }
+  .b-move-eff { font-size: 11px; color: #fef08a; text-shadow: 1px 1px 0 #000; letter-spacing: 0.02em; min-height: 13px; }
   .b-move-eff.weak { color: #cbd5e1; }
   .b-move-eff.none { color: #fca5a5; }
-  .b-move-meta {
-    display: flex; align-items: center; justify-content: space-between; width: 100%;
-    font-size: 13px; color: rgba(255,255,255,0.92); background: rgba(0,0,0,0.28);
-    padding: 2px 6px; margin-top: 2px;
-  }
-  .cat-chip { font-size: 11px; padding: 0 5px; color: #fff; letter-spacing: 0.04em; }
-  .cat-physical { background: #c2410c; }
-  .cat-special { background: #2563eb; }
-  .cat-status { background: #475569; }
-  .b-bag-row { display: flex; align-items: center; gap: 8px; width: 100%; }
+  .cat-ico { width: 24px; height: 15px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+  .cat-ico svg { width: 100%; height: 100%; display: block; }
+  .b-bag-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+  .b-bag-left { display: flex; align-items: center; gap: 8px; }
   .b-party-card {
     display: grid; grid-template-columns: 36px 1fr; column-gap: 7px; row-gap: 3px; align-items: center; width: 100%;
   }
   .b-back {
-    grid-column: 1 / -1; align-items: center; justify-content: center; padding: 9px;
+    grid-column: 1 / -1; align-items: center; justify-content: center; padding: 10px;
     background: linear-gradient(180deg, #3a4a60, #232e3e); border-color: #7c93b0;
   }
   .b-btn:disabled { opacity: 0.42; cursor: not-allowed; }
@@ -701,15 +706,12 @@
 
     <div class="hud-top">
       <div class="hud-left">
-        <span id="mode-chip"></span>
         <div id="area-banner">
-          <div class="sub" id="area-sub">Harbour City</div>
-          <div class="title" id="area-title">Harbour Square</div>
+          <div class="title" id="area-title">Harbour City</div>
         </div>
       </div>
       <button id="minimap-btn" type="button" aria-label="Open Town Map">
         <canvas id="minimap-canvas" width="176" height="112"></canvas>
-        <span class="minimap-cap">Town Map</span>
       </button>
     </div>
 
@@ -764,27 +766,27 @@
         <div class="xmenu-grid">
           <button id="w-party" class="x-tile" type="button">
             <span class="x-icon poke"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 12h16" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg></span>
-            <span class="x-label">POKÉMON<small id="x-party-sub">5/5 ready</small></span>
+            <span class="x-label">POKÉMON</span>
           </button>
           <button id="w-bag" class="x-tile" type="button">
             <span class="x-icon bag"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 7V6a5 5 0 0 1 10 0v1h3v13H4V7h3zm2 0h6V6a3 3 0 0 0-6 0v1z"/></svg></span>
-            <span class="x-label">BAG<small id="x-bag-sub">Balls &amp; Meds</small></span>
+            <span class="x-label">BAG</span>
           </button>
           <button id="w-map" class="x-tile" type="button">
             <span class="x-icon map"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6zm6 0v10l6 2V8L9 6z"/></svg></span>
-            <span class="x-label">TOWN MAP<small>9 regions</small></span>
+            <span class="x-label">TOWN MAP</span>
           </button>
           <button id="w-ride" class="x-tile" type="button">
             <span class="x-icon ride"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg></span>
-            <span class="x-label">RIDE<small>Arcanine</small></span>
+            <span class="x-label">RIDE</span>
           </button>
           <button id="w-fly" class="x-tile" type="button">
             <span class="x-icon fly"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M21 5c-4.5 1-8 3-10.5 6.5C8.5 9.5 6 8.5 3 8.5c2 2.2 3.4 4.3 4 6.5l-3 3.5 4.2-.8c2.2 1.2 4.8 1.5 7.3.8 2.8-.8 5-3.4 5.5-7.5.2-2.2 0-4.2 0-6z"/></svg></span>
-            <span class="x-label">FLY<small>Mewtwo</small></span>
+            <span class="x-label">FLY</span>
           </button>
           <button id="w-save" class="x-tile" type="button">
             <span class="x-icon save"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h11l3 3v15H5V3zm3 2v5h7V5H8zm0 9v5h8v-5H8z"/></svg></span>
-            <span class="x-label">SAVE<small>Save data</small></span>
+            <span class="x-label">SAVE</span>
           </button>
         </div>
         <div class="xmenu-bar">
@@ -792,10 +794,7 @@
           <button type="button" class="b2-pill" data-hour="19">Dusk</button>
           <button type="button" class="b2-pill" data-hour="23">Night</button>
           <button type="button" class="b2-pill" id="w-rain">Rain</button>
-        </div>
-        <div class="xmenu-bar">
-          <button type="button" class="b2-pill" id="w-battle">Wild Battle</button>
-          <button type="button" class="b2-pill active" id="w-sound">Sound: On</button>
+          <button type="button" class="b2-pill active" id="w-sound">Sound</button>
         </div>
       </div>
     </div>
@@ -805,10 +804,9 @@
       <div class="screen-inner">
         <div class="b2-header">
           <div class="b2-header-left">
-            <span class="b2-header-title">Pokémon Party</span>
+            <span class="b2-header-title">Pokémon</span>
           </div>
           <div class="b2-header-right">
-            <button id="party-heal-top" class="b2-act heal" style="flex:none;min-width:auto;padding:3px 10px;" type="button">Heal All</button>
             <button id="party-close" class="b2-close" type="button">Back</button>
           </div>
         </div>
@@ -911,11 +909,10 @@
               <div>
                 <div class="map-drawer-title">
                   <span id="map-sel-name">Harbour City</span>
-                  <span id="map-sel-kind" class="map-kind-tag city">City</span>
                 </div>
                 <div class="map-tagline" id="map-sel-tag">Port city, docks, shops, and Battle Court</div>
               </div>
-              <button id="map-fly-btn" class="b2-act primary" style="flex:none;" type="button">Fly Here</button>
+              <button id="map-fly-btn" class="b2-act primary" style="flex:none;" type="button">Fly</button>
             </div>
             <div class="map-wild-strip" id="map-wild-strip"></div>
           </div>
