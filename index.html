@@ -58,6 +58,13 @@
     user-select: none;
   }
 
+  input {
+    font-family: var(--font-game);
+    -webkit-user-select: text;
+    user-select: text;
+    touch-action: manipulation;
+  }
+
   /* =========================================================
      FULL-BLEED EDGE-TO-EDGE VIEWPORT (ZERO LETTERBOX BARS)
      ========================================================= */
@@ -471,7 +478,7 @@
   .act-btn svg { width: 22px; height: 22px; pointer-events: none; }
 
   /* =========================================================
-     X-MENU PAUSE DRAWER (8-TILE RIGHT-SIDE OVERLAY)
+     X-MENU PAUSE DRAWER (10-TILE RIGHT-SIDE OVERLAY)
      ========================================================= */
   #wheel-overlay {
     position: absolute;
@@ -481,31 +488,34 @@
     background: rgba(6, 10, 16, 0.56);
     justify-items: end;
     align-items: center;
-    padding: max(12px, env(safe-area-inset-top, 12px)) 10px max(12px, env(safe-area-inset-bottom, 12px));
+    padding: max(10px, env(safe-area-inset-top, 10px)) 10px max(10px, env(safe-area-inset-bottom, 10px));
   }
   #wheel-overlay.open { display: grid; }
   .xmenu-shell {
-    width: min(312px, calc(100vw - 20px));
+    width: min(316px, calc(100vw - 20px));
+    max-height: calc(100dvh - 20px);
     border: 2px solid #586f8c;
     border-left: 4px solid var(--b2-cyan);
     box-shadow: 0 18px 46px rgba(0,0,0,0.72);
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .xmenu-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 7px;
-    padding: 10px;
+    gap: 6px;
+    padding: 8px 9px;
   }
   .x-tile {
     background: linear-gradient(180deg, #222d3d, #18202c);
     border: 2px solid #40536d;
-    padding: 9px 8px;
+    padding: 7px 7px;
     cursor: pointer;
     text-align: left;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
     color: #f4f7fb;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
   }
@@ -515,25 +525,34 @@
     box-shadow: inset 0 0 0 1px rgba(56,189,248,0.45);
   }
   .x-icon {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
     flex-shrink: 0;
     display: grid;
     place-items: center;
     color: #fff;
     border: 1.5px solid rgba(255,255,255,0.28);
   }
-  .x-icon svg { width: 17px; height: 17px; }
+  .x-icon svg { width: 16px; height: 16px; }
   .x-icon.poke { background: linear-gradient(180deg, #22b567, #127a44); }
   .x-icon.bag { background: linear-gradient(180deg, #e59028, #b25d12); }
+  .x-icon.dex { background: linear-gradient(180deg, #ef4444, #b91c1c); }
+  .x-icon.journal { background: linear-gradient(180deg, #a855f7, #6b21a8); }
+  .x-icon.village { background: linear-gradient(180deg, #10b981, #047857); }
   .x-icon.boxes { background: linear-gradient(180deg, #8b5cf6, #5b21b6); }
   .x-icon.map { background: linear-gradient(180deg, #3293e0, #1b60a0); }
   .x-icon.ride { background: linear-gradient(180deg, #ea580c, #a83609); }
   .x-icon.fly { background: linear-gradient(180deg, #9333ea, #611cb0); }
   .x-icon.card { background: linear-gradient(180deg, #f59e0b, #b45309); }
   .x-icon.save { background: linear-gradient(180deg, #0ea5e9, #0369a1); }
-  .x-label { font-size: 16px; line-height: 1.05; text-shadow: 1px 1px 0 #000; }
-  .xmenu-bar { display: flex; gap: 5px; padding: 0 10px 9px; }
+  .x-label { font-size: 15px; line-height: 1.05; text-shadow: 1px 1px 0 #000; white-space: nowrap; }
+  .xmenu-util {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0 9px 9px;
+  }
+  .xmenu-bar { display: flex; gap: 5px; }
   .b2-pill {
     flex: 1;
     background: #1c2534;
@@ -542,12 +561,25 @@
     padding: 5px 4px;
     font-size: 14px;
     cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
   }
   .b2-pill.active { background: #0c4a6e; border-color: var(--b2-cyan); color: #ffffff; }
+  .b2-pill.save-pill {
+    flex: 1.4;
+    background: linear-gradient(180deg, #0284c7, #0369a1);
+    border-color: #7dd3fc;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.55);
+  }
+  .b2-pill svg { width: 14px; height: 14px; flex-shrink: 0; }
 
   /* =========================================================
      FULL-SCREEN GEN 5 / SCARLET-VIOLET GAME SUBMENUS
-     (Party, Summary, Bag, Town Map, Shop, PC Box, Trainer Card)
+     (Party, Summary, Bag, Town Map, Shop, PC Box, Trainer Card,
+      Home Village, Journal, Pokédex)
      ========================================================= */
   .game-screen {
     position: absolute;
@@ -1223,7 +1255,18 @@
     gap: 8px;
   }
   .map-drawer-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-  .map-drawer-title { display: flex; align-items: center; gap: 6px; font-size: 20px; color: #ffffff; }
+  .map-drawer-title { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 20px; color: #ffffff; }
+  .map-species-chip {
+    font-size: 12px;
+    padding: 2px 7px;
+    background: linear-gradient(180deg, #123c59, #0c2a40);
+    border: 1.5px solid var(--b2-cyan);
+    color: #bae6fd;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.6);
+  }
+  .map-species-chip:empty { display: none; }
   .map-kind-tag {
     font-size: 11px;
     padding: 1px 6px;
@@ -1266,6 +1309,570 @@
   }
   .region-grid button.selected { background: #1e3f5c; border-color: var(--b2-gold); color: #ffffff; }
   .region-grid button.here { background: #0e7490; border-color: var(--b2-cyan); color: #ffffff; }
+
+  /* --- FULL-SCREEN HOME VILLAGE BUILDER SCREEN --- */
+  #village-modal { --screen-accent: #10b981; }
+  .vil-res-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    padding: 8px 12px;
+    background: #131c28;
+    border-bottom: 2px solid #2a4146;
+    flex: none;
+  }
+  .vil-res-pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 4px 6px;
+    background: linear-gradient(180deg, #1d2838, #141c28);
+    border: 1.5px solid #3c516a;
+    font-size: 14px;
+    color: #f4f7fb;
+    text-shadow: 1px 1px 0 #000;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .vil-res-pill.money {
+    background: linear-gradient(180deg, #3b2a0f, #241908);
+    border-color: var(--b2-gold);
+    color: #fde68a;
+  }
+  .vil-res-pill.wood { border-color: #b45309; color: #fed7aa; }
+  .vil-res-pill.stone { border-color: #64748b; color: #e2e8f0; }
+  .vil-res-pill.fibre { border-color: #10b981; color: #a7f3d0; }
+  .vil-res-ico {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    display: inline-grid;
+    place-items: center;
+  }
+  .vil-res-ico svg { width: 14px; height: 14px; display: block; }
+  .vil-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+    padding: 10px 12px 0;
+    flex: none;
+  }
+  .vil-tab {
+    padding: 8px 4px;
+    border: 2px solid #3f556e;
+    background: #192331;
+    color: #9db4ce;
+    font-size: 13px;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .vil-tab.active {
+    background: linear-gradient(180deg, #12493a, #0c3127);
+    border-color: #10b981;
+    color: #ecfdf5;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .vil-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 10px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .vil-section-lbl {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6ee7b7;
+    margin-top: 2px;
+  }
+  .vil-card {
+    background: linear-gradient(180deg, #1c2737, #141d29);
+    border: 2px solid #3b506b;
+    padding: 10px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 4px 10px rgba(0,0,0,0.34);
+  }
+  .vil-card.built {
+    background: linear-gradient(180deg, #14372d, #0f2721);
+    border-color: #10b981;
+  }
+  .vil-card.ready {
+    border-color: #34d399;
+    box-shadow: inset 0 1px 0 rgba(167,243,208,0.16), 0 4px 12px rgba(16,185,129,0.22);
+  }
+  .vil-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .vil-card-title {
+    font-size: 17px;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .vil-badge {
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    background: #102638;
+    border: 1px solid #4e6e91;
+    color: #cbd8ea;
+    white-space: nowrap;
+  }
+  .vil-badge.done {
+    background: #064e3b;
+    border-color: #34d399;
+    color: #a7f3d0;
+  }
+  .vil-card-desc {
+    font-size: 14px;
+    line-height: 1.3;
+    color: #c2d4e8;
+  }
+  .vil-card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .vil-cost-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .vil-cost-chip {
+    font-size: 13px;
+    padding: 2px 7px;
+    background: #0e1520;
+    border: 1px solid #3e526b;
+    color: #e2ecf8;
+  }
+  .vil-cost-chip.ok { border-color: #10b981; color: #a7f3d0; }
+  .vil-cost-chip.short { border-color: #ef4444; color: #fca5a5; }
+  .vil-garden-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .vil-bed {
+    background: linear-gradient(180deg, #1c2836, #141d28);
+    border: 2px solid #415872;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .vil-bed.ripe {
+    background: linear-gradient(180deg, #163b2f, #102921);
+    border-color: #34d399;
+  }
+  .vil-stage-dots {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+  .vil-stage-dot {
+    flex: 1;
+    height: 6px;
+    background: #0c121b;
+    border: 1px solid #3a4f69;
+  }
+  .vil-stage-dot.filled {
+    background: #10b981;
+    border-color: #6ee7b7;
+  }
+  .vil-bed-actions {
+    display: flex;
+    gap: 5px;
+  }
+  .vil-bed-actions .b2-act {
+    min-width: 0;
+    padding: 6px 6px;
+    font-size: 13px;
+  }
+  .vil-resident-row {
+    background: linear-gradient(180deg, #1b2636, #131c28);
+    border: 2px solid #3c526e;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .vil-resident-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .vil-deco-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .vil-footer {
+    background: #131b26;
+    border-top: 2px solid #2e4b49;
+    padding: 9px 12px;
+    flex: none;
+  }
+  .vil-msg {
+    font-size: 15px;
+    color: #d1fae5;
+    display: block;
+    text-shadow: 1px 1px 0 #000;
+  }
+
+  /* --- FULL-SCREEN MYSTERY JOURNAL SCREEN --- */
+  #journal-modal { --screen-accent: #a855f7; }
+  .jrn-chapter-badge {
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    background: rgba(126, 34, 206, 0.45);
+    border: 1.5px solid #c084fc;
+    color: #f3e8ff;
+    white-space: nowrap;
+  }
+  .jrn-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .jrn-hero {
+    background: linear-gradient(135deg, #271c3f 0%, #17192c 62%, #1d2238 100%);
+    border: 2px solid #a855f7;
+    border-left: 4px solid #d8b4fe;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.52), inset 0 1px 0 rgba(233, 213, 255, 0.22);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .jrn-hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .jrn-active-title {
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .jrn-place-chip {
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    padding: 2px 8px;
+    background: rgba(88, 28, 135, 0.6);
+    border: 1.5px solid #c084fc;
+    color: #e9d5ff;
+    white-space: nowrap;
+  }
+  .jrn-active-desc {
+    font-size: 15px;
+    line-height: 1.38;
+    color: #e2e8f5;
+  }
+  .jrn-hero-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 2px;
+  }
+  .jrn-fly-btn {
+    flex: none;
+    min-width: 118px;
+    background: linear-gradient(180deg, #9333ea, #6b21a8);
+    border-color: #d8b4fe;
+    color: #ffffff;
+  }
+  .jrn-section {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .jrn-section-lbl {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #c084fc;
+  }
+  .jrn-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .jrn-card {
+    background: linear-gradient(180deg, #1b2434, #131a26);
+    border: 2px solid #3f4e6a;
+    border-left: 3px solid #a855f7;
+    padding: 9px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+  .jrn-card.done {
+    border-left-color: #22c55e;
+    background: linear-gradient(180deg, #17272d, #111c22);
+  }
+  .jrn-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .jrn-card-title { font-size: 16px; color: #f8fafc; text-shadow: 1px 1px 0 #000; }
+  .jrn-card-place { font-size: 12px; color: #c4b5fd; white-space: nowrap; }
+  .jrn-card-desc { font-size: 14px; line-height: 1.32; color: #b8c9de; }
+  .jrn-empty {
+    background: rgba(15, 22, 32, 0.6);
+    border: 1.5px dashed #3a4c64;
+    padding: 12px;
+    font-size: 14px;
+    color: #7c93b0;
+    text-align: center;
+  }
+
+  /* --- FULL-SCREEN 547-POKÉMON POKÉDEX SCREEN --- */
+  #pokedex-modal { --screen-accent: #ef4444; }
+  .dex-count-chip {
+    background: rgba(153, 27, 27, 0.52);
+    border: 1.5px solid #f87171;
+    color: #fee2e2;
+    padding: 2px 8px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .dex-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #141c28;
+    border-bottom: 2px solid #35475e;
+    flex: none;
+  }
+  .dex-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .dex-filter {
+    padding: 6px 4px;
+    background: #1b2535;
+    border: 1.5px solid #3f536e;
+    color: #b7c8de;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .dex-filter.active {
+    background: linear-gradient(180deg, #991b1b, #7f1d1d);
+    border-color: #fca5a5;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .dex-search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .dex-search-ico {
+    position: absolute;
+    left: 9px;
+    width: 15px;
+    height: 15px;
+    color: #8ea5c0;
+    pointer-events: none;
+  }
+  .dex-search {
+    width: 100%;
+    background: #0d141e;
+    border: 1.5px solid #425874;
+    color: #f4f7fb;
+    padding: 6px 10px 6px 30px;
+    font-size: 15px;
+    outline: none;
+  }
+  .dex-search:focus { border-color: #f87171; }
+  .dex-search::placeholder { color: #6c829e; }
+  .dex-inspector {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 10px;
+    padding: 10px 12px;
+    background: linear-gradient(180deg, #1b2536, #131b27);
+    border-bottom: 2px solid #3a4d66;
+    flex: none;
+    align-items: center;
+  }
+  .dex-podium {
+    background: radial-gradient(circle at 50% 58%, rgba(239, 68, 68, 0.24), #0c121b 74%);
+    border: 2px solid #4e627d;
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+  }
+  #dex-sprite {
+    width: 80px;
+    height: 80px;
+    display: block;
+    image-rendering: pixelated;
+  }
+  .dex-num {
+    font-size: 12px;
+    color: var(--b2-muted);
+    letter-spacing: 0.04em;
+  }
+  .dex-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+  }
+  .dex-name-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .dex-name {
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #000;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .dex-habitats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 12px;
+    color: #b7cae0;
+  }
+  .dex-habitat-chip {
+    background: #101925;
+    border: 1px solid #3a4f6a;
+    padding: 1px 6px;
+    font-size: 11px;
+    color: #cfe0f4;
+  }
+  .dex-stats {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 4px;
+    margin-top: 2px;
+  }
+  .dex-stat-cell {
+    background: #101722;
+    border: 1px solid #32445b;
+    padding: 3px 3px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .dex-stat-lbl { font-size: 10px; color: var(--b2-muted); }
+  .dex-stat-val { font-size: 12px; color: #ffffff; }
+  .dex-stat-bar {
+    width: 100%;
+    height: 4px;
+    background: #090e15;
+    overflow: hidden;
+  }
+  .dex-stat-fill { height: 100%; background: #38bdf8; }
+  .dex-grid-wrap {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 10px 12px 12px;
+  }
+  .dex-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .dex-card {
+    position: relative;
+    background: linear-gradient(180deg, #1c2737, #141c28);
+    border: 2px solid #3a4d66;
+    padding: 6px 5px 7px;
+    cursor: pointer;
+    color: #f4f7fb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    text-align: center;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+  .dex-card.selected {
+    background: linear-gradient(180deg, #2a2034, #1b1728);
+    border-color: #f87171;
+    box-shadow: inset 0 0 0 1px rgba(248, 113, 113, 0.55);
+  }
+  .dex-card.unseen {
+    opacity: 0.62;
+  }
+  .dex-card-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .dex-card-id {
+    font-size: 11px;
+    color: var(--b2-muted);
+  }
+  .dex-caught-mark {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .dex-caught-mark svg { width: 100%; height: 100%; display: block; }
+  .dex-card-sprite {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    image-rendering: pixelated;
+  }
+  .dex-card-name {
+    width: 100%;
+    font-size: 12px;
+    color: #f4f7fb;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-shadow: 1px 1px 0 #000;
+  }
 
   /* =========================================================
      BOUNDLESS BLACK 2 (GEN 5) DYNAMIC BATTLE SCREEN
@@ -1648,6 +2255,18 @@
             <span class="x-icon bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 7V6a5 5 0 0 1 10 0v1h3v13H4V7h3zm2 0h6V6a3 3 0 0 0-6 0v1z"/></svg></span>
             <span class="x-label">BAG</span>
           </button>
+          <button id="w-dex" class="x-tile" type="button">
+            <span class="x-icon dex"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm4 4a2.2 2.2 0 1 0 0 4.4A2.2 2.2 0 0 0 9 7zm4 1h5v2h-5V8zm-6 5h10v5H7v-5z"/></svg></span>
+            <span class="x-label">POKÉDEX</span>
+          </button>
+          <button id="w-journal" class="x-tile" type="button">
+            <span class="x-icon journal"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 4v2h9V7H7zm0 4v2h9v-2H7zm0 4v2h6v-2H7z"/></svg></span>
+            <span class="x-label">JOURNAL</span>
+          </button>
+          <button id="w-village" class="x-tile" type="button">
+            <span class="x-icon village"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3l9 7.5h-2.5V20h-5v-5.5h-3V20h-5v-9.5H3L12 3z"/></svg></span>
+            <span class="x-label">VILLAGE</span>
+          </button>
           <button id="w-boxes" class="x-tile" type="button">
             <span class="x-icon boxes"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 4h18v12H3V4zm2 2v8h14V6H5zm3 12h8v2H8v-2zm2-10h4v4h-4V8z"/></svg></span>
             <span class="x-label">BOXES</span>
@@ -1655,6 +2274,10 @@
           <button id="w-map" class="x-tile" type="button">
             <span class="x-icon map"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6zm6 0v10l6 2V8L9 6z"/></svg></span>
             <span class="x-label">TOWN MAP</span>
+          </button>
+          <button id="w-card" class="x-tile" type="button">
+            <span class="x-icon card"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v14H3V5zm2 2v10h14V7H5zm2 2h4v4H7V9zm6 0h4v2h-4V9zm0 4h4v2h-4v-2z"/></svg></span>
+            <span class="x-label">CARD</span>
           </button>
           <button id="w-ride" class="x-tile" type="button">
             <span class="x-icon ride"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg></span>
@@ -1664,21 +2287,18 @@
             <span class="x-icon fly"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 5c-4.5 1-8 3-10.5 6.5C8.5 9.5 6 8.5 3 8.5c2 2.2 3.4 4.3 4 6.5l-3 3.5 4.2-.8c2.2 1.2 4.8 1.5 7.3.8 2.8-.8 5-3.4 5.5-7.5.2-2.2 0-4.2 0-6z"/></svg></span>
             <span class="x-label">FLY</span>
           </button>
-          <button id="w-card" class="x-tile" type="button">
-            <span class="x-icon card"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v14H3V5zm2 2v10h14V7H5zm2 2h4v4H7V9zm6 0h4v2h-4V9zm0 4h4v2h-4v-2z"/></svg></span>
-            <span class="x-label">CARD</span>
-          </button>
-          <button id="w-save" class="x-tile" type="button">
-            <span class="x-icon save"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h11l3 3v15H5V3zm3 2v5h7V5H8zm0 9v5h8v-5H8z"/></svg></span>
-            <span class="x-label">SAVE</span>
-          </button>
         </div>
-        <div class="xmenu-bar">
-          <button type="button" class="b2-pill active" data-hour="13">Day</button>
-          <button type="button" class="b2-pill" data-hour="19">Dusk</button>
-          <button type="button" class="b2-pill" data-hour="23">Night</button>
-          <button type="button" class="b2-pill" id="w-rain">Rain</button>
-          <button type="button" class="b2-pill active" id="w-sound">Sound</button>
+        <div class="xmenu-util">
+          <div class="xmenu-bar">
+            <button type="button" class="b2-pill active" data-hour="13">Day</button>
+            <button type="button" class="b2-pill" data-hour="19">Dusk</button>
+            <button type="button" class="b2-pill" data-hour="23">Night</button>
+            <button type="button" class="b2-pill" id="w-rain">Rain</button>
+          </div>
+          <div class="xmenu-bar">
+            <button type="button" class="b2-pill active" id="w-sound">Sound</button>
+            <button type="button" class="b2-pill save-pill" id="w-save"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h11l3 3v15H5V3zm3 2v5h7V5H8zm0 9v5h8v-5H8z"/></svg><span>SAVE</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -1905,6 +2525,7 @@
               <div>
                 <div class="map-drawer-title">
                   <span id="map-sel-name">Harbour City</span>
+                  <span id="map-species-count" class="map-species-chip"></span>
                 </div>
                 <div class="map-tagline" id="map-sel-tag">Port city, docks, shops, and Battle Court</div>
               </div>
@@ -1913,6 +2534,127 @@
             <div class="map-wild-strip" id="map-wild-strip"></div>
           </div>
           <div id="region-grid" class="region-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Screen Home Village Builder Screen -->
+    <div id="village-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
+        <div class="b2-header">
+          <div class="b2-header-left">
+            <span class="b2-header-title">HOME VILLAGE</span>
+          </div>
+          <div class="b2-header-right">
+            <button id="village-close" class="b2-close" type="button">Back</button>
+          </div>
+        </div>
+        <div class="vil-res-bar" aria-label="Village resources">
+          <div class="vil-res-pill money" title="Money">
+            <span class="vil-res-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="#fbbf24" stroke="#78350f" stroke-width="1.4"/><circle cx="8" cy="8" r="3" fill="none" stroke="#92400e" stroke-width="1.2"/></svg></span>
+            <span id="vil-res-money">₽ 3,000</span>
+          </div>
+          <div class="vil-res-pill wood" title="Wood">
+            <span class="vil-res-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2" y="5" width="12" height="6" rx="2" fill="#d97706" stroke="#78350f" stroke-width="1.3"/><circle cx="12" cy="8" r="2" fill="#fde68a"/></svg></span>
+            <span id="vil-res-wood">0</span>
+          </div>
+          <div class="vil-res-pill stone" title="Stone">
+            <span class="vil-res-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><polygon points="4,13 2,8 6,3 11,4 14,9 11,13" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/></svg></span>
+            <span id="vil-res-stone">0</span>
+          </div>
+          <div class="vil-res-pill fibre" title="Fibre">
+            <span class="vil-res-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 13C4 7 8 3 13 3c0 5-4 9-10 10z" fill="#34d399" stroke="#065f46" stroke-width="1.3"/></svg></span>
+            <span id="vil-res-fibre">0</span>
+          </div>
+        </div>
+        <div class="vil-tabs" role="tablist">
+          <button id="vil-tab-projects" class="vil-tab active" type="button" role="tab">PROJECTS</button>
+          <button id="vil-tab-garden" class="vil-tab" type="button" role="tab">GARDEN</button>
+          <button id="vil-tab-kitchen" class="vil-tab" type="button" role="tab">KITCHEN</button>
+          <button id="vil-tab-residents" class="vil-tab" type="button" role="tab">RESIDENTS</button>
+        </div>
+        <div id="vil-body" class="vil-body"></div>
+        <div class="vil-footer">
+          <span id="vil-msg" class="vil-msg">Home Village ready.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Screen Mystery Journal Screen -->
+    <div id="journal-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
+        <div class="b2-header">
+          <div class="b2-header-left">
+            <span class="b2-header-title">JOURNAL</span>
+            <span class="jrn-chapter-badge" id="jrn-chapter">Chapter 1</span>
+          </div>
+          <div class="b2-header-right">
+            <button id="journal-close" class="b2-close" type="button">Back</button>
+          </div>
+        </div>
+        <div class="jrn-body">
+          <div class="jrn-hero">
+            <div class="jrn-hero-top">
+              <span class="jrn-active-title" id="jrn-active-title">A New Trail</span>
+              <span class="jrn-place-chip" id="jrn-active-place">Harbour City</span>
+            </div>
+            <div class="jrn-active-desc" id="jrn-active-desc"></div>
+            <div class="jrn-hero-actions">
+              <button id="jrn-fly-btn" class="b2-act primary jrn-fly-btn" type="button">Fly There</button>
+            </div>
+          </div>
+          <div class="jrn-section">
+            <span class="jrn-section-lbl">CLUES</span>
+            <div id="jrn-clues" class="jrn-list"></div>
+          </div>
+          <div class="jrn-section">
+            <span class="jrn-section-lbl">COMPLETED</span>
+            <div id="jrn-history" class="jrn-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Screen 547-Pokémon Pokédex Screen -->
+    <div id="pokedex-modal" class="game-screen carbon-bg">
+      <div class="screen-inner">
+        <div class="b2-header">
+          <div class="b2-header-left">
+            <span class="b2-header-title">POKÉDEX</span>
+            <span class="dex-count-chip" id="dex-count">0 / 547</span>
+          </div>
+          <div class="b2-header-right">
+            <button id="dex-close" class="b2-close" type="button">Back</button>
+          </div>
+        </div>
+        <div class="dex-controls">
+          <div class="dex-filters" role="tablist">
+            <button id="dex-filter-all" class="dex-filter active" type="button">All</button>
+            <button id="dex-filter-caught" class="dex-filter" type="button">Caught</button>
+            <button id="dex-filter-regional" class="dex-filter" type="button">Regional</button>
+            <button id="dex-filter-legendary" class="dex-filter" type="button">Legendary</button>
+          </div>
+          <div class="dex-search-wrap">
+            <svg class="dex-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <input id="dex-search" class="dex-search" type="search" placeholder="Search name or #" autocomplete="off" spellcheck="false" aria-label="Search Pokédex" />
+          </div>
+        </div>
+        <div id="dex-inspector" class="dex-inspector">
+          <div class="dex-podium">
+            <canvas id="dex-sprite" width="80" height="80"></canvas>
+            <span class="dex-num" id="dex-num">#025</span>
+          </div>
+          <div class="dex-info">
+            <div class="dex-name-row">
+              <span class="dex-name" id="dex-name">Pikachu</span>
+            </div>
+            <div class="type-row" id="dex-types"></div>
+            <div class="dex-habitats" id="dex-habitats"></div>
+            <div class="dex-stats" id="dex-stats"></div>
+          </div>
+        </div>
+        <div class="dex-grid-wrap">
+          <div id="dex-grid" class="dex-grid"></div>
         </div>
       </div>
     </div>
