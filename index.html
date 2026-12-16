@@ -342,7 +342,7 @@
     left: 0;
     right: 0;
     bottom: max(12px, env(safe-area-inset-bottom, 12px));
-    padding: 0 max(14px, env(safe-area-inset-left, 14px));
+    padding: 0 max(14px, env(safe-area-inset-right, 14px)) 0 max(14px, env(safe-area-inset-left, 14px));
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
@@ -426,6 +426,7 @@
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.16), 0 4px 12px rgba(0,0,0,0.38);
   }
   .dock-btn.active { background: rgba(109, 40, 217, 0.88); border-color: #ddd6fe; color: #ffffff; }
+  #btn-ride.active { background: rgba(217, 119, 6, 0.9); border-color: #fde68a; color: #ffffff; }
   .dock-btn svg { width: 21px; height: 21px; pointer-events: none; }
 
   .actions {
@@ -861,6 +862,13 @@
     border: 2px solid rgba(255,255,255,0.32);
     color: #fff;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.22);
+    cursor: pointer;
+    transition: transform 100ms ease, border-color 120ms ease;
+  }
+  .summary-move-card.swap-selected {
+    border-color: #fde047;
+    box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.55), inset 0 1px 0 rgba(255,255,255,0.35);
+    transform: scale(1.01);
   }
   .summary-move-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 17px; text-shadow: 1px 1px 0 rgba(0,0,0,0.55); }
   .summary-move-sub {
@@ -876,15 +884,16 @@
 
   /* --- FULL-SCREEN BAG SCREEN --- */
   #bag-modal { --screen-accent: #f59e0b; }
-  .bag-tabs { display: flex; gap: 8px; padding: 12px 12px 0; flex: none; }
+  .bag-tabs { display: flex; gap: 6px; padding: 10px 12px 0; flex: none; }
   .bag-tab {
     flex: 1;
-    padding: 9px;
+    padding: 8px 4px;
     border: 2px solid #4a5d76;
     background: #1b2433;
     color: #a7bcd4;
-    font-size: 16px;
+    font-size: 14px;
     cursor: pointer;
+    white-space: nowrap;
   }
   .bag-tab.active { background: #3d2c12; border-color: var(--b2-gold); color: #fef08a; }
   .bag-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
@@ -1521,6 +1530,46 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
+  }
+  .vil-picker-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    padding: 8px;
+    background: #0f1724;
+    border: 1.5px solid #2e4b49;
+    margin-bottom: 8px;
+  }
+  .vil-picker-btn {
+    background: linear-gradient(180deg, #1b2838, #131c28);
+    border: 1.5px solid #3c526e;
+    color: #f4f7fb;
+    padding: 6px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .vil-picker-btn:active {
+    border-color: #34d399;
+    background: #17332d;
+  }
+  .vil-picker-btn .sprite-frame {
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+    background-repeat: no-repeat;
+  }
+  .vil-boost-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+    background: rgba(16, 185, 129, 0.18);
+    border: 1.5px solid #34d399;
+    color: #a7f3d0;
+    font-size: 13px;
   }
   .vil-footer {
     background: #131b26;
@@ -2221,6 +2270,9 @@
         <button id="btn-wheel" class="dock-btn" type="button" aria-label="Open Menu">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h18" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="2.7" fill="currentColor"/></svg>
         </button>
+        <button id="btn-ride" class="dock-btn" type="button" aria-label="Ride Party Pokémon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 3L4 14h6l-1 7 9-11h-6l1-7z"/></svg>
+        </button>
         <button id="btn-fly" class="dock-btn" type="button" aria-label="Fly with Mewtwo">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 5c-4.5 1-8 3-10.5 6.5C8.5 9.5 6 8.5 3 8.5c2 2.2 3.4 4.3 4 6.5l-3 3.5 4.2-.8c2.2 1.2 4.8 1.5 7.3.8 2.8-.8 5-3.4 5.5-7.5.2-2.2 0-4.2 0-6z"/></svg>
         </button>
@@ -2297,6 +2349,7 @@
           </div>
           <div class="xmenu-bar">
             <button type="button" class="b2-pill active" id="w-sound">Sound</button>
+            <button type="button" class="b2-pill" id="w-reset">New Game</button>
             <button type="button" class="b2-pill save-pill" id="w-save"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h11l3 3v15H5V3zm3 2v5h7V5H8zm0 9v5h8v-5H8z"/></svg><span>SAVE</span></button>
           </div>
         </div>
@@ -2380,8 +2433,10 @@
           <button id="bag-close" class="b2-close" type="button">Back</button>
         </div>
         <div class="bag-tabs">
-          <button id="bag-tab-balls" class="bag-tab active" type="button">POKÉ BALLS</button>
-          <button id="bag-tab-meds" class="bag-tab" type="button">MEDICINE</button>
+          <button id="bag-tab-balls" class="bag-tab active" type="button">BALLS</button>
+          <button id="bag-tab-meds" class="bag-tab" type="button">MEDS</button>
+          <button id="bag-tab-stones" class="bag-tab" type="button">STONES</button>
+          <button id="bag-tab-tms" class="bag-tab" type="button">TMs</button>
         </div>
         <div id="bag-list" class="bag-body"></div>
         <div class="bag-inspect">
