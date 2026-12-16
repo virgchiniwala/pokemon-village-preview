@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "tileSize": 16,
+  "authoredLayout": true,
+  "sourcePixelsUnchanged": true,
+  "waterFrameTicks": 16,
+  "waterFrames": 8,
+  "assets": [
+    {
+      "file": "boathouse.png",
+      "width": 272,
+      "height": 464,
+      "sha256": "0672319b0a1377d55e813760efbfbb3e6df8f19c217db5909ac21e7411788551"
+    },
+    {
+      "file": "jetty.png",
+      "width": 480,
+      "height": 416,
+      "sha256": "14ac97ada0ddcf99d39967c318c11f6ec9c1a90a859f9523e4d4d6f021654c45"
+    },
+    {
+      "file": "water-frames.png",
+      "width": 128,
+      "height": 16,
+      "sha256": "22a75d023969fc155cbe74190ee35478941324288089cd1a5db8ce83702fa5ec"
+    },
+    {
+      "file": "exterior.png",
+      "width": 158,
+      "height": 114,
+      "sha256": "e654b259e757d7a7fb555fa812e5ea649ea53f53a741b20388915f0bf98cb78c"
+    },
+    {
+      "file": "actor-053.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "5c05395d7e6a891356885fb2ac9d03ba13cf9ed0cd5692f1fd45e50400dd3ea0"
+    },
+    {
+      "file": "actor-051.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "d9b2ef23286298f07310c40f73d996d024822cfcac49f128b1211f2f09b5a435"
+    }
+  ],
+  "limits": [
+    "Map composition pending runtime visual review.",
+    "Open native passages; no recovered door animation is claimed.",
+    "Stationary ferry is scenery in blocked water bay."
+  ]
+}

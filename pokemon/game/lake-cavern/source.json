@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "repository": "https://github.com/pret/pokeheartgold",
+  "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+  "archive": {
+    "path": "files/a/0/4/4",
+    "sha256": "6385837c11139c543884434a54768e7279b485214b7ca309cf8a670d8f98d647",
+    "url": "https://github.com/pret/pokeheartgold/blob/6988158691eb6178cff697cda0428045ddcba5fb/files/a/0/4/4"
+  },
+  "assets": [
+    {
+      "key": "cave-floor",
+      "file": "cave-floor.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "a4d1398178067696a6a3352ff874ba80a4b0cb942ef5c317c6424d3debbd4a46",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "droad01",
+      "palette": "droad01_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "cave-roof",
+      "file": "cave-roof.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "e84bc91063a2c33b0cab5ba2012583f98b8216ac252b991c09dd8123fccc558c",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "dcliff01",
+      "palette": "dcliff01_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "cave-wall",
+      "file": "cave-wall.png",
+      "width": 32,
+      "height": 16,
+      "sha256": "eb2fd225b8e1073f02c7916bb711075a26db531a045bf5e9ce31d2adc1fb6cc6",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "dwall_s",
+      "palette": "dwall_s_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "ice-rock",
+      "file": "ice-rock.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "808f301e0c6a9c8732fba4e7a7fecf093a9c6362becc4d347dbf629f29c295c8",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "d_rock01",
+      "palette": "d_rock01_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "ice-steps",
+      "file": "ice-steps.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "61f6fcc85482f006d830eb243224a4ac13af07ca7861cc121cfd4f0a7f522487",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "dslope",
+      "palette": "dslope_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "ice",
+      "file": "ice.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7705c421c4517251009e77750f91bc2077071c30b499d3abecc3eb8f6ebea2b0",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "ice_fe01",
+      "palette": "ice_fe01_pl",
+      "transform": "unchanged native RGBA texture decode"
+    },
+    {
+      "key": "pool",
+      "file": "pool.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "fc001e1b20578a1fb2515f224cac4757f7802ab36395546a20007ce9aecf956e",
+      "member": 104,
+      "memberSha256": "32658e16e5bdc128196af8c21960d7f5b4f66d1f497c8f6223c9eaedea8e5ed4",
+      "texture": "driver",
+      "palette": "driver_pl",
+      "transform": "unchanged native RGBA texture decode"
+    }
+  ],
+  "scope": [
+    "hab-0901",
+    "hab-0902"
+  ],
+  "semantics": "Ice Path native material adaptation to the two authorized lake/cavern habitats. Ice is scenic; no sliding, clothing, weather, clock or survival mechanics."
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "assets": "home-hosting-native-v1",
+  "definition": "home-hosting-v1",
+  "tileSize": 16,
+  "pixelSize": [
+    304,
+    240
+  ],
+  "provenance": "provenance.json",
+  "tableBakedIn": false,
+  "mutableWallPictureIncluded": false,
+  "files": [
+    {
+      "file": "background.png",
+      "pixelSize": [
+        304,
+        240
+      ],
+      "sha256": "4f306075574591afcf8c264c9f73d6184b90b05bec81c90f50ce1d90d9872d4e"
+    },
+    {
+      "file": "table.png",
+      "pixelSize": [
+        48,
+        31
+      ],
+      "sha256": "717c9ae1ea39bc6777c403060ec7e89e7f71b8e29b0bfe2189c71699b584b6c3",
+      "source": {
+        "path": "public/pokemon/game/village/supper-table.png",
+        "sha256": "717c9ae1ea39bc6777c403060ec7e89e7f71b8e29b0bfe2189c71699b584b6c3"
+      }
+    },
+    {
+      "file": "bowl.png",
+      "pixelSize": [
+        16,
+        16
+      ],
+      "sha256": "1c30dcd404c06a7125ff24503d76f86d40c02e684cb8ecb87d56b36a041aae15",
+      "source": {
+        "path": "public/pokemon/game/village/supper-bowl.png",
+        "sha256": "1c30dcd404c06a7125ff24503d76f86d40c02e684cb8ecb87d56b36a041aae15"
+      }
+    }
+  ],
+  "limits": "Separately versioned source-native room art, not an admitted activity/photo version. Freeze actual subject art and accepted crop separately before photo-v3 decoding."
+}

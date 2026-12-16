@@ -1,0 +1,22 @@
+{
+  "sourceRepository": "pret/pokeplatinum",
+  "sourceCommit": "f78e5012b9de85fe62997766ab02862c0aeadccf",
+  "adaptation": "Original model/material orthographic projections, not native field rasters; exact accepted v10 files.",
+  "assets": [
+    {
+      "file": "cushion-yellow.png",
+      "sha256": "be18db8912458e7588d53f689de96ccea3db67ba407ffc4e8288c73e6d04f91f",
+      "source": "res/field/props/models/prop_model_117.nsbmd"
+    },
+    {
+      "file": "cushion-blue.png",
+      "sha256": "2fcb3f261f20c9330548289a212cd4861a322665419063a5f293128eb29ebfcf",
+      "source": "res/field/props/models/prop_model_118.nsbmd"
+    },
+    {
+      "file": "play-ball.png",
+      "sha256": "6412bc1d019b01515c31f0a50cf6a83ba7b5fb75422884c29e109f352c7cf42e",
+      "source": "res/prebuilt/arc/manene.narc member59"
+    }
+  ]
+}

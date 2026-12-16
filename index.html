@@ -535,6 +535,22 @@
     border: 1.5px solid rgba(255,255,255,0.28);
   }
   .x-icon svg { width: 16px; height: 16px; }
+  .x-icon img { width: 22px; height: 22px; image-rendering: pixelated; object-fit: contain; display: block; }
+  .x-icon.hgss-btn { width: 34px; height: 28px; background: transparent !important; border: none; padding: 0; }
+  .x-icon.hgss-btn img { width: 34px; height: 27px; }
+  .b-eff {
+    display: inline-block;
+    font-size: 10px;
+    line-height: 1;
+    padding: 2px 5px;
+    border-radius: 2px;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    text-shadow: none;
+  }
+  .b-eff.super { background: #16a34a; color: #f0fdf4; border: 1px solid #86efac; }
+  .b-eff.resist { background: #b45309; color: #fef3c7; border: 1px solid #fcd34d; }
+  .b-eff.immune { background: #475569; color: #e2e8f0; border: 1px solid #94a3b8; }
   .x-icon.poke { background: linear-gradient(180deg, #22b567, #127a44); }
   .x-icon.bag { background: linear-gradient(180deg, #e59028, #b25d12); }
   .x-icon.dex { background: linear-gradient(180deg, #ef4444, #b91c1c); }
@@ -2300,27 +2316,27 @@
         </div>
         <div class="xmenu-grid">
           <button id="w-party" class="x-tile" type="button">
-            <span class="x-icon poke"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 12h16" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg></span>
+            <span class="x-icon hgss-btn"><img src="./pokemon/game/menu/party.png" alt="" /></span>
             <span class="x-label">POKÉMON</span>
           </button>
           <button id="w-bag" class="x-tile" type="button">
-            <span class="x-icon bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 7V6a5 5 0 0 1 10 0v1h3v13H4V7h3zm2 0h6V6a3 3 0 0 0-6 0v1z"/></svg></span>
+            <span class="x-icon hgss-btn"><img src="./pokemon/game/menu/bag.png" alt="" /></span>
             <span class="x-label">BAG</span>
           </button>
           <button id="w-dex" class="x-tile" type="button">
-            <span class="x-icon dex"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm4 4a2.2 2.2 0 1 0 0 4.4A2.2 2.2 0 0 0 9 7zm4 1h5v2h-5V8zm-6 5h10v5H7v-5z"/></svg></span>
+            <span class="x-icon dex"><img src="./pokemon/game/mart/poke-ball.png" alt="" /></span>
             <span class="x-label">POKÉDEX</span>
           </button>
           <button id="w-journal" class="x-tile" type="button">
-            <span class="x-icon journal"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 4v2h9V7H7zm0 4v2h9v-2H7zm0 4v2h6v-2H7z"/></svg></span>
+            <span class="x-icon hgss-btn"><img src="./pokemon/game/menu/journal.png" alt="" /></span>
             <span class="x-label">JOURNAL</span>
           </button>
           <button id="w-village" class="x-tile" type="button">
-            <span class="x-icon village"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3l9 7.5h-2.5V20h-5v-5.5h-3V20h-5v-9.5H3L12 3z"/></svg></span>
+            <span class="x-icon village"><img src="./pokemon/game/village/berry-bowl.png" alt="" /></span>
             <span class="x-label">VILLAGE</span>
           </button>
           <button id="w-boxes" class="x-tile" type="button">
-            <span class="x-icon boxes"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 4h18v12H3V4zm2 2v8h14V6H5zm3 12h8v2H8v-2zm2-10h4v4h-4V8z"/></svg></span>
+            <span class="x-icon hgss-btn"><img src="./pokemon/game/menu/storage.png" alt="" /></span>
             <span class="x-label">BOXES</span>
           </button>
           <button id="w-map" class="x-tile" type="button">
@@ -2328,7 +2344,7 @@
             <span class="x-label">TOWN MAP</span>
           </button>
           <button id="w-card" class="x-tile" type="button">
-            <span class="x-icon card"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v14H3V5zm2 2v10h14V7H5zm2 2h4v4H7V9zm6 0h4v2h-4V9zm0 4h4v2h-4v-2z"/></svg></span>
+            <span class="x-icon hgss-btn"><img src="./pokemon/game/menu/appearance.png" alt="" /></span>
             <span class="x-label">CARD</span>
           </button>
           <button id="w-ride" class="x-tile" type="button">

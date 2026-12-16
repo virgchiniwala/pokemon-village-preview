@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "key": "shared-home.background",
+  "file": "background.png",
+  "width": 19,
+  "height": 15,
+  "tileSize": 16,
+  "pixelSize": [
+    304,
+    240
+  ],
+  "composition": "Authored domestic room using unchanged native pixels; not an original source-game floor plan.",
+  "sources": {
+    "repository": "https://github.com/pret/pokefirered",
+    "commit": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+    "manifest": "scripts/game-art-source/first-hall/source.json",
+    "files": [
+      {
+        "path": "data/tilesets/primary/building/tiles.png",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/tiles.png",
+        "sha256": "0c6faa0058210ffd5794613c28969d1982737cc3b7d4feeab03a13895c8363f2",
+        "bytes": 7011,
+        "localPath": "tilesets/primary/building/tiles.png"
+      },
+      {
+        "path": "data/tilesets/primary/building/metatiles.bin",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/metatiles.bin",
+        "sha256": "6b53b219dcacf26af58c7174279c24a44ad13194c7292c74fcf24c48a1be4b4b",
+        "bytes": 10240,
+        "localPath": "tilesets/primary/building/metatiles.bin"
+      },
+      {
+        "path": "data/tilesets/primary/building/metatile_attributes.bin",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/metatile_attributes.bin",
+        "sha256": "c609529ecdf1b443b75f144fd733f353a8ddaeb3584ab018a369bb2bea8da5d4",
+        "bytes": 2560,
+        "localPath": "tilesets/primary/building/metatile_attributes.bin"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/00.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/00.pal",
+        "sha256": "6d8396ee26f5d12f993004066251e5b0b578adad04740aa17745a70853a1a725",
+        "bytes": 203,
+        "localPath": "tilesets/primary/building/palettes/00.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/01.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/01.pal",
+        "sha256": "93c52f1deab53435356361fe1c47de7d6a038ae6f393adc8650a1641ed10846c",
+        "bytes": 203,
+        "localPath": "tilesets/primary/building/palettes/01.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/02.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/02.pal",
+        "sha256": "220932f7bc7c1a6ef2dfa2efdc47d6b0f238440361400b629c441acd89306bea",
+        "bytes": 200,
+        "localPath": "tilesets/primary/building/palettes/02.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/03.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/03.pal",
+        "sha256": "103665f17a67f4a83acfefdfa04a4e1ce736927dd65a9b6b64867ecbb9437c6c",
+        "bytes": 203,
+        "localPath": "tilesets/primary/building/palettes/03.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/04.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/04.pal",
+        "sha256": "7a205e7a627e475e0f110f4082c221c39fb10c7b543cf4c90f1e6817831f30a1",
+        "bytes": 206,
+        "localPath": "tilesets/primary/building/palettes/04.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/05.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/05.pal",
+        "sha256": "63c7f7fc52611a66b6371ea09da8d30ab1e9763136aceeb93bcae1016ba42211",
+        "bytes": 195,
+        "localPath": "tilesets/primary/building/palettes/05.pal"
+      },
+      {
+        "path": "data/tilesets/primary/building/palettes/06.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/primary/building/palettes/06.pal",
+        "sha256": "a88e85688071309411a19eea8f42792b69e073af41b5be6be6743f7e36b435f0",
+        "bytes": 119,
+        "localPath": "tilesets/primary/building/palettes/06.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/tiles.png",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/tiles.png",
+        "sha256": "9021ded64abd9eba7f13475f56a0f9eb88b05128f6ac5e1a17523e0386ff10f9",
+        "bytes": 1589,
+        "localPath": "tilesets/secondary/pewter_gym/tiles.png"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/metatiles.bin",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/metatiles.bin",
+        "sha256": "29d934ea7908be5ebfdfcde6a2680dbbd0a1a96880403bf5c41a13dfe7025287",
+        "bytes": 1616,
+        "localPath": "tilesets/secondary/pewter_gym/metatiles.bin"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/metatile_attributes.bin",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/metatile_attributes.bin",
+        "sha256": "3bb920805b71bb03a66841d51d9bd19be0d492d8c356c8ab6aa6876103041539",
+        "bytes": 404,
+        "localPath": "tilesets/secondary/pewter_gym/metatile_attributes.bin"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/07.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/07.pal",
+        "sha256": "cd0b58b384ea44f9c7f87f4c47ee660e7ed50bdc8432aba34273a70db43c7582",
+        "bytes": 141,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/07.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/08.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/08.pal",
+        "sha256": "86413e197128480812eb04d8d00d18a6aec40cf05dd430985fbebd0c57c9bb76",
+        "bytes": 195,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/08.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/09.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/09.pal",
+        "sha256": "98458feca2320a83a2637479cb04e3eeba4a39d768beff6567a5b6ea2838701f",
+        "bytes": 194,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/09.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/10.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/10.pal",
+        "sha256": "95a5d9c3e8bb980bd59b9a6082fca01d88230a01cd175956980976c0d74f1829",
+        "bytes": 177,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/10.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/11.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/11.pal",
+        "sha256": "95a5d9c3e8bb980bd59b9a6082fca01d88230a01cd175956980976c0d74f1829",
+        "bytes": 177,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/11.pal"
+      },
+      {
+        "path": "data/tilesets/secondary/pewter_gym/palettes/12.pal",
+        "url": "https://raw.githubusercontent.com/pret/pokefirered/ce6406d8c2eaf46d543c8a2606de0c3cb1951982/data/tilesets/secondary/pewter_gym/palettes/12.pal",
+        "sha256": "432641519018225e30818af455c74c4b7ec99aa95b333bfaf5dc9e5fc84a51f3",
+        "bytes": 202,
+        "localPath": "tilesets/secondary/pewter_gym/palettes/12.pal"
+      }
+    ],
+    "table": {
+      "path": "public/pokemon/game/village/supper-table.png",
+      "sha256": "717c9ae1ea39bc6777c403060ec7e89e7f71b8e29b0bfe2189c71699b584b6c3",
+      "provenance": "scripts/game-art-source/village/props-sources.json"
+    }
+  },
+  "metatiles": [
+    [
+      32,
+      32,
+      32,
+      32,
+      32,
+      16,
+      17,
+      32,
+      32,
+      32,
+      32,
+      32,
+      16,
+      17,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    [
+      113,
+      113,
+      51,
+      52,
+      113,
+      24,
+      25,
+      113,
+      113,
+      113,
+      113,
+      113,
+      24,
+      25,
+      113,
+      51,
+      52,
+      113,
+      113
+    ],
+    [
+      0,
+      1,
+      59,
+      60,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      59,
+      60,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      67,
+      68,
+      70,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      67,
+      68,
+      70,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      83,
+      75,
+      86,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      83,
+      78,
+      86,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      83,
+      69,
+      86,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      83,
+      69,
+      86,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      91,
+      92,
+      94,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      91,
+      92,
+      94,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      26,
+      27,
+      28,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ]
+  ],
+  "fixedSolids": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 19,
+      "h": 2
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "w": 1,
+      "h": 12
+    },
+    {
+      "x": 18,
+      "y": 2,
+      "w": 1,
+      "h": 12
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "w": 8,
+      "h": 1
+    },
+    {
+      "x": 11,
+      "y": 14,
+      "w": 8,
+      "h": 1
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "w": 3,
+      "h": 2
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "x": 15,
+      "y": 2,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "x": 15,
+      "y": 5,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "dynamicAnchors": {
+    "leftOrnament": [
+      3,
+      3
+    ],
+    "rightOrnament": [
+      15,
+      3
+    ],
+    "earnedPhoto": [
+      9,
+      2
+    ]
+  },
+  "entry": {
+    "southOpening": [
+      8,
+      14,
+      3,
+      1
+    ],
+    "centralAisle": [
+      8,
+      6,
+      3,
+      8
+    ]
+  },
+  "exterior": {
+    "assetUnchanged": true,
+    "nativeDoorModel": "scripts/game-art-source/village/home-door24.NSBMD",
+    "nativeDoorAnimationRecovered": false,
+    "doorImageCenterX": 28,
+    "originalDoorWorldCenterX": 6.5,
+    "placement": "Original exterior asset unchanged. Optional shared-home map may reposition its footprint; derive world doorway from the selected map, not this original coordinate."
+  },
+  "limits": "No beds, recipes, residents, costs, furniture inventory or interaction behavior added by this art. Pixel provenance is not a graphics licence grant.",
+  "sha256": "e29333d2a5bd27791019e7b830fe4a43cff3ef23ffee254de2716fbab9ba7b9c"
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "purpose": "Native nursery candidate art. Geometry and complete choreography remain unapproved.",
+  "hatch": {
+    "repository": "https://github.com/pret/pokeplatinum",
+    "commit": "f78e5012b9de85fe62997766ab02862c0aeadccf",
+    "path": "res/graphics/egg_hatch/egg.png",
+    "sourceSha256": "e45c698e32eceb7cb36c2c0b3bf9d14e3f6c6502477642f4ad774799cbc8426d",
+    "cells": "res/graphics/egg_hatch/egg_cell.json",
+    "cellsSha256": "681f0272d3ba1ae76524271cba621576b0b2fcb02a8f2bca106d0508cae67114",
+    "animation": "res/graphics/egg_hatch/egg_anim.json",
+    "animationSha256": "b7f25764b6994313534e539808ff1c754bfc10c58b7e748897111b831f3e7fde",
+    "binding": "src/cutscenes/egg_hatch/graphics.c; src/cutscenes/egg_hatch/main.c",
+    "frameSize": [
+      32,
+      32
+    ],
+    "frameCount": 6,
+    "method": "Six native OAM cells, source palette index0 transparent; omit final five non-art palette-swatch rows; repack vertical cells horizontally with no changes to coloured pixels. No particles, invented cracks, physics or poses."
+  },
+  "careIcon": {
+    "repository": "https://github.com/pret/pokeheartgold",
+    "commit": "6988158691eb6178cff697cda0428045ddcba5fb",
+    "path": "files/poketool/icongra/poke_icon/poke_icon_00000501.png",
+    "sourceSha256": "c772fb205fdd9daab5dac934f575cc3f1de19ab3dbf7a727a19092756d54f7ac",
+    "binding": "src/pokemon_icon_idx.c GetMonIconNaixEx: isEgg and non-Manaphy returns501",
+    "frameSize": [
+      32,
+      32
+    ],
+    "method": "Preserve both native32x32 frames and source transparency. Native menu icon used as explicitly adapted care-surface cue, not claimed as an original field egg model."
+  },
+  "files": [
+    {
+      "file": "egg-hatch.png",
+      "size": [
+        192,
+        32
+      ],
+      "sha256": "408af2bae120090a654aeda63dd8af2e2057da1e3439aa7f22e71d1fe6d675fd"
+    },
+    {
+      "file": "egg-care-icon.png",
+      "size": [
+        32,
+        64
+      ],
+      "sha256": "c31cea84d7d0259171cf115cfa15db048375b7b0efcc1f691f7c7da5197859da"
+    }
+  ],
+  "graphicsNotice": "Original Pokemon graphics remain copyrighted; public repository availability is not a new graphics license."
+}

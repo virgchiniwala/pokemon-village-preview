@@ -1,0 +1,74 @@
+{
+  "source": "https://raw.githubusercontent.com/pret/pokeheartgold/99ec51cd47a5f764b2c931f674c35b2ac867aca9/files/a/0/1/4",
+  "archiveSha256": "f8cb6ab93fc08f5394425f050cbf9c71b92d65f64ca1e30d8414a69948771a4e",
+  "method": "LZ10 decode NCGR 4bpp and NCLR RGB555. NCER two OBJ cells: 32x32 at (0,0), 8x32 at (32,0). Native pixels, index zero transparent.",
+  "adaptation": "Original icon labels retained for Party, Bag, appearance/trainer card and settings. Native list and save icons represent project PC and Journal. Original menu has Pokedex, Pokegear and manual save; those mechanics are not added here.",
+  "files": [
+    {
+      "file": "party.png",
+      "characterMember": 21,
+      "cellMember": 22,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "f43bbeae7eb113196c982b7bd9f9d6cc1a5a3e3de4bd30f2c9da70d2c7f2ded8"
+    },
+    {
+      "file": "bag.png",
+      "characterMember": 24,
+      "cellMember": 25,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "c6472611769c90ae879ac8197387ab51e8e96893c2e83a0c2b74e2a4efc48f85"
+    },
+    {
+      "file": "journal.png",
+      "characterMember": 30,
+      "cellMember": 31,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "d38921ac608a21b5b62619b83f20781211e7956faf69370ec5cd8456f3e5840d"
+    },
+    {
+      "file": "appearance.png",
+      "characterMember": 33,
+      "cellMember": 34,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "388dc2d5e0fb63468dd8f9c3c89ca3a8ea46686ae3ccca4208b7818b4f3e3803"
+    },
+    {
+      "file": "settings.png",
+      "characterMember": 39,
+      "cellMember": 40,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "df44701b87dc809c3bc9162572774602a1a41f4dd90a59a998ef9d76200f2dd5"
+    },
+    {
+      "file": "storage.png",
+      "characterMember": 48,
+      "cellMember": 49,
+      "paletteMember": 0,
+      "size": [
+        40,
+        32
+      ],
+      "sha256": "4e68de119bfa79d9a6aca8710d60cb51fe7373283cb9d9b3f41e86ad6a01d761"
+    }
+  ]
+}

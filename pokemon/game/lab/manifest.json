@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "mapId": "research-room",
+  "tileSize": 16,
+  "background": "background.png",
+  "backgroundArtKeys": [
+    "lab.wall.north",
+    "lab.wall.west",
+    "lab.wall.east",
+    "lab.wall.south-west",
+    "lab.wall.south-east"
+  ],
+  "props": {
+    "lab.research-desk": {
+      "file": "research-desk.png",
+      "offset": [
+        0,
+        -8
+      ],
+      "depthOffset": 32
+    },
+    "lab.reference-shelf": {
+      "file": "reference-shelf.png",
+      "offset": [
+        0,
+        -8
+      ],
+      "depthOffset": 32
+    },
+    "lab.starter-table": {
+      "file": "starter-table.png",
+      "offset": [
+        0,
+        0
+      ],
+      "depthOffset": 48
+    },
+    "lab.specimen-display": {
+      "file": "specimen-display.png",
+      "offset": [
+        0,
+        -16
+      ],
+      "depthOffset": 48
+    },
+    "lab.supply-cabinet": {
+      "file": "supply-cabinet.png",
+      "offset": [
+        0,
+        -16
+      ],
+      "depthOffset": 32
+    },
+    "lab.plant.west": {
+      "file": "potted-plant.png",
+      "offset": [
+        0,
+        -16
+      ],
+      "depthOffset": 16
+    },
+    "lab.plant.east": {
+      "file": "potted-plant.png",
+      "offset": [
+        0,
+        -16
+      ],
+      "depthOffset": 16
+    },
+    "lab.assistant": {
+      "file": "assistant.png",
+      "offset": [
+        -8,
+        -22
+      ],
+      "depthOffset": 8,
+      "frame": [
+        0,
+        0,
+        32,
+        32
+      ]
+    }
+  },
+  "drawContract": "Authoritative solid artKey selects prop. Draw at solid.x*16+offset[0],solid.y*16+offset[1]. Stable-sort depth by solid.y*16+depthOffset. Walls are in background; do not duplicate them. Collision remains exclusively in shared/world-maps.ts.",
+  "sourceManifest": "scripts/game-art-source/sources.json",
+  "assets": [
+    {
+      "file": "background.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "d3560c35784314ab3658fd75934ef517e8c5866c5d0ad44f23555e525934ef4a",
+      "provenance": "native-material-assembly",
+      "source": "Native HGSS member25 floor/wall/window/threshold; authored perimeter/mat geometry"
+    },
+    {
+      "file": "research-desk.png",
+      "width": 48,
+      "height": 40,
+      "sha256": "227659d298508061901f2b72a91fcd5f56e192a297cc130229409dd0d9817d97",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "starter-table.png",
+      "width": 80,
+      "height": 48,
+      "sha256": "e2070b089f97c647bd4fbd980339ecd739dbedeaa794af4764a5f97f41fb8fda",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "specimen-display.png",
+      "width": 48,
+      "height": 64,
+      "sha256": "bb5e473025c2ccbd4ab4b5471b1de17ee9a1a11a93ce54e29e3bf3e8b1ca75cf",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "reference-shelf.png",
+      "width": 32,
+      "height": 40,
+      "sha256": "92bc9e65cfa558dc7fe44930c424c32ee294933b4fe743017c265c716ea4bc27",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "supply-cabinet.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "c2c49824decdd0e0b62d82ec9d6ea0fda442c18ba0e89e82108f7e1bbb8e2cab",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "potted-plant.png",
+      "width": 16,
+      "height": 32,
+      "sha256": "825c38515b9b1403e7089040ea5abad386369b751525460ce47cbee11acb50c6",
+      "provenance": "generated-and-prepared",
+      "source": "lab/generated-props.png; exact crop/scale in scripts/prepare-game-art.py"
+    },
+    {
+      "file": "assistant.png",
+      "width": 96,
+      "height": 128,
+      "sha256": "e6e6a8a03af153cfd61381f4f77eafa8644698b786d1ebe3a379720d1c7ef3a5",
+      "provenance": "native-import",
+      "source": "HGSS mmodel 25, original imported directional atlas; provenance in source manifest"
+    }
+  ]
+}
